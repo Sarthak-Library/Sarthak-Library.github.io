@@ -213,3 +213,23 @@ body.lock{overflow:hidden}
 .form .chk a{text-decoration:underline;text-underline-offset:3px}
 
 .hb{background:var(--infobg,#eef4ff);color:var(--info,#2457d9);border-bottom:1px solid var(--line);font:600 var(--fs-sm) var(--ui);text-align:center;padding:8px 16px}
+
+/* Clean homepage timer presentation */
+.timer-clean{background:linear-gradient(135deg,var(--deep),#18263a);color:var(--on-deep);border-top:0;border-bottom:1px solid rgba(255,255,255,.08);padding:72px 0}
+.timer-clean .tlg{grid-template-columns:minmax(0,1fr) minmax(320px,460px);gap:56px}
+.timer-clean .timer-copy{max-width:520px;align-self:center}
+.timer-clean .timer-copy .eb{color:var(--acc)}
+.timer-clean h2{font-size:clamp(32px,4.2vw,52px);line-height:1.06;margin:10px 0 18px}
+.timer-clean .tli{color:var(--on-deep-mut);font-size:17px;line-height:1.7}
+.timer-clean .timer-more{display:inline-block;margin-top:22px;color:var(--acc);font-weight:700;text-underline-offset:4px}
+.timer-clean .focus{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);box-shadow:0 24px 70px rgba(0,0,0,.28);max-width:460px;color:var(--on-deep);padding:36px 28px}
+.timer-clean .focus .eb{color:var(--on-deep-mut)}
+.timer-clean .tm{font-size:clamp(70px,8vw,100px);letter-spacing:-.06em}
+.timer-clean .modes{border-color:rgba(255,255,255,.16)}
+.timer-clean .modes button{color:var(--on-deep-mut);padding:0 14px}
+.timer-clean .modes button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#101722}
+.timer-clean .timer-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.timer-clean .btn{min-width:150px;background:var(--acc);border-color:var(--acc);color:#101722}
+.timer-clean .btn.ghost{background:transparent;border-color:rgba(255,255,255,.3);color:var(--on-deep)}
+.timer-clean .focus small{color:var(--on-deep-mut)}
+@media(max-width:860px){.timer-clean{padding:48px 0}.timer-clean .tlg{grid-template-columns:1fr;gap:28px}.timer-clean .timer-copy{text-align:center;margin:auto}.timer-clean .ht{width:100%}.timer-clean .focus{width:100%}}
