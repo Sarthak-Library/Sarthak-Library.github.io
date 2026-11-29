@@ -67,6 +67,7 @@ dialog h3{margin:0 0 12px;font-size:20px}dialog label{display:block;margin:10px 
 @media(max-width:420px){.s{gap:10px}.sc{padding:12px}.sc b{font-size:21px}}
 .sn{display:inline-grid;place-items:center;min-width:38px;height:38px;border-radius:var(--r-sm);background:var(--navy);color:#fff;font-weight:800;font-size:15px}.fr{color:var(--mut);font-style:italic}hr.sh{border:0;border-top:1px dashed var(--line);margin:8px 0}
 .kv{display:grid;grid-template-columns:130px 1fr;gap:8px 12px;margin:0 0 16px}.kv dt{color:var(--mut,#5b6472);font-size:12px;font-weight:600}.kv dd{margin:0;word-break:break-word}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}@media(max-width:700px){.g4{grid-template-columns:repeat(2,1fr)}}
 </style><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"></head><body>
 <div id="L" class="login"><div class="lc"><div class="lg"><img src="/logo-160.webp" alt="Sarthak Library" width="76" height="76"></div><h2>Sarthak Library</h2><p>Admin sign in</p><input id="e" type="email" autocomplete="username" placeholder="Email"><input id="w" type="password" autocomplete="current-password" placeholder="Password"><button class="p" onclick="login()">Sign in</button><small id="m"></small></div></div>
 <div id="A" class="app" hidden>
@@ -84,6 +85,7 @@ dialog h3{margin:0 0 12px;font-size:20px}dialog label{display:block;margin:10px 
 <h3 style="margin-top:22px">Past holidays</h3><div id="h_list"><p class="sub">Loading…</p></div></dialog>
 <dialog id="D"><h3 id="dt"></h3><div id="df"></div><div class="b"><button class="p" onclick="saveF()">Save</button><button onclick="D.close()">Cancel</button></div><small id="de" class="due"></small></dialog>
 <dialog id="PD" class="pdlg"><h3>Student pass</h3><canvas id="p-cv" class="pc"></canvas><p class="sub" style="margin:10px 0">WhatsApp can&#39;t attach a picture by itself: download the pass first, then attach that file in the chat it opens.</p><div class="b"><button class="p" onclick="downloadCanvas($(&#39;p-cv&#39;),(PD.dataset.m||&#39;pass&#39;)+&#39;.png&#39;)">Download pass (PNG)</button><button onclick="PD.waBtn()">Message on WhatsApp</button><button onclick="PD.close()">Close</button></div></dialog>
+<script src="/qrcode.js"></script>
 <script>
 var FORM_URL="https://docs.google.com/forms/d/e/1FAIpQLSfMWdSF65AY7P9y2wJwvNgvtTruaQQekIJatcvc5TYqv0mjwg/viewform";
 var REMIND_DAYS=5;   /* remind students whose plan ends within this many days (or already ended) */
@@ -119,18 +121,79 @@ ctx.fillStyle="rgba(244,234,217,.7)";ctx.font="14px Arial, sans-serif";ctx.fillT
 function field(x,y,label,val,color){ctx.fillStyle="rgba(244,234,217,.5)";ctx.font="11px Arial, sans-serif";ctx.fillText(label,x,y);ctx.fillStyle=color||"#fff";ctx.font="700 22px Arial, sans-serif";ctx.fillText(val,x,y+27)}
 field(47,300,"PLAN / SHIFT",d.planLabel||"-");field(400,300,"SEAT NO.",d.seat?("#"+d.seat):"Not assigned yet");field(700,300,"STATUS",d.statusLabel||"Active",d.statusColor);
 field(47,382,"START DATE",d.startFmt||"-");field(400,382,"VALID UNTIL",d.endFmt||"-");
-ctx.strokeStyle="rgba(197,164,109,.4)";ctx.beginPath();ctx.moveTo(46,H-118);ctx.lineTo(W-46,H-118);ctx.stroke();
+ctx.strokeStyle="rgba(197,164,109,.4)";ctx.beginPath();ctx.moveTo(46,H-118);ctx.lineTo(W-166,H-118);ctx.stroke();
 ctx.fillStyle="rgba(244,234,217,.75)";ctx.font="13px Arial, sans-serif";ctx.fillText("Near Loharon Wala Chauraha, Shahjahanpur, UP",47,H-84);ctx.fillText("WhatsApp / Call: +91 94508 60232",47,H-62);
 ctx.fillStyle="rgba(244,234,217,.5)";ctx.font="italic 12px Arial, sans-serif";ctx.fillText("This pass certifies a reserved seat at Sarthak Library for the period shown above.",47,H-36);
-ctx.textAlign="right";ctx.fillStyle="#f4ead9";ctx.font="italic 27px Georgia, serif";ctx.fillText("Sarthak Library",W-47,H-62);
-ctx.strokeStyle="rgba(244,234,217,.45)";ctx.beginPath();ctx.moveTo(W-236,H-50);ctx.lineTo(W-47,H-50);ctx.stroke();
-ctx.font="11px Arial, sans-serif";ctx.fillStyle="rgba(244,234,217,.55)";ctx.fillText("Authorized Signatory",W-47,H-32);ctx.textAlign="left";ctx.restore()})}
+try{if(window.qrMatrix&&d.member_id){var qs=132,qx=W-46-qs,qy=H-118-qs-18,mat=qrMatrix("https://sarthak-library.github.io/?m="+encodeURIComponent(d.member_id)+"#student"),n=mat.length,cell=qs/n;
+ctx.fillStyle="#f4ead9";ctx.fillRect(qx-8,qy-8,qs+16,qs+16);
+ctx.fillStyle="#0d1626";for(var qr=0;qr<n;qr++)for(var qc=0;qc<n;qc++)if(mat[qr][qc])ctx.fillRect(qx+qc*cell,qy+qr*cell,cell+.5,cell+.5);
+ctx.textAlign="center";ctx.fillStyle="rgba(244,234,217,.6)";ctx.font="10px Arial, sans-serif";ctx.fillText("SCAN TO VERIFY",qx+qs/2,qy+qs+22);ctx.textAlign="left"}}catch(e){}
+ctx.restore()})}
+function drawReceipt(cv,d){return PASS_IMGS.rd.then(function(){
+var W=900,H=560,ctx=cv.getContext("2d");cv.width=W;cv.height=H;
+ctx.fillStyle="#fff";ctx.fillRect(0,0,W,H);ctx.strokeStyle="#c5a46d";ctx.lineWidth=3;ctx.strokeRect(10,10,W-20,H-20);
+if(PASS_IMGS.lg.naturalWidth)ctx.drawImage(PASS_IMGS.lg,40,40,70,70);
+ctx.fillStyle="#0d1626";ctx.font="700 26px Georgia, serif";ctx.fillText("SARTHAK LIBRARY",122,68);
+ctx.fillStyle="#9a7b3f";ctx.font="600 14px Georgia, serif";ctx.fillText("& SELF STUDY ZONE",124,90);
+ctx.textAlign="right";ctx.fillStyle="#9a7b3f";ctx.font="700 16px Arial, sans-serif";ctx.fillText("FEE RECEIPT",W-40,60);
+ctx.fillStyle="#555";ctx.font="12px Arial, sans-serif";ctx.fillText("Receipt No. "+d.receiptNo,W-40,80);ctx.fillText("Date: "+d.paidOn,W-40,98);ctx.textAlign="left";
+ctx.strokeStyle="#e3d6bd";ctx.beginPath();ctx.moveTo(40,130);ctx.lineTo(W-40,130);ctx.stroke();
+function field(x,y,l,v){ctx.fillStyle="#999";ctx.font="11px Arial, sans-serif";ctx.fillText(l,x,y);ctx.fillStyle="#111";ctx.font="700 18px Arial, sans-serif";ctx.fillText(v,x,y+24)}
+field(40,180,"RECEIVED FROM",d.name);field(40,240,"MEMBER ID",d.member_id);field(40,300,"PLAN / SHIFT",d.planLabel);
+ctx.fillStyle="#f6f1e6";ctx.fillRect(40,340,W-80,80);ctx.fillStyle="#555";ctx.font="12px Arial, sans-serif";ctx.fillText("AMOUNT RECEIVED (with thanks)",56,366);
+ctx.fillStyle="#0d1626";ctx.font="700 34px Arial, sans-serif";ctx.fillText("₹"+d.amount,56,400);
+ctx.fillStyle="#777";ctx.font="italic 12px Arial, sans-serif";ctx.fillText("Near Loharon Wala Chauraha, Shahjahanpur, UP · WhatsApp/Call: +91 94508 60232",40,H-30);
+ctx.restore&&ctx.restore()})}
+function receipt(i,pid){var r=rows[i];if(!r)return;var p=(r.payments||[]).find(function(x){return sid(x.id)==pid});if(!p)return;
+drawReceipt($("p-cv"),{name:r.name,member_id:r.member_id,planLabel:P[r.plan_key]||r.plan_key,amount:p.amount,paidOn:p.paid_on,receiptNo:(r.member_id||"SL")+"-"+String(p.id).slice(0,6)});
+PD.dataset.m=(r.member_id||"receipt")+"-receipt";
+PD.waBtn=function(){var t="Receipt for "+r.name+" (Member ID "+r.member_id+"): ₹"+p.amount+" received on "+p.paid_on+" — Sarthak Library. Thank you!";window.open("https://wa.me/91"+dg(r.mobile)+"?text="+encodeURIComponent(t),"_blank")};
+PD.showModal()}
 function sharePass(id){var r=rows.find(function(x){return x.id==id});if(!r||!r.member_id)return;
 var e=endD(r),expired=e!="-"&&e<td();
 drawPass($("p-cv"),{name:r.name,member_id:r.member_id,planLabel:P[r.plan_key]||r.plan_key,seat:r.seat,startFmt:r.start_date||"-",endFmt:e,statusLabel:expired?"Expired":"Active",statusColor:expired?"#ff8a80":"#7ee2b8"});
 PD.dataset.m=r.member_id;
 PD.waBtn=function(){var t="Hello "+r.name+", your seat at Sarthak Library is confirmed!\n"+"Member ID: "+r.member_id+"\n"+"Plan: "+(P[r.plan_key]||r.plan_key)+(r.seat?", Seat "+r.seat:"")+"\n"+"Valid: "+(r.start_date||"-")+" to "+e+"\n\n"+"Your Student Pass is attached below \u2014 please save it. You can log in anytime to view or re-download it.";window.open("https://wa.me/91"+dg(r.mobile)+"?text="+encodeURIComponent(t),"_blank")};
 PD.showModal()}
+/* ===== Attendance ===== */
+var ATT=null;
+function attHtml(){if(ATT===null){ATT=[];api("/rest/v1/attendance?select=*&order=checked_in_at.desc,created_at.desc").then(function(r){return r.json()}).then(function(d){ATT=Array.isArray(d)?d:[];if(f=="att"||f=="dash")draw()});return'<div class="em">Loading…</div>'}
+var t=td(),todays=ATT.filter(function(a){return a.checked_in_at===t});
+var body=todays.map(function(a){var r=rows.find(function(x){return x.member_id==a.member_id});return'<tr><td>'+esc(r?r.name:a.member_id)+'</td><td>'+esc(a.member_id)+'</td><td>'+(a.created_at?new Date(a.created_at).toLocaleTimeString():"-")+'</td></tr>'}).join("");
+return'<div class="c">Checked in today: <b>'+todays.length+'</b></div><table><thead><tr><th>Student</th><th>Member ID</th><th>Time</th></tr></thead><tbody>'+(body||'<tr><td colspan="3">No check-ins yet today.</td></tr>')+'</tbody></table>'}
+function checkIn(id){var r=rows.find(function(x){return x.id==id});if(!r||!r.member_id)return;
+api("/rest/v1/attendance",{method:"POST",headers:{Prefer:"resolution=ignore-duplicates,return=minimal"},body:JSON.stringify({member_id:r.member_id,checked_in_at:td()})}).then(function(){ATT=null;alert(r.name+" checked in for today.")})}
+
+/* ===== Referrals ===== */
+function refsHtml(){var by={};rows.forEach(function(r){if(r.referred_by){var k=r.referred_by.trim();if(k)(by[k]=by[k]||[]).push(r)}});
+var keys=Object.keys(by).sort(function(a,b){return by[b].length-by[a].length});
+if(!keys.length)return'<div class="em"><b>No referrals yet.</b> They show up here once a new booking names someone in "Referred by".</div>';
+var body=keys.map(function(k){return'<tr><td>'+esc(k)+'</td><td>'+by[k].length+'</td><td>'+by[k].map(function(r){return esc(r.name)}).join(", ")+'</td></tr>'}).join("");
+return'<table><thead><tr><th>Referred by</th><th>Count</th><th>New students</th></tr></thead><tbody>'+body+'</tbody></table><p class="sub" style="margin-top:10px">Reward manually — e.g. a discount on the referrer\u2019s next renewal via "+ Payment" or "Renew".</p>'}
+
+/* ===== Expenses ===== */
+var EXPS=null;
+function expsHtml(){if(EXPS===null){EXPS=[];api("/rest/v1/expenses?select=*&order=spent_on.desc").then(function(r){return r.json()}).then(function(d){EXPS=Array.isArray(d)?d:[];if(f=="exps"||f=="dash")draw()});return'<div class="em">Loading…</div>'}
+var mon=td().slice(0,7),total=EXPS.filter(function(e){return(e.spent_on||"").slice(0,7)===mon}).reduce(function(s,e){return s+(+e.amount||0)},0);
+var body=EXPS.map(function(e){return'<tr><td>'+esc(e.spent_on)+'</td><td>'+esc(e.category)+'</td><td>\u20b9'+(+e.amount||0)+'</td><td>'+esc(e.note||"-")+'</td><td><button class="x" onclick="delExp('+e.id+')">Delete</button></td></tr>'}).join("");
+return'<div class="c">This month\u2019s expenses: <b>\u20b9'+total+'</b></div><button class="p" onclick="addExp()">+ Add expense</button><table><thead><tr><th>Date</th><th>Category</th><th>Amount</th><th>Note</th><th></th></tr></thead><tbody>'+(body||'<tr><td colspan="5">No expenses logged yet.</td></tr>')+'</tbody></table>'}
+function addExp(){var cat=prompt("Category (e.g. Rent, Electricity, Wi-Fi, Snacks)");if(!cat)return;var amt=prompt("Amount \u20b9");if(!(+amt>0)){alert("Enter an amount greater than 0.");return}var note=prompt("Note (optional)")||null;
+api("/rest/v1/expenses",{method:"POST",body:JSON.stringify({spent_on:td(),category:cat,amount:Math.round(+amt),note:note})}).then(function(){EXPS=null;draw()})}
+function delExp(id){if(!confirm("Delete this expense?"))return;api("/rest/v1/expenses?id=eq."+id,{method:"DELETE"}).then(function(){EXPS=null;draw()})}
+
+/* ===== Dashboard ===== */
+function dashHtml(){var act=rows.filter(function(r){return r.status=="approved"});
+var dueTotal=act.reduce(function(s,r){return s+due(r)},0);
+var collected=act.reduce(function(s,r){return s+paid(r)},0);
+var mon=td().slice(0,7),thisMonthPaid=act.reduce(function(s,r){return s+(r.payments||[]).filter(function(p){return(p.paid_on||"").slice(0,7)===mon}).reduce(function(a,p){return a+(+p.amount||0)},0)},0);
+var expMon=(EXPS||[]).filter(function(e){return(e.spent_on||"").slice(0,7)===mon}).reduce(function(s,e){return s+(+e.amount||0)},0);
+var seated=rows.filter(function(r){return r.status=="approved"&&r.seat}).length;
+var todays=(ATT||[]).filter(function(a){return a.checked_in_at===td()}).length;
+var card=function(label,val){return'<div class="c" style="text-align:center"><div class="sub">'+label+'</div><div style="font-size:26px;font-weight:800">'+val+'</div></div>'};
+if(EXPS===null)expsHtml(); if(ATT===null)attHtml(); // kick off background fetches so the numbers fill in
+return'<div class="g4">'+card("Active students",act.length)+card("Seats filled",seated+" / "+OFFER_SEATS)+card("Pending dues","\u20b9"+dueTotal)+card("Checked in today",todays)+
+card("Collected (all time)","\u20b9"+collected)+card("Collected this month","\u20b9"+thisMonthPaid)+card("Expenses this month","\u20b9"+expMon)+card("Net this month","\u20b9"+(thisMonthPaid-expMon))+'</div>'}
+
 
 function dg(x){return String(x==null?"":x).replace(/\D/g,"")}
 function notifOn(){try{return localStorage.lbNotif==="1"}catch(e){return false}}
@@ -164,24 +227,29 @@ var AP=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\/aadhaar\.
 function draw(){var RM=remMap();backupNote();var ap=rows.filter(function(r){return r.status=="approved"}),col=0,dd=0,np=rows.filter(function(r){return r.status=="pending"}).length;ap.forEach(function(r){col+=paid(r);dd+=Math.max(0,due(r))});
 function m(n){return"₹"+Number(n).toLocaleString("en-IN")}
 $("st").innerHTML='<div class="sc"><small>Active students</small><b>'+ap.length+'</b></div><div class="sc g"><small>Fees collected</small><b>'+m(col)+'</b></div><div class="sc r"><small>Fees due</small><b>'+m(dd)+'</b></div><div class="sc i"><small>New requests</small><b>'+np+'</b></div>';
-var T=[["pending","New requests"],["waiting","Waiting list"],["approved","Students"],["seats","Seat chart"],["upd","Student details"],["rem","Fee reminders"],["due","Fees due"],["exp","Expiring"],["all","All records"]];
+var T=[["dash","Dashboard"],["pending","New requests"],["waiting","Waiting list"],["approved","Students"],["seats","Seat chart"],["refs","Referrals"],["att","Attendance"],["exps","Expenses"],["upd","Student details"],["rem","Fee reminders"],["due","Fees due"],["exp","Expiring"],["all","All records"]];
 $("tabs").innerHTML=T.map(function(t){return'<button class="nv'+(t[0]==f?" on":"")+'" onclick="f=\''+t[0]+'\';draw()"><span>'+t[1]+'</span><i>'+(t[0]=="upd"&&rows.some(nw)?rows.filter(nw).length+" new":(t[0]=="seats"?seatedN():rows.filter(function(r){return vis(r,t[0])}).length))+'</i></button>'}).join("");
 T.forEach(function(t){if(t[0]==f)$("pt").textContent=t[1]});
 var L=rows.filter(function(r){return vis(r,f)&&match(r)});if(f=="upd")L.sort(function(a,b){return(Date.parse(upd(b))||0)-(Date.parse(upd(a))||0)});
 if(f=="seats"){$("o").innerHTML=seatChart();return}
+if(f=="dash"){$("o").innerHTML=dashHtml();return}
+if(f=="refs"){$("o").innerHTML=refsHtml();return}
+if(f=="att"){$("o").innerHTML=attHtml();return}
+if(f=="exps"){$("o").innerHTML=expsHtml();return}
 if(!L.length){$("o").innerHTML='<div class="em"><b>Nothing here</b><br>No records match this view.</div>';return}
 $("o").innerHTML='<table><thead><tr><th>Student</th><th>Plan &amp; seat</th><th>Period</th><th>Fees</th><th>Status</th><th>Actions</th></tr></thead><tbody>'+L.map(function(r){var d=due(r),i="'"+sid(r.id)+"'",ok=r.status=="approved",ex=ok&&r.start_date?dl(r):999;
-var pl=(r.payments||[]).slice().sort(function(a,b){return a.paid_on<b.paid_on?-1:1}).map(function(p){return"₹"+esc(p.amount)+" ("+esc(p.paid_on)+') <a href="#" onclick="dp(\''+sid(p.id)+'\');return false" title="Remove payment">✕</a>'}).join(" · ");
+var pl=(r.payments||[]).slice().sort(function(a,b){return a.paid_on<b.paid_on?-1:1}).map(function(p){return"₹"+esc(p.amount)+" ("+esc(p.paid_on)+') <a href="#" onclick="receipt('+i+',\''+sid(p.id)+'\');return false">Receipt</a> <a href="#" onclick="dp(\''+sid(p.id)+'\');return false" title="Remove payment">✕</a>'}).join(" · ");
 var bs=!ok?(r.status=="waiting"?'<span class="bd in">Waiting</span>':'<span class="bd wn">New request</span>'):ex<0?'<span class="bd no">Expired</span>':ex<=7?'<span class="bd wn">Expires in '+ex+'d</span>':'<span class="bd ok">Active</span>';
 return'<tr><td class="mb"><b>'+(r.member_id?esc(r.member_id)+" · ":"")+esc(r.name)+'</b><span class="sub"><a href="tel:'+esc(dg(r.mobile))+'">'+esc(r.mobile)+"</a>"+(r.exam?" · "+esc(r.exam):"")+"</span>"+(r.notes?'<span class="sub">'+esc(r.notes)+"</span>":"")+
 ((r.father_name||r.address||r.alt_mobile||r.pin)?'<span class="sub">Father: '+esc(r.father_name||"-")+" · Alt mobile: "+esc(r.alt_mobile||"-")+'</span><span class="sub">Address: '+esc(r.address||"-")+(r.pin?" – "+esc(r.pin):"")+"</span>":"")+
+(r.referred_by?'<span class="sub">Referred by: <b>'+esc(r.referred_by)+'</b></span>':"")+
 (upd(r)?'<span class="sub">Student updated: '+esc(fdt(upd(r)))+(nw(r)?' <b class="bd in">NEW</b>':"")+"</span>":"")+
 (ok?'<span class="sub">Aadhaar PDF: '+(r.aadhaar_path?"uploaded "+esc(fdt(r.aadhaar_uploaded_at)):"not uploaded yet")+"</span>":"")+'</td>'+
 '<td data-l="Plan"><span>'+esc(P[r.plan_key]||r.plan_key)+'<span class="sub">'+esc(r.months)+" mo · Seat "+esc(r.seat||"-")+'</span></span></td>'+
 '<td data-l="Period"><span>'+esc(r.start_date||"-")+'<span class="sub">to '+esc(endD(r))+"</span></span></td>"+
 '<td data-l="Fees"><span><b>'+m(r.total||0)+"</b>"+(r.extra?' <small>+ '+m(r.extra)+" deposit</small>":"")+'<span class="sub">Paid '+m(paid(r))+' · <b class="'+(d>0?"due":"")+'">Due '+m(d)+"</b></span>"+(pl?'<span class="sub">'+pl+"</span>":"")+"</span></td>"+
 '<td data-l="Status">'+bs+(ok&&RM[r.id]?'<span class="sub">Reminder opened '+esc(RM[r.id])+"</span>":"")+"</td>"+
-'<td class="at"><div class="ac">'+(ok?"":'<button class="p" onclick="conf('+i+')">Confirm</button>'+(r.status=="waiting"?"":'<button onclick="up('+i+",{status:\'waiting\'})\">Waitlist</button>"))+(ok?'<button onclick="allot('+i+')">Allot seat</button><button class="p" onclick="pay('+i+')">+ Payment</button><button onclick="renew('+i+')">Renew</button><button'+(d>0||ex<=REMIND_DAYS?' class="p"':"")+' onclick="remind('+i+')">Fee reminder</button><button onclick="sms('+i+')">SMS</button><button onclick="inv('+i+')">Login code</button>'+(r.member_id?'<button onclick="sharePass('+i+')">Share pass</button>':""):"")+(r.aadhaar_path?'<button onclick="aad('+i+')">View Aadhaar</button><button class="x" onclick="raad('+i+')">Remove Aadhaar</button>':"")+'<button onclick="vd('+i+')">View details</button><button onclick="wa('+i+')">WhatsApp</button><button onclick="openForm('+i+')">Edit</button><button class="x" onclick="del('+i+')">Delete</button></div></td></tr>'}).join("")+"</tbody></table>"}
+'<td class="at"><div class="ac">'+(ok?"":'<button class="p" onclick="conf('+i+')">Confirm</button>'+(r.status=="waiting"?"":'<button onclick="up('+i+",{status:\'waiting\'})\">Waitlist</button>"))+(ok?'<button onclick="allot('+i+')">Allot seat</button><button class="p" onclick="pay('+i+')">+ Payment</button><button onclick="renew('+i+')">Renew</button><button'+(d>0||ex<=REMIND_DAYS?' class="p"':"")+' onclick="remind('+i+')">Fee reminder</button><button onclick="sms('+i+')">SMS</button><button onclick="inv('+i+')">Login code</button>'+(r.member_id?'<button onclick="sharePass('+i+')">Share pass</button><button onclick="checkIn('+i+')">Check in</button>':""):"")+(r.aadhaar_path?'<button onclick="aad('+i+')">View Aadhaar</button><button class="x" onclick="raad('+i+')">Remove Aadhaar</button>':"")+'<button onclick="vd('+i+')">View details</button><button onclick="wa('+i+')">WhatsApp</button><button onclick="openForm('+i+')">Edit</button><button class="x" onclick="del('+i+')">Delete</button></div></td></tr>'}).join("")+"</tbody></table>"}
 
 /* ===== Seat chart: every seat 1-50 with the student sitting in it ===== */
 var SEATS=50;

@@ -26,16 +26,34 @@ ctx.fillStyle="rgba(244,234,217,.7)";ctx.font="14px Arial, sans-serif";ctx.fillT
 function field(x,y,label,val,color){ctx.fillStyle="rgba(244,234,217,.5)";ctx.font="11px Arial, sans-serif";ctx.fillText(label,x,y);ctx.fillStyle=color||"#fff";ctx.font="700 22px Arial, sans-serif";ctx.fillText(val,x,y+27)}
 field(47,300,"PLAN / SHIFT",d.planLabel||"-");field(400,300,"SEAT NO.",d.seat?("#"+d.seat):"Not assigned yet");field(700,300,"STATUS",d.statusLabel||"Active",d.statusColor);
 field(47,382,"START DATE",d.startFmt||"-");field(400,382,"VALID UNTIL",d.endFmt||"-");
-ctx.strokeStyle="rgba(197,164,109,.4)";ctx.beginPath();ctx.moveTo(46,H-118);ctx.lineTo(W-46,H-118);ctx.stroke();
+ctx.strokeStyle="rgba(197,164,109,.4)";ctx.beginPath();ctx.moveTo(46,H-118);ctx.lineTo(W-166,H-118);ctx.stroke();
 ctx.fillStyle="rgba(244,234,217,.75)";ctx.font="13px Arial, sans-serif";ctx.fillText("Near Loharon Wala Chauraha, Shahjahanpur, UP",47,H-84);ctx.fillText("WhatsApp / Call: +91 94508 60232",47,H-62);
 ctx.fillStyle="rgba(244,234,217,.5)";ctx.font="italic 12px Arial, sans-serif";ctx.fillText("This pass certifies a reserved seat at Sarthak Library for the period shown above.",47,H-36);
-ctx.textAlign="right";ctx.fillStyle="#f4ead9";ctx.font="italic 27px Georgia, serif";ctx.fillText("Sarthak Library",W-47,H-62);
-ctx.strokeStyle="rgba(244,234,217,.45)";ctx.beginPath();ctx.moveTo(W-236,H-50);ctx.lineTo(W-47,H-50);ctx.stroke();
-ctx.font="11px Arial, sans-serif";ctx.fillStyle="rgba(244,234,217,.55)";ctx.fillText("Authorized Signatory",W-47,H-32);ctx.textAlign="left";ctx.restore()})}
+try{if(window.qrMatrix&&d.member_id){var qs=132,qx=W-46-qs,qy=H-118-qs-18,mat=qrMatrix("https://sarthak-library.github.io/?m="+encodeURIComponent(d.member_id)+"#student"),n=mat.length,cell=qs/n;
+ctx.fillStyle="#f4ead9";ctx.fillRect(qx-8,qy-8,qs+16,qs+16);
+ctx.fillStyle="#0d1626";for(var qr=0;qr<n;qr++)for(var qc=0;qc<n;qc++)if(mat[qr][qc])ctx.fillRect(qx+qc*cell,qy+qr*cell,cell+.5,cell+.5);
+ctx.textAlign="center";ctx.fillStyle="rgba(244,234,217,.6)";ctx.font="10px Arial, sans-serif";ctx.fillText("SCAN TO VERIFY",qx+qs/2,qy+qs+22);ctx.textAlign="left"}}catch(e){}
+ctx.restore()})}
+function drawReceipt(cv,d){return PASS_IMGS.rd.then(function(){
+var W=900,H=560,ctx=cv.getContext("2d");cv.width=W;cv.height=H;
+ctx.fillStyle="#fff";ctx.fillRect(0,0,W,H);ctx.strokeStyle="#c5a46d";ctx.lineWidth=3;ctx.strokeRect(10,10,W-20,H-20);
+if(PASS_IMGS.lg.naturalWidth)ctx.drawImage(PASS_IMGS.lg,40,40,70,70);
+ctx.fillStyle="#0d1626";ctx.font="700 26px Georgia, serif";ctx.fillText("SARTHAK LIBRARY",122,68);
+ctx.fillStyle="#9a7b3f";ctx.font="600 14px Georgia, serif";ctx.fillText("& SELF STUDY ZONE",124,90);
+ctx.textAlign="right";ctx.fillStyle="#9a7b3f";ctx.font="700 16px Arial, sans-serif";ctx.fillText("FEE RECEIPT",W-40,60);
+ctx.fillStyle="#555";ctx.font="12px Arial, sans-serif";ctx.fillText("Receipt No. "+d.receiptNo,W-40,80);ctx.fillText("Date: "+d.paidOn,W-40,98);ctx.textAlign="left";
+ctx.strokeStyle="#e3d6bd";ctx.beginPath();ctx.moveTo(40,130);ctx.lineTo(W-40,130);ctx.stroke();
+function field(x,y,l,v){ctx.fillStyle="#999";ctx.font="11px Arial, sans-serif";ctx.fillText(l,x,y);ctx.fillStyle="#111";ctx.font="700 18px Arial, sans-serif";ctx.fillText(v,x,y+24)}
+field(40,180,"RECEIVED FROM",d.name);field(40,240,"MEMBER ID",d.member_id);field(40,300,"PLAN / SHIFT",d.planLabel);
+ctx.fillStyle="#f6f1e6";ctx.fillRect(40,340,W-80,80);ctx.fillStyle="#555";ctx.font="12px Arial, sans-serif";ctx.fillText("AMOUNT RECEIVED (with thanks)",56,366);
+ctx.fillStyle="#0d1626";ctx.font="700 34px Arial, sans-serif";ctx.fillText("₹"+d.amount,56,400);
+ctx.fillStyle="#777";ctx.font="italic 12px Arial, sans-serif";ctx.fillText("Near Loharon Wala Chauraha, Shahjahanpur, UP · WhatsApp/Call: +91 94508 60232",40,H-30);
+ctx.restore&&ctx.restore()})}
+
 
 function rpc(n,b){return fetch(U+"/rest/v1/rpc/"+n,{method:"POST",headers:{apikey:K,"Content-Type":"application/json"},body:JSON.stringify(b)}).then(function(r){if(!r.ok)throw new Error("net");return r.json()})}
 function say(t){$("p-sx").textContent=t||""}
-function route(){var on=location.hash==="#student";$("app").hidden=!on;$("site").hidden=on;if(on){if($("p-L").hidden&&!mem)$("p-L").hidden=false;paintLogin();window.scrollTo(0,0)}}
+function route(){var on=location.hash==="#student";$("app").hidden=!on;$("site").hidden=on;if(on){if($("p-L").hidden&&!mem)$("p-L").hidden=false;paintLogin();try{var qm=new URLSearchParams(location.search).get("m");if(qm&&$("p-sm")&&!$("p-sm").value)$("p-sm").value=qm}catch(e){};window.scrollTo(0,0)}}
 function paintLogin(){$("p-le").textContent="Student portal";$("p-lt").textContent=act?"Activate your account":"Welcome back";
 $("p-lp").textContent=act?"Ask the library desk for your 8-digit activation code, then choose a password.":"See your seat, fees and receipts, and keep your details updated.";
 $("p-lh").textContent=act?"First-time activation":"Student login";$("p-sL").hidden=false;
@@ -73,7 +91,7 @@ S.innerHTML='<div class="ah"><a class="lgo" href="#top"><img src="/logo-96.webp"
 '<h3>Your student pass</h3><div class="c" style="padding:14px"><canvas id="p-cv" style="width:100%;height:auto;display:block;border-radius:14px"></canvas><button class="btn sm" style="margin-top:12px" onclick="LP.dlPass()">Download my pass (PNG)</button></div>'+
 '<div class="s"><div><small>Seat</small><br><strong>'+esc(d.seat||"-")+'</strong></div><div><small>Fee paid</small><br><strong>₹'+paid+'</strong></div><div><small>Due</small><br><strong class="'+(due?"due":"")+'">₹'+due+'</strong></div></div>'+
 '<div class="c"><strong>Plan:</strong> '+esc(PL[d.plan_key]||d.plan_key)+' · '+esc(d.months)+' month(s)<br><strong>Start date:</strong> '+esc(d.start_date||"-")+'<br><strong>Plan ends:</strong> '+(endOf(d)?esc(fdate(endOf(d))):"-")+(d.extra_days?' <span class="bd ok">+'+esc(d.extra_days)+' day(s) from library holidays</span>':"")+'<br><strong>Total fee:</strong> ₹'+esc(d.total||0)+'</div>'+
-'<h3>Payments</h3><div class="c">'+((d.payments||[]).length?d.payments.map(function(p){return esc(p.paid_on)+' — ₹'+esc(p.amount)}).join("<br>"):"No payments recorded yet.")+'</div>'+
+'<h3>Payments</h3><div class="c">'+((d.payments||[]).length?d.payments.map(function(p,pi){return esc(p.paid_on)+' — ₹'+esc(p.amount)+' <a href="#" onclick="LP.dlReceipt('+pi+');return false">Receipt</a>'}).join("<br>"):"No payments recorded yet.")+'</div>'+
 '<h3>Your details</h3><div class="c">Your registration details (father\'s name, address, alternate mobile, PIN) are collected through the library\'s registration form. '+(FORM?'<a href="'+FORM+'" target="_blank" rel="noopener">Fill or update the registration form</a>':"")+'</div>'+AAD(d);
 var pe=endOf(d),today=new Date(),td0=new Date(Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())),expired=pe&&pe<td0;
 drawPass($("p-cv"),{name:d.name,member_id:d.member_id,planLabel:PLS[d.plan_key]||d.plan_key,seat:d.seat,startFmt:d.start_date?fdate(d.start_date):"-",endFmt:pe?fdate(pe):"-",statusLabel:expired?"Expired":"Active",statusColor:expired?"#ff8a80":"#7ee2b8"});paintBell()}
@@ -98,6 +116,8 @@ fetch(U+"/functions/v1/aadhaar-upload",{method:"POST",headers:{apikey:K},body:fd
 if(x.s===200&&x.j.ok){o.textContent="Uploaded ✓";$("p-af").value="";$("p-ac").checked=false;$("p-ab").disabled=true;$("p-as").innerHTML="Uploaded on <strong>"+esc(fdate(x.j.uploaded_at))+"</strong>. You can upload again to replace it.";return}
 var e=x.j&&x.j.error;o.textContent=e==="login"?"Your login could not be verified. Please log in again.":e==="too_large"?"The file is larger than 2 MB.":e==="not_pdf"?"This does not look like a valid PDF.":e==="unsafe_pdf"?"This PDF contains active content and was rejected. Please upload a plain scan or the PDF downloaded from UIDAI.":"Could not upload right now. Please try again."}).catch(function(){o.textContent="Could not upload. Check your internet."})},
 dlPass:function(){downloadCanvas($("p-cv"),(mem||"pass")+".png")},
+dlReceipt:function(pi){if(!CS||!CS.payments||!CS.payments[pi])return;var p=CS.payments[pi],cv=document.createElement("canvas");
+drawReceipt(cv,{name:CS.name,member_id:CS.member_id,planLabel:PLS[CS.plan_key]||CS.plan_key,amount:p.amount,paidOn:p.paid_on,receiptNo:(CS.member_id||"SL")+"-"+pi}).then(function(){downloadCanvas(cv,(CS.member_id||"receipt")+"-receipt-"+pi+".png")})},
 out:function(){mem=pw="";CS=null;$("p-S").hidden=true;$("p-S").innerHTML="";$("p-sp").value="";$("p-L").hidden=false;location.hash="#top"}
 };
 $("p-sL").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();LP.sGo()}});
