@@ -605,12 +605,92 @@ body.lock{overflow:hidden}
   .tools .btn.sm:not(.ghost){display:none}
   .cn{padding:32px 20px}
   .hero .tag{max-width:none}
-  section{padding:64px 0}
-  .brand-band{padding-bottom:64px}
+  section{padding:60px 0}
+  .brand-band{padding-bottom:60px}
   .wrap{padding:48px 20px}
 }
+
+/* ---------- phone refinements: calmer rhythm, bigger tap targets ---------- */
+@media(max-width:600px){
+  /* headings scale down a touch so long titles don't orphan a single word */
+  h1{letter-spacing:-.02em}
+  .hero h1,.hero .h1{font-size:clamp(2.15rem,9.2vw,3rem);line-height:1.06}
+  .hero{padding:44px 0 52px}
+  .hero p,.hero .lede{font-size:16px;line-height:1.62}
+  .hero .g{gap:32px}
+  .eb{margin-bottom:14px}
+
+  /* stack the two hero buttons and give them equal weight */
+  .hero .cta{gap:10px}
+  .hero .cta .btn{width:100%;justify-content:center}
+
+  /* every tappable row gets a comfortable 48px floor */
+  .fg>div{padding:24px 20px}
+  .faq button,.qa button{min-height:52px}
+  .more ul a{padding:11px 0}
+
+  /* touch feedback: a light, quick press instead of nothing at all */
+  .btn,.pg a,.pg button,.pc,.faq button,.qa button,.ofr a{touch-action:manipulation}
+  @media(hover:none){
+    .btn:active,.pg button:active,.faq button:active,.qa button:active{transform:scale(.985);transition:transform .1s}
+    .pg a:active,.more ul a:active{opacity:.72;transition:opacity .1s}
+  }
+
+  /* hero stats: allow the row to wrap gracefully instead of clipping */
+  .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:32px}
+  .stats>div{padding:16px 14px 0 0;margin-right:0;border-right:1px solid var(--hair);min-width:0}
+  .stats>div:nth-child(3n){border-right:0;padding-right:0}
+  .stats b{font-size:22px;letter-spacing:-.02em;overflow-wrap:anywhere}
+  .stats span{font-size:11.5px;line-height:1.35;display:block}
+
+  /* booking form: full-width fields, comfortable rhythm */
+  .form{padding:22px 18px;gap:16px}
+  .form input,.form select{font-size:16px;min-height:50px}
+  .form .chk{padding-bottom:0!important;align-self:auto!important}
+  .sp span{font-size:11.5px;letter-spacing:.04em}
+  .nav{flex-direction:column}
+  .nav .btn{width:100%}
+  .total{flex-direction:column;align-items:flex-start;gap:2px}
+  .total b{font-size:26px}
+  /* keep the last controls clear of the floating WhatsApp / back-to-top buttons */
+  .bk{padding-bottom:110px}
+  .form .chk{align-items:flex-start;line-height:1.45}
+  .form .chk input{margin-top:3px}
+
+  /* long body copy is easier on the eye at a slightly tighter measure */
+  .prose p,.sec p{max-width:60ch}
+
+  /* the focus timer card shouldn't dominate the fold */
+  .focus{padding:20px 18px}
+
+  /* keep the sticky header compact and legible */
+  nav>.w{padding:10px 16px}
+  .logo{font-size:16px}
+
+  /* breadcrumb strip shouldn't add height on phones */
+  .crumbs{font-size:12.5px;padding:10px 0}
+
+  /* tables and key/value lists breathe instead of clipping */
+  .kf{font-size:14px}
+  .kf dt{font-size:12px;letter-spacing:.06em}
+}
+@media(max-width:420px){
+  .w{padding:0 16px}
+  .hero h1,.hero .h1{font-size:clamp(2rem,9.8vw,2.6rem)}
+  .hero{padding:36px 0 44px}
+  section{padding:52px 0}
+  .wrap{padding:40px 16px}
+  .btn{font-size:15px}
+  /* announcement bar: one line, softer */
+  .ofr{font-size:11.5px;letter-spacing:.02em}
+}
 @media(max-width:400px){.logo img{width:32px;height:32px}.tools{gap:8px}.logo{white-space:nowrap}nav .w{gap:10px}}
-@media(max-width:380px){.tools .btn.sm{display:none}}
+@media(max-width:380px){.tools .btn.sm{display:none}
+  /* very small phones: keep the three hero stats inside the viewport */
+  .stats b{font-size:19px}
+  .stats span{font-size:11px}
+}
+
 
 /* ---------- motion and print ---------- */
 @media(prefers-reduced-motion:reduce){
