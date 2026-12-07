@@ -1,39 +1,20 @@
 (function(){
 var NUM="919450860232",$=function(i){return document.getElementById(i)};
-var plans=[["Full day shift","8:00 AM – 8:00 PM",400,500]],KEYS=["full"];
+var plans=[["Full day","8:00 AM – 8:00 PM",500,500]],KEYS=["full"];
 var sel=0,dur=1;
 function fmt(n){return"₹"+Math.round(n).toLocaleString("en-IN")}
 var DISC={1:1,3:.9,6:.85};
 function sync(){var p=+$("pl").value,u=+$("du").value;sel=(p>=0&&p<plans.length)?p:0;dur=DISC[u]?u:1}
-function offerOpen(){var o=window.__offer;return !o||o.left>0}
-function unit(){return offerOpen()?plans[sel][2]:plans[sel][3]}
-function total(){var d=DISC[dur]||1;return unit()*dur*d}
+function total(){var d=DISC[dur]||1;return plans[sel][2]*dur*d}
 function render(){
 sync();
-var open=offerOpen(),u=fmt(unit());
-$("pg").innerHTML=plans.map(function(p,i){
-  var on=i==sel;
-  return '<div class="pc'+(on?" on":"")+'" data-i="'+i+'">'
-    +'<div class="t"><h2 class="plan-name">'+p[0]+'</h2>'
-    +'<span class="bd">'+(open?"Save ₹100 · first 20":"Regular fee")+'</span></div>'
-    +'<div class="h">'+p[1]+'</div>'
-    +'<div class="pr">'+u+'<small>/ month</small></div>'
-    +'<div class="old">'+(open?"Regular fee <s>"+fmt(p[3])+"</s>":"Opening offer has ended")+'</div>'
-    +'<div class="s">The whole day, 12 hours, one personal seat</div>'
-    +'<button class="btn'+(on?"":" ghost")+'" type="button" aria-pressed="'+on+'" aria-label="'+(on?"Selected: ":"Choose ")+p[0]+' plan">'+(on?"Selected ✓":"Choose plan")+'</button></div>';
-}).join("");
-if($("pl").dataset.u!==u){$("pl").innerHTML=plans.map(function(p,i){return '<option value="'+i+'">'+p[0]+' · '+u+'</option>'}).join("");$("pl").dataset.u=u;}
-$("pl").value=sel;$("du").value=dur;
-$("tl").textContent="Total for "+dur+(dur==1?" month":" months");
-$("tv").textContent=fmt(total());
-var q=plans[sel],sv=q[3]*dur-total();
-$("sv").textContent=sv>0?"You save "+fmt(sv)+" compared with regular fees.":"";
-}
+$("pg").innerHTML=plans.map(function(p,i){return'<div class="pc'+(i==sel?" on":"")+'" data-i="'+i+'"><div class="t"><h3>'+p[0]+"</h3>"+(p[3]>p[2]?'<span class="bd">Save '+fmt(p[3]-p[2])+'</span>':'')+'</div><div class="h">'+p[1]+'</div><div class="pr">'+fmt(p[2])+'<small>/ month</small></div>'+(p[3]>p[2]?'<div class="old">Regular '+fmt(p[3])+'</div>':'')+'<div class="s">'+["Best for a full day of prep"][i]+'</div><button class="btn'+(i==sel?"":" ghost")+'" type="button" aria-pressed="'+(i==sel)+'" aria-label="'+(i==sel?"Selected: ":"Choose ")+p[0]+' plan">'+(i==sel?"Selected ✓":"Choose plan")+'</button></div>'}).join("");
+if(!$("pl").options.length)$("pl").innerHTML=plans.map(function(p,i){return"<option value="+i+">"+p[0]+" · "+fmt(p[2])+"</option>"}).join("");$("pl").value=sel;$("du").value=dur;
+$("tl").textContent="Total for "+dur+(dur==1?" month":" months");$("tv").textContent=fmt(total());var q=plans[sel],sv=(q[3]||q[2])*dur-total();$("sv").textContent=sv>0?"You save "+fmt(sv)+" compared with regular fees.":"";}
 function link(){var t="Hello Sarthak Library, I want to reserve a seat.\nName: "+($("nm").value||"-")+"\nMobile: "+($("mob").value||"-")+"\nPreparing for: "+$("pf").value+"\nPlan: "+plans[sel][0]+"\nDuration: "+dur+" month(s)\nStart date: "+($("sd").value||"-")+"\nFree trial: "+($("tr").checked?"Yes":"No")+"\nAgreed to Terms: "+($("tc")&&$("tc").checked?"Yes":"No")+"\nEstimated fee: "+fmt(total())+"\nReferrer: "+($("rf").value||"-");$("sw").href="https://wa.me/"+NUM+"?text="+encodeURIComponent(t);var v=$("sd").value;$("psn").textContent=v?v.split("-").reverse().join("-"):"-"}
 $("pg").onclick=function(e){var c=e.target.closest(".pc");if(c){$("pl").value=+c.dataset.i;render();if(e.target.closest("button"))$("booking").scrollIntoView()}};
 ["pl","du"].forEach(function(i){["change","input","click","keyup"].forEach(function(ev){$(i).addEventListener(ev,function(){var a=sel,b=dur;sync();if(a!==sel||b!==dur)render()})})});
 addEventListener("pageshow",function(){render();link()});
-document.addEventListener("offerchange",function(){render();link()});
 ["nm","mob","pf","rf","sd","tr","tc"].forEach(function(i){if($(i))$(i).addEventListener("input",link);if($(i))$(i).addEventListener("change",link)});
 $("mob").addEventListener("input",function(){this.value=this.value.replace(/\D/g,"")});
 $("nm").addEventListener("input",function(){$("pn").textContent=this.value||"Your name"});

@@ -1,6 +1,6 @@
 # Sarthak Library and Self Study Zone
 
-> A quiet self-study library in Shahjahanpur, Uttar Pradesh, India, with 50 personal seats, 100 Mbps Wi-Fi, RO drinking water, CCTV and a strict silence rule. Open every day, 8:00 AM to 8:00 PM. Students preparing for UPSC / State PCS, SSC, Defence (NDA, CDS, Agniveer), Police, Banking and college exams study here. The full day shift is ₹500 a month.
+> A quiet self-study library in Shahjahanpur, Uttar Pradesh, India, with 50 personal seats, 100 Mbps Wi-Fi, RO drinking water, CCTV and a strict silence rule. Open every day, 8:00 AM to 8:00 PM. Students preparing for UPSC / State PCS, SSC, Defence (NDA, CDS, Agniveer), Police, Banking and college exams study here. The Full day plan is ₹500 per month.
 
 ## Key facts
 - Name: Sarthak Library and Self Study Zone (also called Sarthak Library)
@@ -9,12 +9,12 @@
 - Opening hours: every day, 8:00 AM to 8:00 PM
 - Type of place: self-study library. Members study independently with their own material.
 - Seats: 50 personal seats. The library assigns a seat when a booking is confirmed.
-- Shift: one full day shift, 8:00 AM to 8:00 PM.
-- Fee: full day shift ₹500 per month, or ₹400 with the opening offer for the first 20 students.
+- Plan: one Full day plan, 8:00 AM to 8:00 PM.
+- Fees: Full day plan ₹500 per month.
 - Longer plans: 3 months saves 10%, 6 months saves 15%.
 - Free trial: 2 days for new students.
 - Facilities: 100 Mbps Wi-Fi, RO-purified drinking water, CCTV surveillance, silent study environment, individual study desks.
-- Library rules: phone on silent and calls outside, speak softly, sit only on your own seat and in your own shift, keep desk and floor clean, no loud music or group study.
+- Library rules: phone on silent and calls outside, speak softly, sit only on your own seat, keep desk and floor clean, no loud music or group study.
 - How to reserve: use the booking form on the Plans & fees page, https://sarthak-library.github.io/plans.html#booking (choose plan and start date, enter name and mobile), which opens a ready-to-send WhatsApp message; the team then calls to confirm and invites you for a visit. Walk-ins are welcome any day.
 - Members can log in to the student portal on the home page (https://sarthak-library.github.io/#student) with their Member ID to see their seat, fees and payments.
 - Offers and prices can change. Confirm current fees, availability and trial terms by phone before visiting.
@@ -22,16 +22,16 @@
 ## Main pages
 - [Home](https://sarthak-library.github.io/): Overview, quick answers, free study timer and student portal.
 - [About](https://sarthak-library.github.io/about.html): Who the library is for, what members get, rules and opening hours.
-- [Plans & fees](https://sarthak-library.github.io/plans.html): Shift prices, longer-plan savings and the seat booking form.
+- [Plans & fees](https://sarthak-library.github.io/plans.html): Plan price, longer-plan savings and the seat booking form.
 - [FAQ](https://sarthak-library.github.io/faq.html): Fees, timings, free trial, seats and concessions.
 - [Facilities](https://sarthak-library.github.io/facilities.html): Seating, Wi-Fi, RO water, CCTV and silence rules.
 - [Privacy](https://sarthak-library.github.io/privacy.html): How booking requests, the student portal and browser storage are handled.
-- [Terms](https://sarthak-library.github.io/terms.html): Seats, shifts, fees, refunds, library rules, student portal and Aadhaar handling.
+- [Terms](https://sarthak-library.github.io/terms.html): Seats, timings, fees, refunds, library rules, student portal and Aadhaar handling.
 - [Contact](https://sarthak-library.github.io/contact.html): Address, phone and directions.
 - [Best Library in Shahjahanpur](https://sarthak-library.github.io/best-library-in-shahjahanpur.html): Looking for a quiet self-study library in Shahjahanpur? Explore personal seating, 100 Mbps Wi-Fi, RO water and CCTV at Sarthak Library.
 - [Self-Study Library Near Me in Shahjahanpur](https://sarthak-library.github.io/best-library-near-me-shahjahanpur.html): Searching for a library near you in Shahjahanpur? Find Sarthak Library in Gangapuram Colony, Tilhar Zai, with personal seats and daily study hours.
-- [Study Hall in Shahjahanpur](https://sarthak-library.github.io/study-hall-shahjahanpur.html): Looking for a study hall in Shahjahanpur? Explore a quiet self-study space with personal seating, Wi-Fi, RO water and daily shifts.
-- [Competitive Exam Study Library in Shahjahanpur](https://sarthak-library.github.io/competitive-exam-library-shahjahanpur.html): A self-study space in Shahjahanpur for competitive exam preparation, with personal seating, Wi-Fi, RO water and daily study shifts.
+- [Study Hall in Shahjahanpur](https://sarthak-library.github.io/study-hall-shahjahanpur.html): Looking for a study hall in Shahjahanpur? Explore a quiet self-study space with personal seating, Wi-Fi, RO water and full-day hours.
+- [Competitive Exam Study Library in Shahjahanpur](https://sarthak-library.github.io/competitive-exam-library-shahjahanpur.html): A self-study space in Shahjahanpur for competitive exam preparation, with personal seating, Wi-Fi, RO water and full-day study hours.
 - [SSC Exam Self-Study Library in Shahjahanpur](https://sarthak-library.github.io/ssc-exam-library-shahjahanpur.html): Preparing for SSC CGL, CHSL or MTS? Study at your own pace at Sarthak Library, Shahjahanpur, with personal seats, 100 Mbps Wi-Fi, RO water and CCTV.
 - [Banking Exam Self-Study Library in Shahjahanpur](https://sarthak-library.github.io/banking-exam-library-shahjahanpur.html): Prepare for IBPS, SBI and other banking exams at Sarthak Library, a quiet self-study space in Shahjahanpur with personal seats, fast Wi-Fi and CCTV.
 - [Defence Exam Self-Study Library in Shahjahanpur](https://sarthak-library.github.io/defence-exam-library-shahjahanpur.html): A quiet self-study space in Shahjahanpur for NDA, CDS, Agniveer and other defence exam aspirants. Personal seats, fast Wi-Fi, RO water and CCTV security.

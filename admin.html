@@ -518,7 +518,7 @@ var OFFER_SEATS=20;  /* opening-offer seats (also set in the Supabase offer_stat
 var JOIN_FEE=0;       /* one-time joining fee / deposit added when you Confirm a student, e.g. 100 */
 var CHANNEL_URL="";   /* paste your WhatsApp Channel link here (optional) */
 var SB="https://bypixbchtdyimshlnbkn.supabase.co",SK="sb_publishable_jURYK2fzBX1ZJnt5n8bLXw_f1TkxO8h",tok=sessionStorage.t,rows=[],f="dash",$=function(i){return document.getElementById(i)},D=$("D");
-var P={"1":"Shift 1 (8-2)","2":"Shift 2 (2-8)","full":"Full day"},PR={"1":400,"2":400,"full":700},DS={1:1,3:.9,6:.85};
+var P={"1":"Shift 1 (8-2)","2":"Shift 2 (2-8)","full":"Full day"},PR={"1":500,"2":500,"full":500},DS={1:1,3:.9,6:.85};
 var F=[["name","Student name"],["mobile","Mobile (10 digits)"],["father_name","Father name"],["alt_mobile","Alternate mobile"],["address","Address"],["pin","PIN code"],["exam","Exam / course"],["referred_by","Referred by"],["seat","Seat (1-50, blank = none)"],["start_date","Start date","date"],["total","Total fee ₹","number"],["extra","Deposit / joining fee ₹ (optional)","number"],["notes","Notes (optional)"]];
 function api(p,o){o=o||{};o.headers={apikey:SK,Authorization:"Bearer "+(tok||SK),"Content-Type":"application/json",Prefer:"return=minimal"};return fetch(SB+p,o)}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
@@ -1107,7 +1107,7 @@ VIEWS.reports=function(){
   return '<div class="g4">'+kpi("Collected (all time)",money(collected),"g","")+kpi("Billed (all time)",money(billed),"","")+kpi("Collection rate",rate+"%",rate>=80?"g":"r","paid ÷ billed")+'</div>'
     +'<div class="card" style="margin-bottom:16px"><h2>Income vs expenses · 6 months</h2><p>Income '+money(totalInc)+' · Expenses '+money(totalExp)+' · Net '+money(totalInc-totalExp)+'</p>'+barChart()+'</div>'
     +'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">'
-    +'<div class="card"><h2>Plan mix</h2><p>Active members by shift.</p>'+mix(planMix,["var(--accent)","var(--ok)","var(--info)"])+'<div style="height:12px"></div></div>'
+    +'<div class="card"><h2>Plan mix</h2><p>Active members by plan.</p>'+mix(planMix,["var(--accent)","var(--ok)","var(--info)"])+'<div style="height:12px"></div></div>'
     +'<div class="card"><h2>What students prepare for</h2><p>Top exam choices among active members.</p>'+mix(examMix,["var(--accent)","var(--info)","var(--warn)","var(--ok)","#a78bfa","#f472b6"])+'<div style="height:12px"></div></div>'
     +'</div>'
     +'<div class="card" style="margin-top:16px"><h2>Operations</h2><p>Snapshot of the library right now.</p>'
@@ -1331,9 +1331,9 @@ else t+="Your seat is CONFIRMED.\nMember ID: "+r.member_id+"\nPlan: "+P[r.plan_k
 else if(r.status=="waiting")t+="You are on our waiting list. We will message you as soon as a seat is free.";
 else t+="We received your seat request. We will confirm it shortly.";
 window.open("https://wa.me/91"+dg(r.mobile)+"?text="+encodeURIComponent(t),"_blank")}
-function openForm(id){var r=id?rows.find(function(x){return x.id==id}):{status:"approved",plan_key:"1",months:1};D.dataset.id=id||"";$("dt").textContent=id?"Edit student":"Add student";$("de").textContent="";
+function openForm(id){var r=id?rows.find(function(x){return x.id==id}):{status:"approved",plan_key:"full",months:1};D.dataset.id=id||"";$("dt").textContent=id?"Edit student":"Add student";$("de").textContent="";
 function sel(k,o,l){return"<label>"+l+'<select id="f_'+k+'">'+o.map(function(x){return'<option value="'+x[0]+'">'+x[1]+"</option>"}).join("")+"</select></label>"}
-$("df").innerHTML=F.map(function(x){return'<label>'+x[1]+'<input id="f_'+x[0]+'" type="'+(x[2]||"text")+'"></label>'}).join("")+sel("plan_key",[["1","Shift 1"],["2","Shift 2"],["full","Full day"]],"Plan")+sel("months",[[1,"1 month"],[3,"3 months"],[6,"6 months"]],"Duration")+sel("status",[["pending","New request"],["waiting","Waiting list"],["approved","Confirmed student"]],"Status");
+$("df").innerHTML=F.map(function(x){return'<label>'+x[1]+'<input id="f_'+x[0]+'" type="'+(x[2]||"text")+'"></label>'}).join("")+sel("plan_key",[["full","Full day"]].concat(r.plan_key=="1"||r.plan_key=="2"?[[r.plan_key,P[r.plan_key]]]:[]),"Plan")+sel("months",[[1,"1 month"],[3,"3 months"],[6,"6 months"]],"Duration")+sel("status",[["pending","New request"],["waiting","Waiting list"],["approved","Confirmed student"]],"Status");
 F.concat([["plan_key"],["months"],["status"]]).forEach(function(x){$("f_"+x[0]).value=r[x[0]]==null?"":r[x[0]]});
 if(!id)$("f_total").value=calc();["f_plan_key","f_months"].forEach(function(k){$(k).onchange=function(){$("f_total").value=calc()}});D.showModal()}
 function calc(){return Math.round(PR[$("f_plan_key").value]*$("f_months").value*DS[$("f_months").value])}
