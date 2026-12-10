@@ -48,6 +48,10 @@
 - [Study Habits That Actually Improve Exam Scores](https://sarthak-library.github.io/study-habits-for-exam-prep.html): Evidence-based study habits for competitive exams: fixed hours, active recall, spaced revision, focused sessions, sleep, and how to measure whether a week worked.
 
 ## Free study tools
+- [Free Student Tools: Exam Calculators, Typing Test, Timers](https://sarthak-library.github.io/free-tools.html): Free tools for exam aspirants: govt exam age calculator, negative marking calculator, typing speed test and five study timers. No sign-up, works on any phone.
+- [Govt Exam Age Calculator (SSC, UP Police, UPSSSC, UPSC)](https://sarthak-library.github.io/exam-age-calculator.html): Exact age in years, months and days on any cut-off date, with a quick check against common government exam age ranges.
+- [Exam Marks and Negative Marking Calculator (SSC, UPSSSC, UPSC, RRB)](https://sarthak-library.github.io/negative-marking-calculator.html): Final score, percentage, accuracy, unattempted questions and marks lost to negative marking, with common exam presets.
+- [Free Online Typing Speed Test for SSC and UPSSSC Exams (WPM)](https://sarthak-library.github.io/typing-speed-test.html): 1, 2, 5 and 10 minute English typing tests with live WPM, net WPM, accuracy and error count. Runs in the browser.
 - [Study Timer Online for Students](https://sarthak-library.github.io/study-timer.html): Free study timer for students and exam aspirants. Choose 25, 45, 60 or 90 minute focus blocks, add a custom time, and study without distractions.
 - [25 Minute Timer Online](https://sarthak-library.github.io/25-minute-timer.html): Free 25 minute timer online with alarm. Perfect for Pomodoro study sessions. Also set 5, 10 or 15 minutes. Start, pause and reset instantly.
 - [Pomodoro Timer Online: Free 25/5 Study Timer](https://sarthak-library.github.io/pomodoro-timer.html): Free online Pomodoro timer for students: 25 minutes focus, 5 minute break, long break after 4 sessions. Works on phone and laptop, no sign-up.
