@@ -95,7 +95,7 @@ ${pn}
 export function render(a, all) {
   // #site is the wrapper the shared chrome and footer live inside (the shell
   // opens it right after <body>); TAIL closes it, so it must be opened here.
-  return rel(head(a) + '</head>\n<body><div id="site">' + body(a, all) + TAIL);
+  return rel(head(a) + '</head>\n<body><a class="skip" href="#main">Skip to content</a><div id="site">' + body(a, all) + TAIL);
 }
 
 function navPair(a, all) {
