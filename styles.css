@@ -201,7 +201,7 @@ h2{font-size:var(--fs-h2);max-width:24em;letter-spacing:-.026em;line-height:1.06
 .fg>div:nth-last-child(-n+3){border-bottom:0}
 .ib{display:block;color:var(--fg);margin-bottom:20px}
 .ib .ic{width:22px;height:22px;stroke-width:1.4}
-.fg h3{font-size:var(--fs-md);margin-bottom:8px;letter-spacing:-.012em}
+.fg h2,.fg h3{font-size:var(--fs-md);margin-bottom:8px;letter-spacing:-.012em}
 .fg p{margin:0;font-size:var(--fs-sm);line-height:1.6;color:var(--mut)}
 @media(max-width:900px){.fg{grid-template-columns:1fr 1fr}.fg>div{border-right:1px solid var(--line)!important}.fg>div:nth-child(2n){border-right:0!important}.fg>div:nth-last-child(-n+3){border-bottom:1px solid var(--line)!important}.fg>div:nth-last-child(-n+2){border-bottom:0!important}}
 @media(max-width:600px){.fg{grid-template-columns:1fr}.fg>div{border-right:0!important;border-bottom:1px solid var(--line)!important;padding:26px 24px}.fg>div:last-child{border-bottom:0!important}}
@@ -209,7 +209,7 @@ h2{font-size:var(--fs-h2);max-width:24em;letter-spacing:-.026em;line-height:1.06
 /* house rules: the dark panel */
 .rules{background:var(--deep);color:var(--on-deep);border-radius:var(--r-xl);padding:52px;display:grid;grid-template-columns:1fr 1.45fr;gap:52px;margin-top:48px;box-shadow:0 30px 70px -40px rgba(20,23,29,.5)}
 .rules .eb{color:rgba(244,241,233,.5)}
-.rules h3{font:400 var(--fs-3xl)/1.15 var(--display);letter-spacing:-.024em;margin:12px 0;color:var(--on-deep)}
+.rules h2,.rules h3{font:400 var(--fs-3xl)/1.15 var(--display);letter-spacing:-.024em;margin:12px 0;color:var(--on-deep)}
 .rules p{margin:0;font-size:var(--fs-sm);line-height:1.62;color:var(--on-deep-mut);max-width:34ch}
 .rules ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:18px 32px;font-size:var(--fs-sm);align-content:center;color:var(--on-deep)}
 .rules li{display:flex;gap:11px;line-height:1.5}
@@ -280,7 +280,7 @@ html[data-theme=dark] .sv{color:#7FD1A8}
 
 /* visit card */
 .visit{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:var(--r-card);padding:32px}
-.visit h3{font:400 var(--fs-2xl)/1.2 var(--display);margin-bottom:8px}
+.visit h2,.visit h3{font:400 var(--fs-2xl)/1.2 var(--display);margin-bottom:8px}
 .visit .sm{font-size:var(--fs-xs);margin:0 0 22px;color:var(--mut)}
 .visit .row{display:flex;gap:12px;font-size:var(--fs-sm);margin-bottom:16px;color:var(--mut)}
 .visit .ic{width:17px;height:17px;margin-top:3px;color:var(--acc);stroke-width:1.5}
@@ -591,6 +591,10 @@ body.lock{overflow:hidden}
 .land .cn p{max-width:56ch;margin-left:0}
 .land .cn .cta{justify-content:flex-start}
 .land .cn h2{max-width:none}
+/* the Visit box sits inside .prose, whose paragraph/link colours would otherwise make it dark-on-dark */
+.prose .cn p{color:var(--on-deep-mut);font-size:var(--fs-md);line-height:1.6}
+.prose .cn p strong,.prose .cn p a:not(.btn){color:var(--on-deep)}
+.prose .cn p a:not(.btn):hover{color:#fff}
 @media(max-width:600px){.land{padding-top:36px}.land .cn{padding:32px 24px}}
 
 /* ---------- small screens ---------- */
@@ -703,3 +707,9 @@ body.lock{overflow:hidden}
   footer{background:#fff;color:#000}
   a{text-decoration:underline}
 }
+
+/* exam-tip articles: contextual link to the matching local library page */
+.rail-card .local{margin:14px 0 0}
+.rail-card .local a{color:var(--fg);text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:3px}
+.cn .local{margin:22px auto 0;font-size:var(--fs-sm)}
+.cn .local a{color:var(--on-deep);text-decoration:underline;text-decoration-color:rgba(242,238,228,.4);text-underline-offset:3px}
