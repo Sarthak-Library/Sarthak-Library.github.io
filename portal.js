@@ -9,44 +9,44 @@ function downloadCanvas(cv,name){var a=document.createElement("a");a.href=cv.toD
 function drawPass(cv,d){return PASS_IMGS.rd.then(function(){
 var W=1050,H=650,ctx=cv.getContext("2d");cv.width=W;cv.height=H;ctx.save();ctx.beginPath();var rr=24;
 ctx.moveTo(rr,0);ctx.arcTo(W,0,W,H,rr);ctx.arcTo(W,H,0,H,rr);ctx.arcTo(0,H,0,0,rr);ctx.arcTo(0,0,W,0,rr);ctx.closePath();ctx.clip();
-ctx.fillStyle="#0d1626";ctx.fillRect(0,0,W,H);
+ctx.fillStyle="#0A0A0A";ctx.fillRect(0,0,W,H);
 if(PASS_IMGS.bn.naturalWidth){var iw=PASS_IMGS.bn.naturalWidth,ih=PASS_IMGS.bn.naturalHeight,ir=iw/ih,cr=W/H,sw,sh,sx,sy;
 if(ir>cr){sh=ih;sw=ih*cr;sx=(iw-sw)/2;sy=0}else{sw=iw;sh=iw/cr;sx=0;sy=(ih-sh)/2}
 ctx.globalAlpha=.16;ctx.drawImage(PASS_IMGS.bn,sx,sy,sw,sh,0,0,W,H);ctx.globalAlpha=1}
-var g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,"rgba(13,22,38,.55)");g.addColorStop(.45,"rgba(13,22,38,.88)");g.addColorStop(1,"rgba(13,22,38,.97)");ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
-ctx.strokeStyle="#c5a46d";ctx.lineWidth=3;ctx.strokeRect(11,11,W-22,H-22);ctx.strokeStyle="rgba(197,164,109,.5)";ctx.lineWidth=1;ctx.strokeRect(19,19,W-38,H-38);
-if(PASS_IMGS.lg.naturalWidth){ctx.save();ctx.beginPath();ctx.arc(98,102,52,0,Math.PI*2);ctx.clip();ctx.drawImage(PASS_IMGS.lg,46,50,104,104);ctx.restore();ctx.strokeStyle="#c5a46d";ctx.lineWidth=2;ctx.beginPath();ctx.arc(98,102,52,0,Math.PI*2);ctx.stroke()}
-ctx.fillStyle="#f4ead9";ctx.font="700 33px Georgia, serif";ctx.fillText("SARTHAK LIBRARY",168,92);
-ctx.fillStyle="#c5a46d";ctx.font="600 16px Georgia, serif";ctx.fillText("& SELF STUDY ZONE",170,118);
-ctx.textAlign="right";ctx.fillStyle="#c5a46d";ctx.font="700 15px Arial, sans-serif";ctx.fillText("STUDENT PASS",W-46,70);
+var g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,"rgba(10,10,10,.55)");g.addColorStop(.45,"rgba(10,10,10,.88)");g.addColorStop(1,"rgba(10,10,10,.97)");ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+ctx.strokeStyle="#FFFFFF";ctx.lineWidth=3;ctx.strokeRect(11,11,W-22,H-22);ctx.strokeStyle="rgba(255,255,255,.5)";ctx.lineWidth=1;ctx.strokeRect(19,19,W-38,H-38);
+if(PASS_IMGS.lg.naturalWidth){ctx.save();ctx.beginPath();ctx.arc(98,102,52,0,Math.PI*2);ctx.clip();ctx.drawImage(PASS_IMGS.lg,46,50,104,104);ctx.restore();ctx.strokeStyle="#FFFFFF";ctx.lineWidth=2;ctx.beginPath();ctx.arc(98,102,52,0,Math.PI*2);ctx.stroke()}
+ctx.fillStyle="#FFFFFF";ctx.font="700 33px Inter, Arial, sans-serif";ctx.fillText("SARTHAK LIBRARY",168,92);
+ctx.fillStyle="#FFFFFF";ctx.font="600 16px Inter, Arial, sans-serif";ctx.fillText("& SELF STUDY ZONE",170,118);
+ctx.textAlign="right";ctx.fillStyle="#FFFFFF";ctx.font="700 15px Arial, sans-serif";ctx.fillText("STUDENT PASS",W-46,70);
 ctx.font="12px Arial, sans-serif";ctx.fillStyle="rgba(244,234,217,.65)";ctx.fillText("Pass No. "+(d.member_id||"-"),W-46,92);ctx.textAlign="left";
-ctx.strokeStyle="rgba(197,164,109,.4)";ctx.beginPath();ctx.moveTo(46,152);ctx.lineTo(W-46,152);ctx.stroke();
+ctx.strokeStyle="rgba(255,255,255,.4)";ctx.beginPath();ctx.moveTo(46,152);ctx.lineTo(W-46,152);ctx.stroke();
 ctx.fillStyle="#fff";ctx.font="700 38px Arial, sans-serif";var nm=d.name||"-";if(ctx.measureText(nm).width>W-94)ctx.font="700 30px Arial, sans-serif";ctx.fillText(nm,47,210);
 ctx.fillStyle="rgba(244,234,217,.7)";ctx.font="14px Arial, sans-serif";ctx.fillText("MEMBER ID   "+(d.member_id||"-"),47,236);
 function field(x,y,label,val,color){ctx.fillStyle="rgba(244,234,217,.5)";ctx.font="11px Arial, sans-serif";ctx.fillText(label,x,y);ctx.fillStyle=color||"#fff";ctx.font="700 22px Arial, sans-serif";ctx.fillText(val,x,y+27)}
 field(47,300,"PLAN / SHIFT",d.planLabel||"-");field(400,300,"SEAT NO.",d.seat?("#"+d.seat):"Not assigned yet");field(700,300,"STATUS",d.statusLabel||"Active",d.statusColor);
 field(47,382,"START DATE",d.startFmt||"-");field(400,382,"VALID UNTIL",d.endFmt||"-");
-ctx.strokeStyle="rgba(197,164,109,.4)";ctx.beginPath();ctx.moveTo(46,H-118);ctx.lineTo(W-166,H-118);ctx.stroke();
+ctx.strokeStyle="rgba(255,255,255,.4)";ctx.beginPath();ctx.moveTo(46,H-118);ctx.lineTo(W-166,H-118);ctx.stroke();
 ctx.fillStyle="rgba(244,234,217,.75)";ctx.font="13px Arial, sans-serif";ctx.fillText("Near Loharon Wala Chauraha, Shahjahanpur, UP",47,H-84);ctx.fillText("WhatsApp / Call: +91 94508 60232",47,H-62);
 ctx.fillStyle="rgba(244,234,217,.5)";ctx.font="italic 12px Arial, sans-serif";ctx.fillText("This pass certifies a reserved seat at Sarthak Library for the period shown above.",47,H-36);
 try{if(window.qrMatrix&&d.member_id){var qs=132,qx=W-46-qs,qy=H-118-qs-18,mat=qrMatrix("https://sarthak-library.github.io/?m="+encodeURIComponent(d.member_id)+"#student"),n=mat.length,cell=qs/n;
-ctx.fillStyle="#f4ead9";ctx.fillRect(qx-8,qy-8,qs+16,qs+16);
-ctx.fillStyle="#0d1626";for(var qr=0;qr<n;qr++)for(var qc=0;qc<n;qc++)if(mat[qr][qc])ctx.fillRect(qx+qc*cell,qy+qr*cell,cell+.5,cell+.5);
+ctx.fillStyle="#FFFFFF";ctx.fillRect(qx-8,qy-8,qs+16,qs+16);
+ctx.fillStyle="#0A0A0A";for(var qr=0;qr<n;qr++)for(var qc=0;qc<n;qc++)if(mat[qr][qc])ctx.fillRect(qx+qc*cell,qy+qr*cell,cell+.5,cell+.5);
 ctx.textAlign="center";ctx.fillStyle="rgba(244,234,217,.6)";ctx.font="10px Arial, sans-serif";ctx.fillText("SCAN TO VERIFY",qx+qs/2,qy+qs+22);ctx.textAlign="left"}}catch(e){}
 ctx.restore()})}
 function drawReceipt(cv,d){return PASS_IMGS.rd.then(function(){
 var W=900,H=560,ctx=cv.getContext("2d");cv.width=W;cv.height=H;
-ctx.fillStyle="#fff";ctx.fillRect(0,0,W,H);ctx.strokeStyle="#c5a46d";ctx.lineWidth=3;ctx.strokeRect(10,10,W-20,H-20);
+ctx.fillStyle="#fff";ctx.fillRect(0,0,W,H);ctx.strokeStyle="#0A0A0A";ctx.lineWidth=3;ctx.strokeRect(10,10,W-20,H-20);
 if(PASS_IMGS.lg.naturalWidth)ctx.drawImage(PASS_IMGS.lg,40,40,70,70);
-ctx.fillStyle="#0d1626";ctx.font="700 26px Georgia, serif";ctx.fillText("SARTHAK LIBRARY",122,68);
-ctx.fillStyle="#9a7b3f";ctx.font="600 14px Georgia, serif";ctx.fillText("& SELF STUDY ZONE",124,90);
+ctx.fillStyle="#0A0A0A";ctx.font="700 26px Inter, Arial, sans-serif";ctx.fillText("SARTHAK LIBRARY",122,68);
+ctx.fillStyle="#9a7b3f";ctx.font="600 14px Inter, Arial, sans-serif";ctx.fillText("& SELF STUDY ZONE",124,90);
 ctx.textAlign="right";ctx.fillStyle="#9a7b3f";ctx.font="700 16px Arial, sans-serif";ctx.fillText("FEE RECEIPT",W-40,60);
 ctx.fillStyle="#555";ctx.font="12px Arial, sans-serif";ctx.fillText("Receipt No. "+d.receiptNo,W-40,80);ctx.fillText("Date: "+d.paidOn,W-40,98);ctx.textAlign="left";
 ctx.strokeStyle="#e3d6bd";ctx.beginPath();ctx.moveTo(40,130);ctx.lineTo(W-40,130);ctx.stroke();
 function field(x,y,l,v){ctx.fillStyle="#999";ctx.font="11px Arial, sans-serif";ctx.fillText(l,x,y);ctx.fillStyle="#111";ctx.font="700 18px Arial, sans-serif";ctx.fillText(v,x,y+24)}
 field(40,180,"RECEIVED FROM",d.name);field(40,240,"MEMBER ID",d.member_id);field(40,300,"PLAN / SHIFT",d.planLabel);
-ctx.fillStyle="#f6f1e6";ctx.fillRect(40,340,W-80,80);ctx.fillStyle="#555";ctx.font="12px Arial, sans-serif";ctx.fillText("AMOUNT RECEIVED (with thanks)",56,366);
-ctx.fillStyle="#0d1626";ctx.font="700 34px Arial, sans-serif";ctx.fillText("₹"+d.amount,56,400);
+ctx.fillStyle="#F5F5F5";ctx.fillRect(40,340,W-80,80);ctx.fillStyle="#555";ctx.font="12px Arial, sans-serif";ctx.fillText("AMOUNT RECEIVED (with thanks)",56,366);
+ctx.fillStyle="#0A0A0A";ctx.font="700 34px Arial, sans-serif";ctx.fillText("₹"+d.amount,56,400);
 ctx.fillStyle="#777";ctx.font="italic 12px Arial, sans-serif";ctx.fillText("Near Loharon Wala Chauraha, Shahjahanpur, UP · WhatsApp/Call: +91 94508 60232",40,H-30);
 ctx.restore&&ctx.restore()})}
 
