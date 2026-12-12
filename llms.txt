@@ -25,6 +25,7 @@
 - [Plans & fees](https://sarthak-library.github.io/plans.html): Plan price, longer-plan savings and the seat booking form.
 - [FAQ](https://sarthak-library.github.io/faq.html): Fees, timings, free trial, seats and concessions.
 - [Facilities](https://sarthak-library.github.io/facilities.html): Seating, Wi-Fi, RO water, CCTV and silence rules.
+- [Library photos](https://sarthak-library.github.io/library-photos-shahjahanpur.html): Photos of the study desks and seating at Sarthak Library.
 - [Privacy](https://sarthak-library.github.io/privacy.html): How booking requests, the student portal and browser storage are handled.
 - [Terms](https://sarthak-library.github.io/terms.html): Seats, timings, fees, refunds, library rules, student portal and Aadhaar handling.
 - [Contact](https://sarthak-library.github.io/contact.html): Address, phone and directions.

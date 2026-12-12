@@ -818,3 +818,16 @@ img.ft-prev{display:block;max-width:100%;height:auto;max-height:420px;margin:0 0
 #free-tools.ex{padding:36px 0}
 #free-tools .xc{padding:20px 22px}
 @media(max-width:600px){.hero.ft-hero{padding:20px 0 18px}.ft-land .cn,.land.ft-land .cn{padding:24px 20px}#free-tools.ex{padding:28px 0}}
+
+/* ---------- library photos page ---------- */
+.gal-s{padding:44px 0 var(--s6)}
+.gal-s .lead{max-width:62ch;margin:0 0 var(--s3)}
+.gal-s p{max-width:62ch}
+.gal-s p a{color:var(--fg);font-weight:600;text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:3px}
+.gal-s .gh{font-size:var(--fs-h4);margin:var(--s7) 0 0}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:var(--s5);margin-top:var(--s5)}
+.gal figure{margin:0}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r-card);border:1px solid var(--line);background:var(--bg-alt)}
+.gal figcaption{margin-top:var(--s3);font-size:var(--fs-sm);line-height:1.5;color:var(--mut)}
+@media(max-width:700px){.gal{grid-template-columns:1fr;gap:var(--s5)}}
+.gal-link{margin:var(--s4) 0 0}.gal-link a{color:var(--fg);font-weight:600;text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:3px}
