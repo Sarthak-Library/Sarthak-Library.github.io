@@ -831,3 +831,8 @@ img.ft-prev{display:block;max-width:100%;height:auto;max-height:420px;margin:0 0
 .gal figcaption{margin-top:var(--s3);font-size:var(--fs-sm);line-height:1.5;color:var(--mut)}
 @media(max-width:700px){.gal{grid-template-columns:1fr;gap:var(--s5)}}
 .gal-link{margin:var(--s4) 0 0}.gal-link a{color:var(--fg);font-weight:600;text-decoration:underline;text-decoration-color:var(--acc);text-underline-offset:3px}
+
+/* homepage: former inline styles */
+.icon-btn .ic.ic22{width:22px;height:22px}
+.hero .tag.tag-lead{font:600 var(--fs-xl)/1.35 var(--display);letter-spacing:-.015em;margin:0 0 14px;color:var(--navy)}
+.mt-s5{margin-top:var(--s5)}
