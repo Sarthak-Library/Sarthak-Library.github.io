@@ -18,7 +18,7 @@
   --fs-h3:clamp(1.15rem,1rem + .5vw,1.35rem);
   --fs-display:clamp(40px,5vw,60px);--fs-h4:clamp(21px,2.2vw,27px);--fs-h5:clamp(17px,1.6vw,20px);
   --r-sm:8px;--r-md:12px;--r-card:20px;--r-lg:28px;--r-xl:28px;--r-pill:999px;
-  --bg:#FFFFFF;--bg-alt:#FAFAFA;--card:#FFFFFF;--fg:#0A0A0A;--mut:#5C5C63;--mut2:#8A8A92;
+  --bg:#FFFFFF;--bg-alt:#FAFAFA;--card:#FFFFFF;--fg:#0A0A0A;--mut:#5C5C63;--mut2:#6B6B73;
   --line:#E6E6E8;--line2:#CFCFD3;--hair:rgba(10,10,10,.08);
   --acc:#0A0A0A;--acc-soft:rgba(10,10,10,.05);--ok:#2C5A47;--err:#A8362C;
   --ink:#0A0A0A;--on-ink:#FFFFFF;--deep:#0A0A0A;--on-deep:#FFFFFF;--on-deep-mut:rgba(255,255,255,.68);
@@ -136,8 +136,7 @@ section.hero{padding:0}
 .hero .ht{display:flex;flex-direction:column;align-items:center;gap:14px}
 .hero-logo{display:none}
 /* focus timer: the one dark object on the page */
-.hero .focus{display:flex;flex-direction:column;align-items:center;gap:0;text-align:center;width:100%;max-width:404px;background:var(--deep);color:var(--on-deep);border:1px solid rgba(255,255,255,.08);border-radius:var(--r-xl);padding:34px 28px 26px;box-shadow:0 2px 4px rgba(10,10,10,.1),0 40px 80px -40px rgba(10,10,10,.55);position:relative;overflow:hidden}
-.hero .focus:before{content:"";position:absolute;inset:0;background:radial-gradient(72% 90% at 82% -6%,rgba(255,255,255,.07),transparent 62%);pointer-events:none}
+.hero .focus{display:flex;flex-direction:column;align-items:center;gap:0;text-align:center;width:100%;max-width:404px;background:radial-gradient(72% 90% at 82% -6%,rgba(255,255,255,.07),transparent 62%),var(--deep);color:var(--on-deep);border:1px solid rgba(255,255,255,.08);border-radius:var(--r-xl);padding:34px 28px 26px;box-shadow:0 2px 4px rgba(10,10,10,.1),0 40px 80px -40px rgba(10,10,10,.55);position:relative;overflow:hidden}
 .hero .focus .eb{position:relative;color:rgba(255,255,255,.5);margin:0 0 14px;font-size:var(--fs-2xs);letter-spacing:.12em;text-transform:uppercase}
 .hero .focus .tm{position:relative;font:600 var(--fs-display)/1 var(--display);letter-spacing:-.035em;font-variant-numeric:tabular-nums;color:#FAF8F2;margin:0 0 22px}
 .hero .focus .modes{position:relative;display:flex;gap:2px;border:1px solid rgba(255,255,255,.12);border-radius:var(--r-pill);padding:3px;margin-bottom:22px;background:rgba(255,255,255,.03)}
@@ -576,6 +575,7 @@ body.lock{overflow:hidden}
 .wrap .contact .btn{margin-top:10px}
 .wrap .btn{display:inline-flex}
 .ex h2+p,.lead{color:var(--mut)}
+.ex .cn h2+p,.cn h2+p{color:var(--on-deep-mut)}
 .hero-admin{background:var(--deep);color:var(--on-deep);padding:56px 0}
 
 /* ---------- landing pages (exam / facility) ---------- */
