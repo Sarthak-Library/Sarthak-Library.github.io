@@ -836,3 +836,9 @@ img.ft-prev{display:block;max-width:100%;height:auto;max-height:420px;margin:0 0
 .icon-btn .ic.ic22{width:22px;height:22px}
 .hero .tag.tag-lead{font:600 var(--fs-xl)/1.35 var(--display);letter-spacing:-.015em;margin:0 0 14px;color:var(--navy)}
 .mt-s5{margin-top:var(--s5)}
+
+/* homepage photo strip */
+.home-gal{padding:var(--s10) 0;border-bottom:1px solid var(--hair)}
+.home-gal h2{font-size:var(--fs-h2);max-width:18em;line-height:1.04;margin:0}
+.gal.gal3{grid-template-columns:repeat(3,1fr);gap:var(--s5)}
+@media(max-width:700px){.gal.gal3{grid-template-columns:1fr}}
