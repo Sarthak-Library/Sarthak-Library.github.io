@@ -11,7 +11,7 @@ function save(){ls(KEY,JSON.stringify({n:n,ans:ans,key:key}))}
 function el(t,c,x){var e=d.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function stat(l,v,big){var s=el("div","ft-stat"+(big?" big":""));s.appendChild(el("small",null,l));s.appendChild(el("b",null,v));return s}
 function r2(x){return String(Math.round(x*100)/100)}
-var cnt=$("ocnt"),prog=$("oprog"),mchips=d.querySelectorAll("[data-n]"),modes=d.querySelectorAll("[data-mode]"),res=$("ores");
+var prog=$("oprog"),mchips=d.querySelectorAll("[data-n]"),modes=d.querySelectorAll("[data-mode]"),res=$("ores");
 function cur(){return mode==="mark"?ans:key}
 function build(){
 grid.textContent="";
