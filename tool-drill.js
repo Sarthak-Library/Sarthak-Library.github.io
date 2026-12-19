@@ -24,10 +24,11 @@ function best(){var b=ls("sl-drill-best-"+MODE);bs.textContent=b?b:"\u2013"}
 function upd(final){
 var el=final?DUR:Math.max(5,(Date.now()-t0)/1000);
 sc.textContent=ok;qp.textContent=(att/(el/60)).toFixed(1);ac.textContent=(att?Math.round(ok/att*100):100)+"%"}
-function tick(){var r=DUR-(Date.now()-t0)/1000;tl.textContent=Math.floor(Math.max(0,Math.ceil(r))/60)+":"+("0"+Math.max(0,Math.ceil(r))%60).slice(-2);if(r<=0)end();else upd(false)}
-function reset(){clearInterval(tm);run=false;att=0;ok=0;cur=null;inp.disabled=true;inp.value="";qe.textContent="Press Start";tl.textContent="2:00";fb.textContent="";fin.textContent="";go.textContent="Start";upd(true);sc.textContent="0";qp.textContent="0";ac.textContent="100%";best()}
-function start(){reset();run=true;t0=Date.now();inp.disabled=false;go.textContent="Restart";tm=setInterval(tick,200);next()}
-function end(){clearInterval(tm);run=false;inp.disabled=true;tl.textContent="0:00";upd(true);
+var _drLast=-1,_drCard=qe.closest(".ft-card"),_drBar=(window.SLAudio&&_drCard)?SLAudio.mountBar(_drCard,{variant:"tool",isRunning:function(){return run}}):null;
+function tick(){var r=DUR-(Date.now()-t0)/1000,cs=Math.max(0,Math.ceil(r));tl.textContent=Math.floor(cs/60)+":"+("0"+cs%60).slice(-2);if(cs!==_drLast&&cs>0){_drLast=cs;if(window.SLAudio)SLAudio.playTic(cs)}if(r<=0)end();else upd(false)}
+function reset(){clearInterval(tm);run=false;if(typeof _drBar!=="undefined"&&_drBar)_drBar.sync();att=0;ok=0;cur=null;inp.disabled=true;inp.value="";qe.textContent="Press Start";tl.textContent="2:00";fb.textContent="";fin.textContent="";go.textContent="Start";upd(true);sc.textContent="0";qp.textContent="0";ac.textContent="100%";best()}
+function start(){reset();if(window.SLAudio)SLAudio.unlock();run=true;_drLast=DUR;if(_drBar)_drBar.sync();t0=Date.now();inp.disabled=false;go.textContent="Restart";tm=setInterval(tick,200);next()}
+function end(){clearInterval(tm);run=false;if(window.SLAudio){SLAudio.chime();SLAudio.celebrate(_drCard)}if(_drBar)_drBar.sync();inp.disabled=true;tl.textContent="0:00";upd(true);
 var key="sl-drill-best-"+MODE,pb=parseInt(ls(key)||"0",10),m="Time is up. "+ok+" correct out of "+att+" attempted, "+(att?Math.round(ok/att*100):0)+"% accuracy.";
 if(ok>pb){ls(key,String(ok));m+=pb?" New personal best!":" Your first score is saved as your best."}
 fin.textContent=m;qe.textContent="Done";best()}

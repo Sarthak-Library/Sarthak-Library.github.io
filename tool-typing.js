@@ -38,21 +38,22 @@ if(spans[cur]){var t=spans[cur].offsetTop;if(t-box.scrollTop>box.clientHeight-60
 if(cur>words.length-40)addText()}
 function show(s){gw.textContent=s.gross;nw.textContent=s.net;ac.textContent=s.acc+"%";er.textContent=s.bad}
 function finish(){
-clearInterval(timer);running=false;done=true;inp.disabled=true;
+clearInterval(timer);running=false;done=true;if(window.SLAudio){SLAudio.chime();SLAudio.celebrate(_tyCard)}if(_tyBar)_tyBar.sync();inp.disabled=true;
 var s=stats(true);paint(s);show(s);tl.textContent="0:00";
 var key="sl-typing-best-"+MIN,prev=parseInt(ls(key)||"0",10),msg="Time is up. Net speed "+s.net+" WPM with "+s.acc+"% accuracy and "+s.bad+" wrong word"+(s.bad===1?"":"s")+".";
 if(s.net>prev){ls(key,String(s.net));if(prev)msg+=" That is a new best for this mode on this device."}
 fin.textContent=msg;showBest();rs.focus()}
-function tick(){var r=MIN*60-(Date.now()-start)/1000;tl.textContent=fmtT(r);if(r<=0){finish();return}show(stats(false))}
+var _tyLast=-1,_tyCard=box.closest(".ft-card"),_tyBar=(window.SLAudio&&_tyCard)?SLAudio.mountBar(_tyCard,{variant:"tool",isRunning:function(){return running}}):null;
+function tick(){var r=MIN*60-(Date.now()-start)/1000,cs=Math.max(0,Math.ceil(r));tl.textContent=fmtT(cs);if(cs!==_tyLast&&cs>0){_tyLast=cs;if(window.SLAudio)SLAudio.playTic(cs)}if(r<=0){finish();return}show(stats(false))}
 function showBest(){var b=ls("sl-typing-best-"+MIN);best.textContent=b?"Best on this device ("+MIN+" min): "+b+" Net WPM":""}
 function reset(){
-clearInterval(timer);running=false;done=false;lastDone=0;box.textContent="";words=[];spans=[];box.scrollTop=0;addText();
+clearInterval(timer);running=false;done=false;if(typeof _tyBar!=="undefined"&&_tyBar)_tyBar.sync();lastDone=0;box.textContent="";words=[];spans=[];box.scrollTop=0;addText();
 inp.disabled=false;inp.value="";left=MIN*60;tl.textContent=fmtT(left);fin.textContent="";
 gw.textContent="0";nw.textContent="0";ac.textContent="100%";er.textContent="0";
 spans[0].className="ftw cur";showBest()}
 inp.addEventListener("input",function(){
 if(done)return;
-if(!running){running=true;start=Date.now();timer=setInterval(tick,250)}
+if(!running){if(window.SLAudio)SLAudio.unlock();running=true;_tyLast=MIN*60;start=Date.now();timer=setInterval(tick,250);if(_tyBar)_tyBar.sync()}
 var s=stats(false);paint(s);show(s)});
 inp.addEventListener("paste",function(e){e.preventDefault()});
 inp.addEventListener("drop",function(e){e.preventDefault()});

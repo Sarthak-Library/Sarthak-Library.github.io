@@ -17,8 +17,8 @@ function liveSec(k,s){var v=(data[k]&&data[k][s])||0;if(act&&act.k===k&&act.s===
 function total(k){var t=0;SUBJ.forEach(function(s){t+=liveSec(k,s)});return t}
 function back(n){var t=new Date();t.setDate(t.getDate()-n);return dk(t)}
 function streak(){var n=0,i=total(back(0))>=MIN_DAY?0:1;for(;i<400;i++){if(total(back(i))>=MIN_DAY)n++;else break}return n}
-function stop(){if(!act)return;var s=(Date.now()-act.t)/1000,o=day(act.k);o[act.s]=(o[act.s]||0)+s;act=null;ls(AK,null);save()}
-function start(s){stop();act={s:s,k:dk(new Date()),t:Date.now()};ls(AK,JSON.stringify(act))}
+function stop(){if(!act)return;var s=(Date.now()-act.t)/1000,o=day(act.k);o[act.s]=(o[act.s]||0)+s;act=null;ls(AK,null);save();if(_sBar)_sBar.sync()}
+function start(s){stop();if(window.SLAudio)SLAudio.unlock();act={s:s,k:dk(new Date()),t:Date.now()};ls(AK,JSON.stringify(act));if(_sBar)_sBar.sync()}
 function adj(s,delta){var o=day(dk(new Date()));o[s]=Math.max(0,(o[s]||0)+delta);save()}
 function build(){
 list.textContent="";
@@ -44,8 +44,8 @@ if(full)card()}
 function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 function card(){
 var k=dk(new Date()),c=cv.getContext("2d"),W=1080,H=1920,S='"Instrument Sans",system-ui,"Segoe UI",Roboto,sans-serif',D='"Newsreader",Georgia,serif';
-var g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,"#101319");g.addColorStop(1,"#1A1D26");c.fillStyle=g;c.fillRect(0,0,W,H);
-var rg=c.createRadialGradient(W*.85,0,0,W*.85,0,900);rg.addColorStop(0,"rgba(217,180,124,.18)");rg.addColorStop(1,"rgba(217,180,124,0)");c.fillStyle=rg;c.fillRect(0,0,W,H);
+var g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,"#0D2240");g.addColorStop(1,"#040B16");c.fillStyle=g;c.fillRect(0,0,W,H);
+var rg=c.createRadialGradient(W*.85,0,0,W*.85,0,900);rg.addColorStop(0,"rgba(232,186,84,.25)");rg.addColorStop(1,"rgba(232,186,84,0)");c.fillStyle=rg;c.fillRect(0,0,W,H);
 c.textBaseline="alphabetic";c.textAlign="left";
 c.fillStyle="rgba(244,241,233,.55)";c.font="500 34px "+S;c.fillText("STUDY CARD",90,150);
 c.fillStyle="#F4F1E9";c.font="400 56px "+D;c.fillText(new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"}),90,230);
@@ -58,7 +58,7 @@ rows.slice(0,7).forEach(function(x){
 c.fillStyle="#F4F1E9";c.font="500 44px "+S;c.fillText(x[0],90,y);
 c.textAlign="right";c.fillStyle="rgba(244,241,233,.75)";c.fillText(hm(x[1]),W-90,y);c.textAlign="left";
 c.fillStyle="rgba(255,255,255,.1)";rr(c,90,y+24,W-180,22,11);c.fill();
-c.fillStyle="#D9B47C";rr(c,90,y+24,Math.max(22,(W-180)*x[1]/tot),22,11);c.fill();y+=130});
+c.fillStyle="#E8BA54";rr(c,90,y+24,Math.max(22,(W-180)*x[1]/tot),22,11);c.fill();y+=130});
 c.fillStyle="rgba(244,241,233,.55)";c.font="400 40px "+S;
 var wk=0,i;for(i=0;i<7;i++)wk+=total(back(i));
 c.fillText("This week: "+hm(wk)+"   \u00b7   Streak: "+streak()+" day"+(streak()===1?"":"s"),90,1650);
@@ -69,7 +69,9 @@ var armed=0;
 rs.addEventListener("click",function(){if(!armed){armed=1;rs.textContent="Tap again to clear today";setTimeout(function(){armed=0;rs.textContent="Reset today"},3000);return}
 armed=0;rs.textContent="Reset today";if(act&&act.k===dk(new Date()))stop();delete data[dk(new Date())];save();build();tick(true)});
 if(act&&act.k!==dk(new Date())){var s0=act.s,t0=act.t;var o=day(act.k);var end=new Date(act.k+"T23:59:59").getTime();o[s0]=(o[s0]||0)+Math.max(0,(Math.min(Date.now(),end)-t0)/1000);act=null;ls(AK,null);save()}
+var _sCard=list.closest(".ft-card"),_sBar=(window.SLAudio&&_sCard)?SLAudio.mountBar(_sCard,{variant:"tool",isRunning:function(){return !!act}}):null;
+var _lastSec=-1;
 build();tick(true);
 try{if(d.fonts&&d.fonts.load){Promise.all([d.fonts.load('500 100px Newsreader'),d.fonts.load('500 30px "Instrument Sans"')]).then(function(){card()})}}catch(e){}
-setInterval(function(){tick(false)},1000);
+setInterval(function(){tick(false);if(act&&window.SLAudio){var s=Math.floor(Date.now()/1000);if(s!==_lastSec){_lastSec=s;SLAudio.playTic(s)}}if(_sBar)_sBar.sync()},1000);
 })();

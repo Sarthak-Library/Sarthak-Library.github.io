@@ -37,11 +37,12 @@ Array.prototype.forEach.call(mchips,function(x){x.setAttribute("aria-pressed",pa
 // timer
 var tm=$("omin"),tdisp=$("otime"),tgo=$("ogo"),tst=$("ostop");
 function fmt(s){s=Math.max(0,Math.ceil(s));return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
-var end=0;
+var end=0,omrRun=false,omrLast=-1;
+var _omrCard=grid.closest(".ft-card"),_omrBar=(window.SLAudio&&_omrCard)?SLAudio.mountBar(_omrCard,{variant:"tool",prepend:false,isRunning:function(){return omrRun}}):null;
 tgo.addEventListener("click",function(){var m=parseFloat(tm.value);if(!(m>0)){tdisp.textContent="Set minutes";return}
-clearInterval(tmr);end=Date.now()+m*60000;tdisp.textContent=fmt(m*60);
-tmr=setInterval(function(){var r=(end-Date.now())/1000;tdisp.textContent=fmt(r);if(r<=0){clearInterval(tmr);tdisp.textContent="Time is up";}},250)});
-tst.addEventListener("click",function(){clearInterval(tmr);tdisp.textContent="--:--"});
+if(window.SLAudio)SLAudio.unlock();clearInterval(tmr);omrRun=true;end=Date.now()+m*60000;omrLast=Math.ceil(m*60);tdisp.textContent=fmt(omrLast);if(_omrBar)_omrBar.sync();
+tmr=setInterval(function(){var r=(end-Date.now())/1000,cs=Math.max(0,Math.ceil(r));tdisp.textContent=fmt(cs);if(cs!==omrLast&&cs>0){omrLast=cs;if(window.SLAudio)SLAudio.playTic(cs)}if(r<=0){clearInterval(tmr);omrRun=false;tdisp.textContent="Time is up";if(window.SLAudio){SLAudio.chime();SLAudio.celebrate(_omrCard)}if(_omrBar)_omrBar.sync()}},250)});
+tst.addEventListener("click",function(){clearInterval(tmr);omrRun=false;tdisp.textContent="--:--";if(_omrBar)_omrBar.sync()});
 // key parse
 var kt=$("okey"),kap=$("okeyap"),knote=$("oknote");
 kap.addEventListener("click",function(){

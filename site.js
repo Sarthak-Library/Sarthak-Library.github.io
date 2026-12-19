@@ -46,7 +46,7 @@
   function th(t) {
     r.dataset.theme = t;
     ls("theme", t);
-    if (tc) tc.content = t === "dark" ? "#0A0A0A" : "#FFFFFF";
+    if (tc) tc.content = t === "dark" ? "#060E1B" : "#F8F6F0";
     if (tg) {
       tg.setAttribute("aria-label", t === "dark" ? "Switch to light mode" : "Switch to dark mode");
       tg.textContent = t === "dark" ? "☀" : "☾";
@@ -149,6 +149,8 @@
 
     var ITEMS = [
       { g: "Quick Actions", t: "Start 2-Day Free Trial (₹0)", k: "book reserve seat trial free", u: "/plans.html#booking" },
+      { g: "Quick Actions", t: "Start 1-Min Box Breathing Reset", k: "calm relax stress break breathe", act: function () { if (window.SLOpenBreathing) window.SLOpenBreathing(); } },
+      { g: "Quick Actions", t: "Toggle Timer Tic-Tic Sound", k: "clock tick sound audio focus", act: function () { if (window.SLToggleTick) { window.SLToggleTick(); showToast("Toggled timer tick sound"); } else { location.href = "/#top"; } } },
       { g: "Quick Actions", t: "Toggle Dark / Light Mode", k: "theme dark light night", act: function () { th(r.dataset.theme === "dark" ? "light" : "dark"); showToast("Switched to " + r.dataset.theme + " mode"); } },
       { g: "Quick Actions", t: "Copy Phone (+91 94508 60232)", k: "call phone number mobile contact", act: function () { copyText("+91 94508 60232", "Phone number copied"); } },
       { g: "Quick Actions", t: "Copy Library Address", k: "location map gangapuram loharon chauraha", act: function () { copyText("355, Moh. Gangapuram Colony, Tilhar Zai, Near Malik Montessori School, Loharon Wala Chauraha, Shahjahanpur, UP 242001", "Library address copied"); } },
@@ -623,4 +625,153 @@
       })
       .catch(function () {});
   }
+
+  /* 17. Guided 1-Minute 4-4-4-4 Box Breathing Reset Modal */
+  var brOv = null, brTimer = 0;
+  function openBreathing() {
+    if (!brOv) {
+      brOv = d.createElement("div");
+      brOv.className = "sl-br-ov";
+      brOv.setAttribute("role", "dialog");
+      brOv.setAttribute("aria-modal", "true");
+      brOv.setAttribute("aria-label", "1-minute box breathing reset");
+      brOv.innerHTML =
+        '<div class="sl-br">' +
+        '<h3>Box Breathing Reset</h3>' +
+        '<p>4s inhale · 4s hold · 4s exhale · 4s hold — clears exam fatigue fast.</p>' +
+        '<div class="sl-br-stage"><div class="sl-br-ring"></div><div class="sl-br-orb" id="slBrOrb"></div><span class="sl-br-lbl" id="slBrLbl">Ready</span></div>' +
+        '<div class="sl-br-cnt" id="slBrCnt">60 seconds remaining</div>' +
+        '<button type="button" class="btn sm" id="slBrClose">Done</button>' +
+        '</div>';
+      d.body.appendChild(brOv);
+      $("slBrClose").onclick = closeBreathing;
+      brOv.addEventListener("click", function (e) { if (e.target === brOv) closeBreathing(); });
+      d.addEventListener("keydown", function (e) { if (e.key === "Escape" && brOv.classList.contains("open")) closeBreathing(); });
+    }
+    brOv.classList.add("open");
+    d.body.classList.add("lock");
+    var orb = $("slBrOrb"), lbl = $("slBrLbl"), cnt = $("slBrCnt");
+    var sec = 60, phases = [["Inhale", true], ["Hold", true], ["Exhale", false], ["Hold", false]];
+    clearInterval(brTimer);
+    function step() {
+      if (sec <= 0) {
+        clearInterval(brTimer);
+        orb.classList.remove("big");
+        lbl.textContent = "Refreshed";
+        cnt.textContent = "Great reset. Back to deep focus.";
+        return;
+      }
+      var idx = Math.floor((60 - sec) / 4) % 4;
+      var remInPhase = 4 - ((60 - sec) % 4);
+      lbl.textContent = phases[idx][0] + " · " + remInPhase;
+      orb.classList.toggle("big", phases[idx][1]);
+      cnt.textContent = sec + "s remaining";
+      sec--;
+    }
+    step();
+    brTimer = setInterval(step, 1000);
+  }
+  function closeBreathing() {
+    clearInterval(brTimer);
+    if (brOv) brOv.classList.remove("open");
+    d.body.classList.remove("lock");
+  }
+  window.SLOpenBreathing = openBreathing;
+
+  /* 18. Interactive Hindi/English Study Mantra Cycler on Hero Pill (.hi) */
+  var hiEl = d.querySelector(".hero .hi");
+  if (hiEl) {
+    var MANTRAS = [
+      "सपने बड़े हैं, तो मेहनत भी बड़ी करो।",
+      "हर दिन का अनुशासन ही कल की सफलता बनता है।",
+      "खामोशी से मेहनत करो, सफलता शोर मचाएगी।",
+      "एक शांत कुर्सी, एक लक्ष्य और हर रोज़ की निरंतरता।",
+      "कल के लिए मत टालो — आज का एक घंटा ही फर्क बनाता है।"
+    ];
+    var mIdx = 0;
+    hiEl.title = "Tap for another study mantra";
+    hiEl.innerHTML = '<span>' + MANTRAS[0] + '</span><span class="hi-swap" aria-hidden="true">↻</span>';
+    hiEl.addEventListener("click", function () {
+      mIdx = (mIdx + 1) % MANTRAS.length;
+      hiEl.querySelector("span").textContent = MANTRAS[mIdx];
+    });
+  }
+
+  /* 19. Personal Target Exam Countdown Widget (#ecount) */
+  var ec = $("ecount");
+  if (ec) {
+    var EC_KEY = "sl-exam-cd-v1";
+    var saved = null;
+    try { saved = JSON.parse(localStorage.getItem(EC_KEY) || "null"); } catch (e) {}
+    if (!saved || !saved.date) {
+      var defDate = new Date();
+      defDate.setDate(defDate.getDate() + 90);
+      saved = { name: "Your Target Exam", date: defDate.toISOString().slice(0, 10) };
+    }
+    var ecNm = $("ecName"), ecDt = $("ecDate"), ecTitle = $("ecTitle"), ecForm = $("ecForm");
+    if (ecNm) ecNm.value = saved.name === "Your Target Exam" ? "" : saved.name;
+    if (ecDt) ecDt.value = saved.date;
+
+    function paintCD() {
+      if (ecTitle) ecTitle.textContent = (saved.name || "Your Target Exam") + " Countdown";
+      var target = new Date(saved.date + "T09:00:00+05:30").getTime();
+      var diff = Math.max(0, target - Date.now());
+      var days = Math.floor(diff / 86400000);
+      var hrs = Math.floor((diff % 86400000) / 3600000);
+      var mins = Math.floor((diff % 3600000) / 60000);
+      var secs = Math.floor((diff % 60000) / 1000);
+      if ($("cdD")) $("cdD").textContent = String(days);
+      if ($("cdH")) $("cdH").textContent = (hrs < 10 ? "0" : "") + hrs;
+      if ($("cdM")) $("cdM").textContent = (mins < 10 ? "0" : "") + mins;
+      if ($("cdS")) $("cdS").textContent = (secs < 10 ? "0" : "") + secs;
+    }
+    if (ecForm) {
+      ecForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var n = (ecNm.value || "").trim() || "Your Target Exam";
+        var dt = ecDt.value;
+        if (!dt) return;
+        saved = { name: n, date: dt };
+        try { localStorage.setItem(EC_KEY, JSON.stringify(saved)); } catch (err) {}
+        paintCD();
+        showToast("Countdown saved for " + n);
+      });
+    }
+    paintCD();
+    setInterval(paintCD, 1000);
+  }
+
+  /* 20. Interactive Plan Value & Referral Calculator (#pval on plans.html) */
+  var pval = $("pval");
+  if (pval) {
+    var pHrs = $("pvHrs"), pHrsVal = $("pvHrsVal"), pRef = $("pvRef"), duSel2 = $("du");
+    var RATES = { "1": 500, "3": 1350, "6": 2550 };
+    function calcVal() {
+      var dur = (duSel2 && duSel2.value) || "1";
+      var hrs = +(pHrs && pHrs.value) || 8;
+      var ref = !!(pRef && pRef.checked);
+      if (pHrsVal) pHrsVal.textContent = hrs + " hrs/day";
+      var tot = Math.max(0, (RATES[dur] || 500) - (ref ? 100 : 0));
+      var days = (+dur) * 30;
+      var perDay = tot / days;
+      var perHr = perDay / hrs;
+      if ($("pvTot")) $("pvTot").textContent = "₹" + tot.toLocaleString("en-IN");
+      if ($("pvDay")) $("pvDay").textContent = "₹" + perDay.toFixed(1);
+      if ($("pvHr")) $("pvHr").textContent = "₹" + perHr.toFixed(2);
+    }
+    if (pHrs) pHrs.addEventListener("input", calcVal);
+    if (pRef) pRef.addEventListener("change", calcVal);
+    if (duSel2) duSel2.addEventListener("change", calcVal);
+    d.querySelectorAll(".plan-card[data-dur]").forEach(function (c) { c.addEventListener("click", function () { setTimeout(calcVal, 20); }); });
+    calcVal();
+  }
+
+  /* 21. Click-to-Copy Direct Section Link on Exam-Tip Article H2 Headings */
+  d.querySelectorAll("article .prose h2[id]").forEach(function (h) {
+    h.title = "Click to copy link to this section";
+    h.addEventListener("click", function () {
+      var u = location.origin + location.pathname + "#" + h.id;
+      copyText(u, "Section link copied");
+    });
+  });
 })();
