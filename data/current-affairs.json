@@ -1,238 +1,217 @@
 {
   "date": "2026-12-20",
   "date_display": "Sunday, 20 December 2026",
-  "window": "Covering 19 Dec (Yesterday) & 20 Dec 2026 (Today)",
-  "ephemeral_notice": "Refreshed automatically every morning at 6:00 AM IST. Previous day's briefing is deleted and replaced—no archive is stored.",
-  "today_events": [
-    {
-      "tag": "Today · Scheduled Observance",
-      "category": "International",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking",
-        "Defence / RRB",
-        "UP State"
-      ],
-      "title": "International Human Solidarity Day (20 December 2026)",
-      "summary": "UN observance (Res. 60/209) highlighting unity in diversity, the World Solidarity Fund (2002) and SDG poverty reduction.",
-      "exam_point": "Important Date Fact: 20 December — International Human Solidarity Day."
-    },
-    {
-      "tag": "Tomorrow · Upcoming Observance",
-      "category": "National",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking",
-        "Defence / RRB",
-        "UP State"
-      ],
-      "title": "Siddha Day (Ministry of Ayush) (21 December 2026)",
-      "summary": "Officially notified by the Ministry of Ayush; celebrates the Siddha system of medicine and Sage Agastya's heritage.",
-      "exam_point": "Important Date Fact: 21 December — Siddha Day (Ministry of Ayush)."
-    }
+  "window": "Strictly exam-worthy developments from 19–20 December 2026 (IST) — zero accidents, crime, or political noise",
+  "ephemeral_notice": "Refreshed automatically every morning at 6:00 AM IST. Yesterday's briefing is deleted and replaced—no archive is stored.",
+  "sections": [
+    "National",
+    "International",
+    "Tech & Space",
+    "Sports",
+    "Awards",
+    "Military Exercises",
+    "Other Important"
   ],
   "items": [
     {
-      "category": "National",
+      "section": "National",
+      "date_ref": "19 Dec 2026",
+      "title": "PM Surya Ghar: Muft Bijli Yojana Reaches 1-Crore Rooftop Solar Target",
+      "summary": "Fresh applications under India's flagship residential rooftop solar initiative, PM Surya Ghar: Muft Bijli Yojana, were paused after the scheme achieved its national milestone of 1 crore household rooftop solar installations.",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/"
+    },
+    {
+      "section": "National",
+      "date_ref": "19 Dec 2026",
+      "title": "Finance Ministry Releases India's Voluntary Climate Finance Taxonomy Framework",
+      "summary": "The Department of Economic Affairs (Ministry of Finance) issued India's Climate Finance Taxonomy built on an 'Adaptation First' approach and the 'Do No Significant Harm' (DNSH) principle to channel credible green capital toward India's 2070 Net Zero commitment.",
+      "source": "PIB / Ministry of Finance",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "19–20 Dec 2026",
+      "title": "Ministry of Ayush Notifies 21 December as Annual 'Siddha Day'; Goa Liberation Day Observed (19 Dec)",
+      "summary": "Through an official Gazette notification, the Ministry of Ayush designated 21 December as annual Siddha Day. On 19 December, India observed Goa Liberation Day marking Operation Vijay (1961), which liberated Goa, Daman, and Diu from Portuguese rule.",
+      "source": "PIB / Ministry of Ayush",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "19 Dec 2026",
+      "title": "SC Collegium Recommends Justice K.M. Nataraj for Supreme Court; PM-SETU Clears ₹200 Cr ITI Cluster",
+      "summary": "The Supreme Court Collegium recommended K.M. Nataraj for appointment as a Supreme Court judge. Separately, under PM-SETU, the Government approved a ₹200 crore investment plan for the Bharuch–Ankleshwar ITI skill cluster in Gujarat, and President Droupadi Murmu graced the 3rd Auroville Literature Festival.",
+      "source": "The Hindu / PIB",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "International",
+      "date_ref": "19 Dec 2026",
+      "title": "21st G20 Leaders' Summit Concludes in Miami With 'G20 Doral Declaration'; UK Takes 2027 Presidency",
+      "summary": "World leaders adopted the G20 Doral Declaration at the 21st G20 Summit in Miami, Florida, handing the 2027 presidency to the United Kingdom. India proposed three global initiatives: G20 DEEP (deregulation exchange), G20 FAIR (credit ratings), and G20 FAST (cross-border transfers).",
+      "source": "Reuters / MEA",
+      "source_url": "https://www.reuters.com/"
+    },
+    {
+      "section": "International",
+      "date_ref": "19 Dec 2026",
+      "title": "Canada Commits $250 Billion FDI in India Over 15 Years; India to Access EU Research Funds From Jan 2027",
+      "summary": "Canada committed $250 billion in foreign direct investment in India over the next 15 years. Separately, India and the European Union finalised arrangements enabling Indian researchers to access EU research and innovation funding starting January 2027.",
+      "source": "The Hindu / The Indian Express",
+      "source_url": "https://www.thehindu.com/"
+    },
+    {
+      "section": "International",
       "date_ref": "20 Dec 2026",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking"
-      ],
-      "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
-      "summary": "The mission is in touch with the shipping company’s agent and is “in the process of issuing the necessary travel documents” to facilitate the seafarers’ return to India “at the earliest”",
-      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
-      "source": "The Hindu · National"
+      "title": "UN Observes International Human Solidarity Day (20 Dec) & 53rd UN Arabic Language Day (18 Dec)",
+      "summary": "The United Nations marks International Human Solidarity Day on 20 December (UNGA Res. 60/209) to promote unity in diversity and SDG poverty eradication. Earlier on 18 December, UNESCO/UN marked the 53rd anniversary of Arabic as a UN official language under the theme 'Arabic Language and Cultural Diversity'.",
+      "source": "United Nations",
+      "source_url": "https://www.un.org/"
     },
     {
-      "category": "National",
-      "date_ref": "20 Dec 2026",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking"
-      ],
-      "title": "Modi government should have ministry of targeting Opposition: Sibal after FIR against Sonia",
-      "summary": "Rajya Sabha member Kapil Sibal also alleged that the central government was attempting to tide over its inability to focus on issues affecting people on a daily basis",
-      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
-      "source": "The Hindu · National"
+      "section": "International",
+      "date_ref": "19 Dec 2026",
+      "title": "European Central Bank Selects 'Birds and Rivers' Theme for Third-Series Euro Banknotes",
+      "summary": "Following a Europe-wide public consultation, the European Central Bank confirmed that the next generation of Euro banknotes will feature European rivers and bird species, scheduled to enter circulation by 2030–2031.",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/"
     },
     {
-      "category": "National",
-      "date_ref": "20 Dec 2026",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking"
-      ],
-      "title": "When Madras High Court toyed with the idea of having ‘financial emergency’ declared in Tamil Nadu",
-      "summary": "On November 11, 2016, a three-judge Bench of the Court — Chief Justice S.K. Kaul and Justices T.S. Sivagnanam and R. Mahadevan — castigated the T.N. government for failing to allocate adequate funds for the judiciary and questioned whether the State was...",
-      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
-      "source": "The Hindu · National"
+      "section": "Tech & Space",
+      "date_ref": "19 Dec 2026",
+      "title": "Semicon 2.0 Launched: Pillar 1 (Design) Unveiled & India's Largest Govt Commercial Data Centre Inaugurated",
+      "summary": "Union Minister Ashwini Vaishnaw launched Pillar 1 (Design) under the second phase of the Semicon India Programme (Semicon 2.0) to accelerate domestic chip design. On the same day, India's largest single-site, government-owned commercial data centre was inaugurated.",
+      "source": "PIB / MeitY",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
-      "category": "National",
-      "date_ref": "20 Dec 2026",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking"
-      ],
-      "title": "Asansol coal mine blast and rescue: Day-by-day update",
-      "summary": "Death toll climbs to 42 on Day 6 as rescue efforts continue at Chinakuri No. 3 coal mine in Asansol after a methane explosion, with teams from multiple agencies and growing family distress",
-      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
-      "source": "The Hindu · National"
+      "section": "Tech & Space",
+      "date_ref": "18–19 Dec 2026",
+      "title": "ISRO 2026 Year-End Milestones: NavIC Restored via NVS-03, EOS-05, Gaganyaan Tests & Skyroot Vikram-I",
+      "summary": "The Department of Space's 2026 review highlighted four major milestones: operationalisation of NVS-03 (GSLV-F18) restoring 4-satellite NavIC PNT coverage; EOS-05 (GSLV-F17) as India's first geosynchronous imaging satellite; Gaganyaan IADT-02 parachute & 200-tonne semi-cryogenic engine tests; and Skyroot Aerospace's Vikram-I becoming India's first private orbital launch.",
+      "source": "PIB / Department of Space / Business Standard",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
-      "category": "National",
-      "date_ref": "20 Dec 2026",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking",
-        "Defence / RRB"
-      ],
-      "title": "West Bengal mine explosion LIVE: One more body recovered; 35 of 42 bodies brought to surface so far",
-      "summary": "The search and rescue operation has faced several challenges due to the formation of hazardous gases inside the mine, extensive damage to underground infrastructure, and ventilation limitations",
-      "exam_point": "Relevant for UPSC / PCS, SSC / Banking, Defence / RRB — link with static National syllabus & revise key institution/fact.",
-      "source": "The Hindu · National"
+      "section": "Tech & Space",
+      "date_ref": "19 Dec 2026",
+      "title": "India's First Commercial Rare Earth Permanent Magnet Plant Opens Near Hyderabad; Ghoongroo Pig Genome Sequenced",
+      "summary": "India inaugurated its first commercial-scale Rare Earth Permanent Magnet (REPM) manufacturing plant near Hyderabad backed by IREL (India) Limited to boost EV and defence magnet self-reliance. Separately, scientists completed the whole-genome sequence of India's indigenous Ghoongroo pig breed.",
+      "source": "PIB / ICAR",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
-      "category": "National",
-      "date_ref": "20 Dec 2026",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking"
-      ],
-      "title": "Visakhapatnam civic body unveils 24 sanitation vehicles worth ₹4.25 crore",
-      "summary": "GVMC Commissioner Ketan Garg urged households to cut plastic use, segregate waste at the source, compost wet waste and install rooftop solar panels",
-      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
-      "source": "The Hindu · National"
+      "section": "Tech & Space",
+      "date_ref": "19 Dec 2026",
+      "title": "MeitY–STPI Launches 'IGNITE' Industry 4.0 Centre of Entrepreneurship in Dehradun",
+      "summary": "Software Technology Parks of India (STPI) under MeitY established the IGNITE Centre of Entrepreneurship at Dehradun's IT Park (Uttarakhand) to incubate startups in AI, IoT, robotics, and smart manufacturing.",
+      "source": "PIB / MeitY",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
-      "category": "National",
-      "date_ref": "20 Dec 2026",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking"
-      ],
-      "title": "Former Union Minister Srikant Jena calls for convening a special session to frame PESA rules for Odisha",
-      "summary": "He urges Odisha Chief Minister Mohan Charan Majhi to learn from tribal unrest in neighbouring Chhattisgarh and take steps to address tribal grievances on priority basis",
-      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
-      "source": "The Hindu · National"
+      "section": "Sports",
+      "date_ref": "19 Dec 2026",
+      "title": "Paris Saint-Germain Win Second Consecutive FIFA Intercontinental Cup in Qatar",
+      "summary": "Paris Saint-Germain defeated South Africa's Mamelodi Sundowns 2–0 at Ahmad bin Ali Stadium in Al Rayyan, Qatar to clinch their second straight FIFA Intercontinental Cup title.",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.com/sport"
     },
     {
-      "category": "National",
-      "date_ref": "20 Dec 2026",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking"
-      ],
-      "title": "Interim protection given to waqf land parcels in Secunderabad: Waqf Board",
-      "summary": "The board submits that the proposed acquisition and resumption could seriously affect the religious character and existing status of properties’; matter posted for further hearing on Thursday",
-      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
-      "source": "The Hindu · National"
+      "section": "Sports",
+      "date_ref": "19 Dec 2026",
+      "title": "Rohit Sharma Surpasses 21,000 International Runs; Joe Root Overtakes Ricky Ponting With 42nd Test Ton",
+      "summary": "Rohit Sharma became only the fourth Indian batter to cross 21,000 runs across international cricket formats during the Ahmedabad ODI against Sri Lanka. In Test cricket, England's Joe Root hit his 42nd century, surpassing Australia's Ricky Ponting (41) for third place all-time.",
+      "source": "ANI News",
+      "source_url": "https://www.aninews.in/"
     },
     {
-      "category": "National",
-      "date_ref": "20 Dec 2026",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking"
-      ],
-      "title": "News In Frames: A mine of misery",
-      "summary": "On December 13, 2026, at around 7 p.m., a massive explosion at the Chinakuri Number 3 mine in Asansol, Pashchim Bardhaman district of West Bengal tore through the area",
-      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
-      "source": "The Hindu · National"
+      "section": "Sports",
+      "date_ref": "19 Dec 2026",
+      "title": "BCCI Unveils IPL 20th Anniversary Logo & 'IPL Opus'; Sports Minister Releases School Football Book",
+      "summary": "The BCCI unveiled the IPL 20th Anniversary logo and 'IPL Opus' collector's book in Goa. Separately, Union Sports Minister Dr. Mansukh Mandaviya released 'The Blueprint for School Football' authored by Dr. Shaji Prabhakaran in New Delhi.",
+      "source": "ANI News / PIB",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
-      "category": "National",
-      "date_ref": "20 Dec 2026",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking"
-      ],
-      "title": "Delta force: When community steps up to secure water",
-      "summary": "Sinking groundwater level in the Cauvery delta is uniting communities that have embarked on a movement to save neighbourhood lakes and tanks with the help of several organisations. Above and beyond these local initiatives, the question is what the...",
-      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
-      "source": "The Hindu · National"
+      "section": "Awards",
+      "date_ref": "19 Dec 2026",
+      "title": "Government of India Elevates India Optel Limited (IOL) to Schedule 'A' CPSE Status",
+      "summary": "The Government of India approved upgrading defence PSU India Optel Limited (IOL) from Schedule 'B' to top-tier Schedule 'A' Central Public Sector Enterprise status in recognition of its financial and operational growth.",
+      "source": "PIB / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
-      "category": "National",
-      "date_ref": "20 Dec 2026",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking"
-      ],
-      "title": "On Vijay Diwas, Avadi names park after martyr",
-      "summary": "Paruthipattu is the ancestral place of the martyred Indian soldier, Major Mukund Varadarajan",
-      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
-      "source": "The Hindu · National"
+      "section": "Awards",
+      "date_ref": "Dec 2026",
+      "title": "Indian Animated Short 'CHYIMI' Wins Best Director at New York Short Animation Festival",
+      "summary": "Indian animated short film 'CHYIMI' won the Best Director Award (Winter 2026) at the New York Short Animation Festival (NYSAF), bringing international acclaim to Indian independent animation.",
+      "source": "NYSAF / Cultural Desk",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
-      "category": "National",
-      "date_ref": "20 Dec 2026",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking"
-      ],
-      "title": "Degree, with a side of dowry",
-      "summary": "India’s educated elite haven’t abandoned dowry; they’ve priced their sons higher. Demands range from gold to a respectable new vocabulary: funding businesses, clearing student loans, or covering home down payments",
-      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
-      "source": "The Hindu · National"
-    }
-  ],
-  "quiz": [
-    {
-      "q": "Which exam current-affairs domain does today's development 'International Human Solidarity Day (20 December 2026)' primarily fall under?",
-      "opts": [
-        "International",
-        "National",
-        "Economy",
-        "Defence & Sci-Tech"
-      ],
-      "ans": 0,
-      "exp": "UN observance (Res. 60/209) highlighting unity in diversity, the World Solidarity Fund (2002) and SDG poverty reduction."
+      "section": "Awards",
+      "date_ref": "Dec 2026",
+      "title": "CEAT Cricket Awards & TOISA 2026 Honour National and International Athletes",
+      "summary": "West Indies' Shai Hope was named Men's International Cricketer of the Year and Yashasvi Jaiswal won Test Batter of the Year at the CEAT Cricket Awards 2026, while Gulveer Singh, Lovlina Borgohain, and Nishad Kumar were honoured at the Times of India Sports Awards (TOISA) 2026.",
+      "source": "ANI News / PTI",
+      "source_url": "https://www.aninews.in/"
     },
     {
-      "q": "Which exam current-affairs domain does today's development 'Siddha Day (Ministry of Ayush) (21 December 2026)' primarily fall under?",
-      "opts": [
-        "Economy",
-        "National",
-        "Defence & Sci-Tech",
-        "International"
-      ],
-      "ans": 1,
-      "exp": "Officially notified by the Ministry of Ayush; celebrates the Siddha system of medicine and Sage Agastya's heritage."
+      "section": "Military Exercises",
+      "date_ref": "19 Dec 2026",
+      "title": "India & U.S. Navies Sign 10-Year Mutual Submarine Rescue Support Pact (MoA) With Annual Joint Exercises",
+      "summary": "Signed at the Pentagon by Rear Admiral Andrew Miller (U.S. Navy) and Commodore Amit Sood (India's Naval Attaché), the 10-year Memorandum of Arrangement covers mutual Deep Submergence Rescue Vehicle (DSRV) deployment, technical exchange, and annual joint submarine rescue exercises in the Indo-Pacific.",
+      "source": "The Hindu / Ministry of Defence",
+      "source_url": "https://www.thehindu.com/"
     },
     {
-      "q": "Which exam current-affairs domain does today's development 'Two Indian seafarers safe after tanker comes under drone attack in Black Sea' primarily fall under?",
-      "opts": [
-        "Defence & Sci-Tech",
-        "Economy",
-        "National",
-        "International"
-      ],
-      "ans": 2,
-      "exp": "The mission is in touch with the shipping company’s agent and is “in the process of issuing the necessary travel documents” to facilitate the seafarers’ return to India “at the ear"
+      "section": "Military Exercises",
+      "date_ref": "18–19 Dec 2026",
+      "title": "India–U.S. Bilateral Tri-Service HADR Exercise 'Tiger Triumph 2026' Concludes",
+      "summary": "The 2026 edition of the tri-service Humanitarian Assistance and Disaster Relief (HADR) Exercise Tiger Triumph between India and the United States concluded with joint Eastern Fleet and U.S. Pacific Fleet participation.",
+      "source": "PIB / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
-      "q": "Which exam current-affairs domain does today's development 'Modi government should have ministry of targeting Opposition: Sibal after FIR against Sonia' primarily fall under?",
-      "opts": [
-        "International",
-        "Economy",
-        "Defence & Sci-Tech",
-        "National"
-      ],
-      "ans": 3,
-      "exp": "Rajya Sabha member Kapil Sibal also alleged that the central government was attempting to tide over its inability to focus on issues affecting people on a daily basis"
+      "section": "Military Exercises",
+      "date_ref": "18–19 Dec 2026",
+      "title": "India & Nepal Review Joint Exercise 'Surya Kiran XX'; Indian Army Conducts Joint Counter-Drone Drill",
+      "summary": "At the 17th India–Nepal bilateral security meeting in Kathmandu, officials reviewed defence cooperation following Exercise Surya Kiran XX. Domestically, the Indian Army's Madras Engineer Group (MEG) and Civil Defence conducted a joint air-raid and counter-drone preparedness drill in Bengaluru.",
+      "source": "ANI News / The New Indian Express",
+      "source_url": "https://www.newindianexpress.com/"
     },
     {
-      "q": "Which exam current-affairs domain does today's development 'When Madras High Court toyed with the idea of having ‘financial emergency’ declared in Tamil Na' primarily fall under?",
-      "opts": [
-        "National",
-        "Economy",
-        "Defence & Sci-Tech",
-        "International"
-      ],
-      "ans": 0,
-      "exp": "On November 11, 2016, a three-judge Bench of the Court — Chief Justice S.K. Kaul and Justices T.S. Sivagnanam and R. Mahadevan — castigated the T.N. government for failing to alloc"
+      "section": "Other Important",
+      "date_ref": "19 Dec 2026",
+      "title": "Indian Coast Guard Receives Second Indigenous Pollution Control Vessel 'ICGS Samudra Prachet'",
+      "summary": "Built by Goa Shipyard Limited (GSL), ICGS Samudra Prachet (Yard 1268) is the second and final vessel under India's indigenous Pollution Control Vessel (PCV) project to protect India's marine Exclusive Economic Zone.",
+      "source": "PIB / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "19 Dec 2026",
+      "title": "New Flowering Plant Species 'Begonia changlangensis' Discovered in Arunachal Pradesh & New Bat Subspecies in Tamil Nadu",
+      "summary": "Botanists reported the discovery of Begonia changlangensis (and the first Indian record of Begonia repenticaulis) in Arunachal Pradesh's Changlang district, while zoologists documented a new bat subspecies in Tamil Nadu.",
+      "source": "The Hindu / Botanical Desk",
+      "source_url": "https://www.thehindu.com/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "19 Dec 2026",
+      "title": "India Releases Sustainable Aviation Fuel (SAF) Roadmap; DMRC Signs Metro & Rail MoU With UAE",
+      "summary": "The Government released India's Roadmap for Sustainable Aviation Fuel (SAF) to cut aviation emissions. Separately, Delhi Metro Rail Corporation (DMRC) signed a partnership MoU with the UAE to develop international metro and rail infrastructure projects.",
+      "source": "PIB / Business Desk",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "19 Dec 2026",
+      "title": "RBI Approves Ajay Kanwal's Reappointment as Jana SFB MD & CEO Until 2030; BRO Holds 'Taming the Himalayas' Conclave",
+      "summary": "The RBI approved reappointing Ajay Kanwal as MD & CEO of Jana Small Finance Bank for 3 years (March 2027 – March 2030). In New Delhi, MoS Defence Sanjay Seth addressed the Border Roads Organisation's 'Taming the Himalayas' Himalayan Engineering Conclave.",
+      "source": "RBI / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
     }
   ]
 }
