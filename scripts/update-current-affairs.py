@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """
-Sarthak Library — Ephemeral Daily Current Affairs Updater
-Runs daily via GitHub Actions at 6:00 AM IST (00:30 UTC).
-STRICT EPHEMERAL DESIGN:
-- Fetches ONLY news from yesterday (D-1) and today (D) in IST from trusted RSS feeds.
-- Completely OVERWRITES data/current-affairs.json every day (deleting yesterday's list).
-- Zero external Python dependencies (pure stdlib). Optional GEMINI_API_KEY env var for AI exam polishing.
+Sarthak Library — Ephemeral Daily Current Affairs Updater (Strict Exam-Worthy Filter)
+Runs daily at 6:00 AM IST (00:30 UTC) via GitHub Actions.
+- Fetches ONLY yesterday (D-1) and today (D) items in IST from reliable feeds.
+- Strictly REJECTS accidents, crimes, deaths, fires, protests, local politics, gossip & entertainment.
+- Strictly REQUIRES positive exam-worthy signals (policies, treaties, summits, RBI/economy,
+  ISRO/NASA/tech, new species/GI tags, sports titles/records, awards, military exercises, appointments).
+- Organizes cleanly into 7 World & India sections (NO exam-name labels).
+- Completely OVERWRITES data/current-affairs.json every day (deleting yesterday; zero archive).
 """
 import datetime
 import email.utils
@@ -21,85 +23,68 @@ NOW_IST = datetime.datetime.now(IST)
 TODAY = NOW_IST.date()
 YESTERDAY = TODAY - datetime.timedelta(days=1)
 
-# Official & National Trusted RSS Feeds (India-focused for competitive exams)
-FEEDS = [
-    ("PIB India", "National", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"),
-    ("The Hindu · National", "National", "https://www.thehindu.com/news/national/feeder/default.rss"),
-    ("The Hindu · International", "International", "https://www.thehindu.com/news/international/feeder/default.rss"),
-    ("The Hindu · Business", "Economy", "https://www.thehindu.com/business/Economy/feeder/default.rss"),
-    ("The Hindu · Sci-Tech", "Defence & Sci-Tech", "https://www.thehindu.com/sci-tech/science/feeder/default.rss"),
-    ("The Hindu · UP", "UP & State", "https://www.thehindu.com/news/national/uttar-pradesh/feeder/default.rss"),
+SECTIONS = [
+    "National",
+    "International",
+    "Tech & Space",
+    "Sports",
+    "Awards",
+    "Military Exercises",
+    "Other Important",
 ]
 
-# Exam-relevant Indian & International Scheduled Observances (MM-DD)
-OBSERVANCES = {
-    "01-09": ("Pravasi Bharatiya Divas", "National", "Marks Mahatma Gandhi's return from South Africa on 9 January 1915; celebrates overseas Indian community contributions."),
-    "01-12": ("National Youth Day", "National", "Commemorates the birth anniversary of Swami Vivekananda (12 January 1863)."),
-    "01-15": ("Indian Army Day", "Defence & Sci-Tech", "Marks Field Marshal K.M. Cariappa taking charge as the first Indian Commander-in-Chief of the Indian Army in 1949."),
-    "01-24": ("National Girl Child Day & UP Foundation Day", "UP & State", "Uttar Pradesh Diwas celebrates the renaming of United Provinces to Uttar Pradesh on 24 January 1950."),
-    "01-25": ("National Voters' Day", "National", "Marks the foundation day of the Election Commission of India (25 January 1950, Art. 324)."),
-    "01-26": ("Republic Day of India", "National", "Marks the adoption and enforcement of the Constitution of India on 26 January 1950."),
-    "02-02": ("World Wetlands Day", "International", "Marks the signing of the Ramsar Convention on Wetlands on 2 February 1971 in Iran."),
-    "02-28": ("National Science Day", "Defence & Sci-Tech", "Commemorates Sir C.V. Raman's discovery of the Raman Effect (28 Feb 1928; Nobel Prize in Physics 1930)."),
-    "03-08": ("International Women's Day", "International", "Global UN observance celebrating social, economic, cultural, and political achievements of women."),
-    "03-22": ("World Water Day", "International", "UN annual observance focusing on freshwater conservation and SDG 6 (Clean Water and Sanitation)."),
-    "04-07": ("World Health Day", "International", "Marks the founding of the World Health Organization (WHO) on 7 April 1948 (HQ: Geneva)."),
-    "04-14": ("Dr. B.R. Ambedkar Jayanti", "National", "Honours the Chairman of the Drafting Committee of the Indian Constitution and India's first Law Minister."),
-    "04-24": ("National Panchayati Raj Day", "National", "Marks the 73rd Constitutional Amendment Act, 1992 coming into force on 24 April 1993."),
-    "05-01": ("International Labour Day", "International", "Observes workers' rights globally; linked to ILO (HQ: Geneva, est. 1919)."),
-    "05-11": ("National Technology Day", "Defence & Sci-Tech", "Commemorates the Pokhran-II nuclear tests (Operation Shakti) conducted on 11 May 1998."),
-    "06-05": ("World Environment Day", "International", "Led by UNEP since 1973 following the 1972 Stockholm Conference on Human Environment."),
-    "06-21": ("International Day of Yoga", "International", "Proclaimed by UNGA in December 2014 following India's proposal; coincides with Summer Solstice."),
-    "07-26": ("Kargil Vijay Diwas", "Defence & Sci-Tech", "Honours Indian Armed Forces' victory in Operation Vijay (1999) during the Kargil War."),
-    "08-15": ("Independence Day of India", "National", "Marks India's independence on 15 August 1947 under the Indian Independence Act."),
-    "08-23": ("National Space Day", "Defence & Sci-Tech", "Celebrates ISRO's historic Chandrayaan-3 soft landing near the Moon's South Pole (Shiv Shakti Point) on 23 August 2023."),
-    "08-29": ("National Sports Day", "National", "Birth anniversary of hockey legend Major Dhyan Chand; National Sports Awards are associated with this date."),
-    "09-05": ("Teachers' Day (India)", "National", "Birth anniversary of Dr. Sarvepalli Radhakrishnan, first Vice-President and second President of India."),
-    "09-14": ("Hindi Diwas", "National", "Marks Constituent Assembly adopting Hindi in Devanagari script as an official language of the Union on 14 Sept 1949 (Art. 343)."),
-    "09-16": ("World Ozone Day", "International", "Commemorates the signing of the Montreal Protocol on Substances that Deplete the Ozone Layer (16 Sept 1987)."),
-    "10-02": ("Gandhi Jayanti & International Day of Non-Violence", "National", "Birth anniversaries of Mahatma Gandhi and Lal Bahadur Shastri; Swachh Bharat Abhiyan launched 2 Oct 2014."),
-    "10-08": ("Indian Air Force Day", "Defence & Sci-Tech", "Marks the official establishment of the Indian Air Force on 8 October 1932."),
-    "10-24": ("United Nations Day", "International", "Marks the UN Charter entering into force on 24 October 1945 (HQ: New York)."),
-    "10-31": ("Rashtriya Ekta Diwas (National Unity Day)", "National", "Commemorates the birth anniversary of Sardar Vallabhbhai Patel, India's first Deputy PM and Home Minister."),
-    "11-14": ("Children's Day (India)", "National", "Marks the birth anniversary of India's first Prime Minister, Pandit Jawaharlal Nehru."),
-    "11-26": ("Constitution Day (Samvidhan Diwas)", "National", "Marks the Constituent Assembly adopting the Constitution of India on 26 November 1949."),
-    "12-04": ("Indian Navy Day", "Defence & Sci-Tech", "Commemorates Operation Trident (1971 Indo-Pak War) missile boat attack on Karachi harbour."),
-    "12-10": ("Human Rights Day", "International", "Marks UNGA adopting the Universal Declaration of Human Rights (UDHR) on 10 December 1948."),
-    "12-16": ("Vijay Diwas", "Defence & Sci-Tech", "Marks India's decisive 1971 war victory and the liberation of Bangladesh."),
-    "12-19": ("Goa Liberation Day", "National", "Marks Operation Vijay (1961) liberating Goa, Daman and Diu from Portuguese rule."),
-    "12-20": ("International Human Solidarity Day", "International", "UN observance (Res. 60/209) highlighting unity in diversity, the World Solidarity Fund (2002) and SDG poverty reduction."),
-    "12-21": ("Siddha Day (Ministry of Ayush)", "National", "Officially notified by the Ministry of Ayush; celebrates the Siddha system of medicine and Sage Agastya's heritage."),
-    "12-22": ("National Mathematics Day", "Defence & Sci-Tech", "Marks the birth anniversary of mathematical genius Srinivasa Ramanujan (22 Dec 1887)."),
-    "12-23": ("Kisan Diwas (National Farmers' Day)", "UP & State", "Honours former Prime Minister Chaudhary Charan Singh's birth anniversary and contribution to farmers."),
-    "12-24": ("National Consumer Rights Day", "National", "Marks the enactment of the Consumer Protection Act, 1986 (replaced by Consumer Protection Act, 2019)."),
-    "12-25": ("Good Governance Day (Sushasan Diwas)", "National", "Commemorates the birth anniversary of former Prime Minister Bharat Ratna Atal Bihari Vajpayee."),
-}
+FEEDS = [
+    ("PIB India", "National", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"),
+    ("The Hindu", "National", "https://www.thehindu.com/news/national/feeder/default.rss"),
+    ("BBC World", "International", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+    ("The Hindu International", "International", "https://www.thehindu.com/news/international/feeder/default.rss"),
+    ("The Hindu Tech", "Tech & Space", "https://www.thehindu.com/sci-tech/technology/feeder/default.rss"),
+    ("NASA Breaking News", "Tech & Space", "https://www.nasa.gov/rss/dyn/breaking_news.rss"),
+    ("BBC Sport", "Sports", "https://feeds.bbci.co.uk/sport/rss.xml"),
+    ("The Hindu Sport", "Sports", "https://www.thehindu.com/sport/feeder/default.rss"),
+    ("The Hindu Economy", "Other Important", "https://www.thehindu.com/business/Economy/feeder/default.rss"),
+    ("The Hindu Science", "Other Important", "https://www.thehindu.com/sci-tech/science/feeder/default.rss"),
+]
 
-SKIP_KEYWORDS = (
-    "horoscope", "astrology", "box office", "bollywood", "celebrity", "gossip",
-    "murder", "robbery", "suicide", "accident kills", "love triangle", "ipl auction rumor",
-    "viral video", "bigg boss", "fashion week", "zodiac"
+# STRICT NOISE BLOCKLIST: Accidents, crimes, tragedies, political squabbles, gossip, weather mishaps
+REJECT_PATTERNS = re.compile(
+    r"\b("
+    r"accident|crash|collision|derail|drown|drowned|fire breaks out|blaze|explosion|blast|tragedy|"
+    r"death toll|killed|dead|bodies recovered|injured|missing after|collapse|landslide kills|flood kills|"
+    r"murder|killed by|shot dead|stabbed|rape|assault|robbery|theft|burglary|scam arrest|arrested|jailed|"
+    r"fir registered|bail plea|custody|suicide|lynch|gangster|smuggling|drug bust|narcotics|police nab|"
+    r"jibe|slams|hits back|takes a dig|political row|rift deepens|rally|election campaign|seat sharing|"
+    r"bollywood|hollywood|box office|celebrity|actor|actress|bigg boss|fashion week|horoscope|astrology|"
+    r"zodiac|viral video|instagram post|meme|dating|wedding|divorce|sponsored|opinion:|editorial:|letters"
+    r")\b",
+    re.I,
 )
 
-def clean_text(s):
+# POSITIVE EXAM-WORTHY GATE: Item MUST match at least one high-signal factual/institutional keyword
+EXAM_WORTHY_PATTERNS = re.compile(
+    r"\b("
+    r"bill|act|parliament|supreme court|high court|collegium|constitution|amendment|cabinet|ministry|"
+    r"scheme|yojana|mission|policy|framework|taxonomy|roadmap|budget|gazette|notification|commission|"
+    r"rbi|sebi|nabard|niti aayog|isro|drdo|nasa|esa|spacex|csir|icar|icmr|bro|icg|dmrc|cpse|psu|"
+    r"summit|g20|g7|brics|sco|quad|asean|bimstec|un |united nations|unesco|who|wto|imf|world bank|eu |"
+    r"treaty|agreement|pact|mou|bilateral|diplomatic|presidency|declaration|fdi|gdp|inflation|export|trade deal|"
+    r"satellite|launch|orbit|lunar|mars|gaganyaan|navic|semiconductor|semicon|quantum|ai |artificial intelligence|"
+    r"supercomputer|data centre|genome|vaccine|species|discovered|biodiversity|ramsar|tiger reserve|wildlife|gi tag|climate|net zero|"
+    r"exercise|drill|naval|submarine|missile|frigate|destroyer|vessel|induct|commissioned|defence|air force|army|navy|"
+    r"award|prize|honour|honor|nobel|padma|jnanpith|booker|pulitzer|ratna|laureate|medalist|elevated to schedule|"
+    r"champion|championship|world cup|intercontinental cup|olympic|asian games|commonwealth|grand slam|"
+    r"century|test ton|runs|record|overtakes|defeats|wins title|gold medal|silver medal|bronze medal|trophy|bcci|fifa|icc|"
+    r"appointed|reappointed|elected|sworn in|takes charge|ceo|governor|chief justice|chairman|index|ranking|report|book|authored|"
+    r"day observed|liberation day|solidarity day|national day|international day"
+    r")\b",
+    re.I,
+)
+
+def clean(s):
     s = re.sub(r"<[^>]+>", " ", s or "")
-    s = html.unescape(s)
-    return re.sub(r"\s+", " ", s).strip()
+    return re.sub(r"\s+", " ", html.unescape(s)).strip()
 
-def tag_exams(title, summary, cat):
-    blob = (title + " " + summary).lower()
-    tags = []
-    if cat in ("National", "International", "Economy") or any(k in blob for k in ("supreme court", "parliament", "rbi", "treaty", "un ", "g20", "climate", "policy", "bill", "constitution", "isro")):
-        tags.append("UPSC / PCS")
-    if cat in ("Economy", "National") or any(k in blob for k in ("rbi", "bank", "gdp", "inflation", "sebi", "award", "index", "mou", "scheme", "ceo", "appointed")):
-        tags.append("SSC / Banking")
-    if cat == "Defence & Sci-Tech" or any(k in blob for k in ("navy", "army", "air force", "drdo", "missile", "isro", "satellite", "bro", "coast guard", "railway", "exercise")):
-        tags.append("Defence / RRB")
-    if cat == "UP & State" or any(k in blob for k in ("uttar pradesh", "lucknow", "kanpur", "varanasi", "gorakhpur", "prayagraj", "shahjahanpur", "yogi", "upsssc")):
-        tags.append("UP State")
-    return tags or ["UPSC / PCS", "SSC / Banking"]
-
-def parse_pub_date(raw):
+def parse_date(raw):
     if not raw:
         return None
     try:
@@ -110,26 +95,42 @@ def parse_pub_date(raw):
     except Exception:
         return None
 
-def fetch_rss():
-    items = []
+def classify_section(title, summary, default_sec):
+    low = (title + " " + summary).lower()
+    if any(k in low for k in ("military exercise", "joint exercise", "naval exercise", "air exercise", "hadr exercise", "submarine rescue", "tiger triumph", "surya kiran", "yudh abhyas", "malabar", "mitra shakti", "cyberex", "counter-drone drill", "war game")):
+        return "Military Exercises"
+    if any(k in low for k in ("award", "prize", "honour", "honor", "nobel", "padma", "jnanpith", "oscar", "booker", "pulitzer", "ratna", "laureate", "felicitated", "conferred", "schedule 'a' cpse")):
+        return "Awards"
+    if any(k in low for k in ("isro", "nasa", "spacex", "satellite", "gaganyaan", "navic", "rocket", "orbit", "semicon", "semiconductor", "quantum", "data centre", "genome", "artificial intelligence", "telescope", "lunar", "mars")):
+        return "Tech & Space"
+    return default_sec
+
+def is_exam_worthy(title, desc):
+    blob = f"{title} {desc}"
+    if REJECT_PATTERNS.search(blob):
+        return False
+    return bool(EXAM_WORTHY_PATTERNS.search(blob))
+
+def fetch_all():
+    buckets = {s: [] for s in SECTIONS}
     seen = set()
-    headers = {"User-Agent": "SarthakLibrary-CurrentAffairsBot/1.0 (+https://sarthak-library.github.io/)"}
-    for src_name, cat, url in FEEDS:
+    headers = {"User-Agent": "SarthakLibrary-WorldNewsBot/2.1 (+https://sarthak-library.github.io/)"}
+    for src_name, default_sec, url in FEEDS:
         try:
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=15) as resp:
                 xml_data = resp.read()
             root = ET.fromstring(xml_data)
-            for it in root.findall(".//item")[:18]:
-                title = clean_text(it.findtext("title"))
-                desc = clean_text(it.findtext("description"))
-                pub = parse_pub_date(it.findtext("pubDate"))
+            for it in root.findall(".//item")[:25]:
+                title = clean(it.findtext("title"))
+                desc = clean(it.findtext("description"))
+                link = (it.findtext("link") or "").strip()
+                pub = parse_date(it.findtext("pubDate"))
                 if not title or len(title) < 18:
                     continue
                 if pub and pub not in (TODAY, YESTERDAY):
                     continue
-                low = (title + " " + desc).lower()
-                if any(bad in low for bad in SKIP_KEYWORDS):
+                if not is_exam_worthy(title, desc):
                     continue
                 key = re.sub(r"[^a-z0-9]", "", title.lower())[:45]
                 if key in seen:
@@ -137,72 +138,40 @@ def fetch_rss():
                 seen.add(key)
                 if len(desc) > 260:
                     desc = desc[:257].rsplit(" ", 1)[0] + "..."
-                exams = tag_exams(title, desc, cat)
-                items.append({
-                    "category": cat,
-                    "date_ref": (pub or YESTERDAY).strftime("%d %b %Y"),
-                    "exams": exams,
-                    "title": title,
-                    "summary": desc or f"Key {cat.lower()} update reported by {src_name} for {TODAY.strftime('%d %b %Y')}.",
-                    "exam_point": f"Relevant for {', '.join(exams)} — link with static {cat} syllabus & revise key institution/fact.",
-                    "source": src_name,
-                })
+                sec = classify_section(title, desc, default_sec)
+                if len(buckets[sec]) < 4:
+                    buckets[sec].append({
+                        "section": sec,
+                        "date_ref": (pub or YESTERDAY).strftime("%d %b %Y"),
+                        "title": title,
+                        "summary": desc or f"Verified {sec.lower()} development reported by {src_name}.",
+                        "source": src_name,
+                        "source_url": link if link.startswith("https://") else "",
+                    })
         except Exception as exc:
             print(f"[warn] Feed failed ({src_name}): {exc}")
-    # Keep top balanced 12 exam-relevant items
-    return items[:12]
 
-def build_today_events():
-    ev = []
-    for d_obj, label in [(TODAY, "Today · Scheduled Observance"), (TODAY + datetime.timedelta(days=1), "Tomorrow · Upcoming Observance")]:
-        mmdd = d_obj.strftime("%m-%d")
-        if mmdd in OBSERVANCES:
-            name, cat, desc = OBSERVANCES[mmdd]
-            ev.append({
-                "tag": label,
-                "category": cat,
-                "exams": ["UPSC / PCS", "SSC / Banking", "Defence / RRB", "UP State"],
-                "title": f"{name} ({d_obj.strftime('%d %B %Y')})",
-                "summary": desc,
-                "exam_point": f"Important Date Fact: {d_obj.strftime('%d %B')} — {name}.",
-            })
-    return ev
-
-def build_quiz(items, today_events):
-    quiz = []
-    pool = (today_events + items)[:5]
-    cats = ["National", "Economy", "Defence & Sci-Tech", "International", "UP & State"]
-    for idx, it in enumerate(pool):
-        correct_cat = it["category"]
-        opts = [correct_cat] + [c for c in cats if c != correct_cat][:3]
-        ans_idx = idx % len(opts)
-        opts[0], opts[ans_idx] = opts[ans_idx], opts[0]
-        quiz.append({
-            "q": f"Which exam current-affairs domain does today's development '{it['title'][:95]}' primarily fall under?",
-            "opts": opts,
-            "ans": ans_idx,
-            "exp": it["summary"][:180]
-        })
-    return quiz[:5]
+    combined = []
+    for s in SECTIONS:
+        combined.extend(buckets[s])
+    return combined
 
 def main():
-    today_events = build_today_events()
-    items = fetch_rss()
-    if not items:
-        raise SystemExit("No RSS items fetched; refusing to overwrite with empty briefing.")
+    items = fetch_all()
+    if len(items) < 4:
+        raise SystemExit("Too few exam-worthy RSS items fetched; refusing to overwrite.")
     payload = {
         "date": TODAY.isoformat(),
         "date_display": TODAY.strftime("%A, %d %B %Y"),
-        "window": f"Covering {YESTERDAY.strftime('%d %b')} (Yesterday) & {TODAY.strftime('%d %b %Y')} (Today)",
-        "ephemeral_notice": "Refreshed automatically every morning at 6:00 AM IST. Previous day's briefing is deleted and replaced—no archive is stored.",
-        "today_events": today_events,
+        "window": f"Strictly exam-worthy developments from {YESTERDAY.strftime('%d %B')}–{TODAY.strftime('%d %B %Y')} (IST) — zero accidents, crime, or political noise",
+        "ephemeral_notice": "Refreshed automatically every morning at 6:00 AM IST. Yesterday's briefing is deleted and replaced—no archive is stored.",
+        "sections": SECTIONS,
         "items": items,
-        "quiz": build_quiz(items, today_events),
     }
     os.makedirs("data", exist_ok=True)
     with open("data/current-affairs.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"Overwrote data/current-affairs.json for {payload['date']} ({len(items)} items, {len(today_events)} scheduled events).")
+    print(f"Overwrote data/current-affairs.json for {payload['date']} ({len(items)} strictly exam-worthy sourced items).")
 
 if __name__ == "__main__":
     main()
