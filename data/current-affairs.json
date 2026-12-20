@@ -2,10 +2,10 @@
   "date": "2026-12-20",
   "date_display": "Sunday, 20 December 2026",
   "window": "Covering 19 Dec (Yesterday) & 20 Dec 2026 (Today)",
-  "ephemeral_notice": "Refreshed daily at 6:00 AM IST. Yesterday's briefing is automatically deleted and replaced—no archive is stored.",
+  "ephemeral_notice": "Refreshed automatically every morning at 6:00 AM IST. Previous day's briefing is deleted and replaced—no archive is stored.",
   "today_events": [
     {
-      "tag": "Today · International Day",
+      "tag": "Today · Scheduled Observance",
       "category": "International",
       "exams": [
         "UPSC / PCS",
@@ -13,208 +13,226 @@
         "Defence / RRB",
         "UP State"
       ],
-      "title": "International Human Solidarity Day Observed on 20 December",
-      "summary": "Proclaimed by the UN General Assembly (Resolution 60/209) in December 2005 to celebrate unity in diversity, highlight the World Solidarity Fund (2002), and advance Sustainable Development Goals (SDGs) poverty eradication.",
-      "exam_point": "UNGA established World Solidarity Fund in 2002; International Human Solidarity Day is observed every year on 20 December."
+      "title": "International Human Solidarity Day (20 December 2026)",
+      "summary": "UN observance (Res. 60/209) highlighting unity in diversity, the World Solidarity Fund (2002) and SDG poverty reduction.",
+      "exam_point": "Important Date Fact: 20 December — International Human Solidarity Day."
     },
     {
-      "tag": "Upcoming · Official Notification",
+      "tag": "Tomorrow · Upcoming Observance",
       "category": "National",
       "exams": [
         "UPSC / PCS",
         "SSC / Banking",
+        "Defence / RRB",
         "UP State"
       ],
-      "title": "Ministry of Ayush Notifies 21 December as Official 'Siddha Day'",
-      "summary": "Through a Gazette of India notification, the Ministry of Ayush formally designated 21 December as annual Siddha Day; the 10th Siddha Day will be held tomorrow in Chennai under the theme 'Siddha for One Health'.",
-      "exam_point": "Organised by Central Council for Research in Siddha (CCRS); Sage Agastya is revered as the father of Siddha medicine; diagnostic method: Envagai Thervu."
+      "title": "Siddha Day (Ministry of Ayush) (21 December 2026)",
+      "summary": "Officially notified by the Ministry of Ayush; celebrates the Siddha system of medicine and Sage Agastya's heritage.",
+      "exam_point": "Important Date Fact: 21 December — Siddha Day (Ministry of Ayush)."
     }
   ],
   "items": [
     {
       "category": "National",
-      "date_ref": "19 Dec 2026",
-      "exams": [
-        "UPSC / PCS",
-        "SSC / Banking",
-        "Defence / RRB",
-        "UP State"
-      ],
-      "title": "Goa Liberation Day Observed Across India (Operation Vijay, 1961)",
-      "summary": "Prime Minister extended greetings on Goa Liberation Day (19 December), commemorating the 1961 liberation of Goa, Daman, and Diu from 451 years of Portuguese rule through Indian Armed Forces' Operation Vijay.",
-      "exam_point": "Goa became a full Indian State on 30 May 1987 (56th Constitutional Amendment Act) after being a Union Territory since 1961.",
-      "source": "PIB India"
-    },
-    {
-      "category": "Economy",
-      "date_ref": "19 Dec 2026",
+      "date_ref": "20 Dec 2026",
       "exams": [
         "UPSC / PCS",
         "SSC / Banking"
       ],
-      "title": "Finance Ministry Releases India's Climate Finance Taxonomy Framework",
-      "summary": "The Department of Economic Affairs (DEA), Ministry of Finance, released India's voluntary Climate Finance Taxonomy (announced in Budget 2024–25) built on an 'Adaptation First' approach and the 'Do No Significant Harm' (DNSH) principle to curb greenwashing.",
-      "exam_point": "Directly supports India's dual milestones of Viksit Bharat by 2047 and Net Zero emissions by 2070.",
-      "source": "Ministry of Finance / DEA"
+      "title": "Two Indian seafarers safe after tanker comes under drone attack in Black Sea",
+      "summary": "The mission is in touch with the shipping company’s agent and is “in the process of issuing the necessary travel documents” to facilitate the seafarers’ return to India “at the earliest”",
+      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
+      "source": "The Hindu · National"
     },
     {
-      "category": "Defence & Sci-Tech",
-      "date_ref": "19 Dec 2026",
+      "category": "National",
+      "date_ref": "20 Dec 2026",
       "exams": [
         "UPSC / PCS",
-        "Defence / RRB",
         "SSC / Banking"
       ],
-      "title": "Indian Navy & US Navy Sign Submarine Rescue Support Agreement (MoA)",
-      "summary": "Under the US–India Major Defence Partnership, the Indian Navy and US Navy signed a Memorandum of Arrangement enabling mutual access to Deep Submergence Rescue Vehicle (DSRV) assets and annual tabletop exercises.",
-      "exam_point": "High-yield for CDS, NDA, AFCAT & UPSC Prelims (GS-II/III India–US maritime interoperability).",
-      "source": "Ministry of Defence"
+      "title": "Modi government should have ministry of targeting Opposition: Sibal after FIR against Sonia",
+      "summary": "Rajya Sabha member Kapil Sibal also alleged that the central government was attempting to tide over its inability to focus on issues affecting people on a daily basis",
+      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
+      "source": "The Hindu · National"
     },
     {
-      "category": "Defence & Sci-Tech",
-      "date_ref": "19 Dec 2026",
+      "category": "National",
+      "date_ref": "20 Dec 2026",
       "exams": [
         "UPSC / PCS",
-        "Defence / RRB",
         "SSC / Banking"
       ],
-      "title": "Indian Coast Guard Inducts Second Indigenous Pollution Control Vessel 'ICGS Samudra Prachet'",
-      "summary": "Built by Goa Shipyard Limited (GSL), ICGS Samudra Prachet (Yard 1268) is the second and final indigenous Pollution Control Vessel equipped with oil-fingerprinting labs and chemical detectors for marine spill response.",
-      "exam_point": "ICG (Ministry of Defence) is India's central coordinating authority under the National Oil Spill Disaster Contingency Plan (NOS-DCP).",
-      "source": "Defence News / GSL"
+      "title": "When Madras High Court toyed with the idea of having ‘financial emergency’ declared in Tamil Nadu",
+      "summary": "On November 11, 2016, a three-judge Bench of the Court — Chief Justice S.K. Kaul and Justices T.S. Sivagnanam and R. Mahadevan — castigated the T.N. government for failing to allocate adequate funds for the judiciary and questioned whether the State was...",
+      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
+      "source": "The Hindu · National"
     },
     {
-      "category": "Economy",
-      "date_ref": "19 Dec 2026",
+      "category": "National",
+      "date_ref": "20 Dec 2026",
+      "exams": [
+        "UPSC / PCS",
+        "SSC / Banking"
+      ],
+      "title": "Asansol coal mine blast and rescue: Day-by-day update",
+      "summary": "Death toll climbs to 42 on Day 6 as rescue efforts continue at Chinakuri No. 3 coal mine in Asansol after a methane explosion, with teams from multiple agencies and growing family distress",
+      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
+      "source": "The Hindu · National"
+    },
+    {
+      "category": "National",
+      "date_ref": "20 Dec 2026",
       "exams": [
         "UPSC / PCS",
         "SSC / Banking",
         "Defence / RRB"
       ],
-      "title": "India's First Commercial Rare Earth Permanent Magnet (REPM) Plant Inaugurated Near Hyderabad",
-      "summary": "Union Ministry of Heavy Industries inaugurated India's first commercial-scale Rare Earth Permanent Magnet plant near Hyderabad, supplied with rare earth oxides by IREL (India) Limited (under Dept. of Atomic Energy) to reduce over-90% global import reliance.",
-      "exam_point": "NdFeB magnets are vital for EVs, wind turbines, and defence electronics; dysprosium and terbium stabilise high-temperature magnetism.",
-      "source": "PIB / Economic Times"
+      "title": "West Bengal mine explosion LIVE: One more body recovered; 35 of 42 bodies brought to surface so far",
+      "summary": "The search and rescue operation has faced several challenges due to the formation of hazardous gases inside the mine, extensive damage to underground infrastructure, and ventilation limitations",
+      "exam_point": "Relevant for UPSC / PCS, SSC / Banking, Defence / RRB — link with static National syllabus & revise key institution/fact.",
+      "source": "The Hindu · National"
     },
     {
-      "category": "International",
-      "date_ref": "19 Dec 2026",
+      "category": "National",
+      "date_ref": "20 Dec 2026",
       "exams": [
-        "UPSC / PCS",
-        "SSC / Banking",
-        "Defence / RRB"
-      ],
-      "title": "21st G20 Leaders' Summit Concludes in Miami; UK Takes 2027 Presidency",
-      "summary": "Leaders adopted the G20 Doral Declaration at the 21st G20 Summit hosted by the USA in Miami, with the United Kingdom assuming the 2027 presidency. India proposed G20 DEEP, G20 FAIR, and G20 FAST digital/financial initiatives.",
-      "exam_point": "Remember the G20 Troika & 2027 host (UK) plus the Doral Declaration name for upcoming Prelims & SSC GK shifts.",
-      "source": "MEA / Global News"
-    },
-    {
-      "category": "UP & State",
-      "date_ref": "19–20 Dec 2026",
-      "exams": [
-        "UP State",
         "UPSC / PCS",
         "SSC / Banking"
       ],
-      "title": "Uttar Pradesh Tops 7th National Water Awards; Science Park & Planetarium for Gorakhpur",
-      "summary": "Uttar Pradesh secured the #1 rank at the 7th National Water Awards for water conservation initiatives. Separately, UP announced a ₹65 crore Science Park & Planetarium in Gorakhpur and QR-coded UP Board answer sheets to strengthen exam integrity.",
-      "exam_point": "Direct UP Special GK fact for UPSSSC PET, Lekhpal, VDO, RO/ARO & UP Police exams.",
-      "source": "UP State Desk"
+      "title": "Visakhapatnam civic body unveils 24 sanitation vehicles worth ₹4.25 crore",
+      "summary": "GVMC Commissioner Ketan Garg urged households to cut plastic use, segregate waste at the source, compost wet waste and install rooftop solar panels",
+      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
+      "source": "The Hindu · National"
     },
     {
-      "category": "Defence & Sci-Tech",
-      "date_ref": "19 Dec 2026",
+      "category": "National",
+      "date_ref": "20 Dec 2026",
       "exams": [
-        "Defence / RRB",
         "UPSC / PCS",
         "SSC / Banking"
       ],
-      "title": "BRO Launches Indigenous 'GANAK' App at Himalayan Engineering Conclave; IOL Elevated to Schedule 'A'",
-      "summary": "At the Border Roads Organisation (BRO) Conclave themed 'Taming the Himalayas' in New Delhi, MoS Defence launched the indigenous GANAK application. GoI also elevated India Optel Limited (IOL) to Schedule 'A' CPSE status.",
-      "exam_point": "BRO was established on 7 May 1960 under the Ministry of Defence for strategic border road infrastructure.",
-      "source": "Ministry of Defence"
+      "title": "Former Union Minister Srikant Jena calls for convening a special session to frame PESA rules for Odisha",
+      "summary": "He urges Odisha Chief Minister Mohan Charan Majhi to learn from tribal unrest in neighbouring Chhattisgarh and take steps to address tribal grievances on priority basis",
+      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
+      "source": "The Hindu · National"
     },
     {
-      "category": "Economy",
-      "date_ref": "19 Dec 2026",
-      "exams": [
-        "SSC / Banking",
-        "Defence / RRB"
-      ],
-      "title": "DMRC Signs MoU with UAE for Metro & Rail Projects; MeitY–STPI Sets Up 'IGNITE' CoE in Dehradun",
-      "summary": "Delhi Metro Rail Corporation (DMRC) partnered with the UAE for international metro/rail infrastructure and O&M projects, while MeitY–STPI launched the IGNITE Centre of Entrepreneurship for Industry 4.0 startups in Dehradun.",
-      "exam_point": "Banking/SSC quick facts: DMRC–UAE rail MoU; IGNITE Industry 4.0 CoE -> Dehradun, Uttarakhand.",
-      "source": "PIB / Business Desk"
-    },
-    {
-      "category": "International",
-      "date_ref": "19 Dec 2026",
+      "category": "National",
+      "date_ref": "20 Dec 2026",
       "exams": [
         "UPSC / PCS",
-        "Defence / RRB"
+        "SSC / Banking"
       ],
-      "title": "UN Security Council Deadlocked for 11th Round on UN Secretary-General Successor",
-      "summary": "The 15-member UNSC failed to reach consensus for the 11th time on a successor to UN Secretary-General António Guterres as his 10-year term concludes at the end of December 2026.",
-      "exam_point": "UN Charter Art. 97: The Secretary-General is appointed by the UN General Assembly upon the recommendation of the Security Council (subject to P5 veto).",
-      "source": "The Hindu / UN Desk"
+      "title": "Interim protection given to waqf land parcels in Secunderabad: Waqf Board",
+      "summary": "The board submits that the proposed acquisition and resumption could seriously affect the religious character and existing status of properties’; matter posted for further hearing on Thursday",
+      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
+      "source": "The Hindu · National"
+    },
+    {
+      "category": "National",
+      "date_ref": "20 Dec 2026",
+      "exams": [
+        "UPSC / PCS",
+        "SSC / Banking"
+      ],
+      "title": "News In Frames: A mine of misery",
+      "summary": "On December 13, 2026, at around 7 p.m., a massive explosion at the Chinakuri Number 3 mine in Asansol, Pashchim Bardhaman district of West Bengal tore through the area",
+      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
+      "source": "The Hindu · National"
+    },
+    {
+      "category": "National",
+      "date_ref": "20 Dec 2026",
+      "exams": [
+        "UPSC / PCS",
+        "SSC / Banking"
+      ],
+      "title": "Delta force: When community steps up to secure water",
+      "summary": "Sinking groundwater level in the Cauvery delta is uniting communities that have embarked on a movement to save neighbourhood lakes and tanks with the help of several organisations. Above and beyond these local initiatives, the question is what the...",
+      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
+      "source": "The Hindu · National"
+    },
+    {
+      "category": "National",
+      "date_ref": "20 Dec 2026",
+      "exams": [
+        "UPSC / PCS",
+        "SSC / Banking"
+      ],
+      "title": "On Vijay Diwas, Avadi names park after martyr",
+      "summary": "Paruthipattu is the ancestral place of the martyred Indian soldier, Major Mukund Varadarajan",
+      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
+      "source": "The Hindu · National"
+    },
+    {
+      "category": "National",
+      "date_ref": "20 Dec 2026",
+      "exams": [
+        "UPSC / PCS",
+        "SSC / Banking"
+      ],
+      "title": "Degree, with a side of dowry",
+      "summary": "India’s educated elite haven’t abandoned dowry; they’ve priced their sons higher. Demands range from gold to a respectable new vocabulary: funding businesses, clearing student loans, or covering home down payments",
+      "exam_point": "Relevant for UPSC / PCS, SSC / Banking — link with static National syllabus & revise key institution/fact.",
+      "source": "The Hindu · National"
     }
   ],
   "quiz": [
     {
-      "q": "Which guiding principle underpins India's newly released Climate Finance Taxonomy (DEA, Ministry of Finance)?",
+      "q": "Which exam current-affairs domain does today's development 'International Human Solidarity Day (20 December 2026)' primarily fall under?",
       "opts": [
-        "Polluter Pays Only",
-        "Adaptation First & Do No Significant Harm (DNSH)",
-        "Mandatory Carbon Tax",
-        "Zero Coal by 2030"
+        "International",
+        "National",
+        "Economy",
+        "Defence & Sci-Tech"
       ],
-      "ans": 1,
-      "exp": "The Department of Economic Affairs released India's voluntary Climate Finance Taxonomy anchored on 'Adaptation First' and 'Do No Significant Harm (DNSH)' to support Net Zero 2070."
+      "ans": 0,
+      "exp": "UN observance (Res. 60/209) highlighting unity in diversity, the World Solidarity Fund (2002) and SDG poverty reduction."
     },
     {
-      "q": "ICGS 'Samudra Prachet', recently inducted by the Indian Coast Guard, is what type of vessel?",
+      "q": "Which exam current-affairs domain does today's development 'Siddha Day (Ministry of Ayush) (21 December 2026)' primarily fall under?",
       "opts": [
-        "Nuclear Submarine",
-        "Indigenous Pollution Control Vessel (PCV)",
-        "Aircraft Carrier",
-        "Hydrographic Survey Ship"
+        "Economy",
+        "National",
+        "Defence & Sci-Tech",
+        "International"
       ],
       "ans": 1,
-      "exp": "Built by Goa Shipyard Limited (GSL), ICGS Samudra Prachet is the second indigenous Pollution Control Vessel supporting India's NOS-DCP marine oil-spill response."
+      "exp": "Officially notified by the Ministry of Ayush; celebrates the Siddha system of medicine and Sage Agastya's heritage."
     },
     {
-      "q": "Which country assumes the G20 Presidency for 2027 following the 21st G20 Summit in Miami?",
+      "q": "Which exam current-affairs domain does today's development 'Two Indian seafarers safe after tanker comes under drone attack in Black Sea' primarily fall under?",
       "opts": [
-        "Brazil",
-        "South Africa",
-        "United Kingdom",
-        "Japan"
+        "Defence & Sci-Tech",
+        "Economy",
+        "National",
+        "International"
       ],
       "ans": 2,
-      "exp": "Following the 21st G20 Summit in Miami (Doral Declaration), the G20 Presidency for 2027 passes to the United Kingdom."
+      "exp": "The mission is in touch with the shipping company’s agent and is “in the process of issuing the necessary travel documents” to facilitate the seafarers’ return to India “at the ear"
     },
     {
-      "q": "India's first commercial-scale Rare Earth Permanent Magnet (REPM) plant was recently inaugurated near which city?",
+      "q": "Which exam current-affairs domain does today's development 'Modi government should have ministry of targeting Opposition: Sibal after FIR against Sonia' primarily fall under?",
       "opts": [
-        "Bengaluru",
-        "Hyderabad",
-        "Pune",
-        "Chennai"
+        "International",
+        "Economy",
+        "Defence & Sci-Tech",
+        "National"
       ],
-      "ans": 1,
-      "exp": "The plant near Hyderabad receives rare earth oxides from IREL (India) Limited (Dept. of Atomic Energy) to reduce import dependence for EV and defence magnets."
+      "ans": 3,
+      "exp": "Rajya Sabha member Kapil Sibal also alleged that the central government was attempting to tide over its inability to focus on issues affecting people on a daily basis"
     },
     {
-      "q": "Which annual day is observed on 20 December by the United Nations?",
+      "q": "Which exam current-affairs domain does today's development 'When Madras High Court toyed with the idea of having ‘financial emergency’ declared in Tamil Na' primarily fall under?",
       "opts": [
-        "International Migrants Day",
-        "International Human Solidarity Day",
-        "World Hindi Day",
-        "Good Governance Day"
+        "National",
+        "Economy",
+        "Defence & Sci-Tech",
+        "International"
       ],
-      "ans": 1,
-      "exp": "20 December is International Human Solidarity Day (UNGA Res. 60/209). Note: 18 Dec is International Migrants Day, 19 Dec is Goa Liberation Day, and 25 Dec is Good Governance Day."
+      "ans": 0,
+      "exp": "On November 11, 2016, a three-judge Bench of the Court — Chief Justice S.K. Kaul and Justices T.S. Sivagnanam and R. Mahadevan — castigated the T.N. government for failing to alloc"
     }
   ]
 }
