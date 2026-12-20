@@ -44,6 +44,11 @@ FEEDS = [
     ("The Hindu Sport", "Sports", "https://www.thehindu.com/sport/feeder/default.rss"),
     ("The Hindu Economy", "Other Important", "https://www.thehindu.com/business/Economy/feeder/default.rss"),
     ("The Hindu Science", "Other Important", "https://www.thehindu.com/sci-tech/science/feeder/default.rss"),
+    ("Indian Express India", "National", "https://indianexpress.com/section/india/feed/"),
+    ("Indian Express World", "International", "https://indianexpress.com/section/world/feed/"),
+    ("Indian Express Tech", "Tech & Space", "https://indianexpress.com/section/technology/feed/"),
+    ("Indian Express Sports", "Sports", "https://indianexpress.com/section/sports/feed/"),
+    ("Indian Express Business", "Other Important", "https://indianexpress.com/section/business/feed/"),
 ]
 
 # STRICT NOISE BLOCKLIST: Accidents, crimes, tragedies, political squabbles, gossip, weather mishaps
@@ -121,7 +126,7 @@ def fetch_all():
             with urllib.request.urlopen(req, timeout=15) as resp:
                 xml_data = resp.read()
             root = ET.fromstring(xml_data)
-            for it in root.findall(".//item")[:25]:
+            for it in root.findall(".//item")[:40]:
                 title = clean(it.findtext("title"))
                 desc = clean(it.findtext("description"))
                 link = (it.findtext("link") or "").strip()
@@ -139,7 +144,7 @@ def fetch_all():
                 if len(desc) > 260:
                     desc = desc[:257].rsplit(" ", 1)[0] + "..."
                 sec = classify_section(title, desc, default_sec)
-                if len(buckets[sec]) < 4:
+                if len(buckets[sec]) < 10:
                     buckets[sec].append({
                         "section": sec,
                         "date_ref": (pub or YESTERDAY).strftime("%d %b %Y"),
