@@ -11,7 +11,7 @@
     btns.forEach(function (x) {
       x.setAttribute("aria-pressed", x.getAttribute("data-tier-f") === t ? "true" : "false");
     });
-    var fVis = 0, sVis = 0, eVis = 0;
+    var fVis = 0, eVis = 0;
     rows.forEach(function (r) {
       var show = (t === "all" || r.getAttribute("data-row-tier") === t);
       r.hidden = !show;
@@ -23,14 +23,11 @@
       var show = (t === "all" || list.indexOf(t) > -1);
       c.hidden = !show;
       c.style.display = show ? "" : "none";
-      if (show) {
-        if (c.classList.contains("subj-card")) sVis++;
-        else if (c.classList.contains("exam-card")) eVis++;
-      }
+      if (show && c.classList.contains("exam-card")) eVis++;
     });
     if (cntEl) {
       var lbl = t === "all" ? "all tiers" : (t === "1" ? "Tier I · High-Grade" : t === "2" ? "Tier II · Medium Speed" : "Tier III · State & Foundation");
-      cntEl.textContent = "Showing " + fVis + " standalone textbook PDF" + (fVis === 1 ? "" : "s") + ", " + sVis + " subject PDF" + (sVis === 1 ? "" : "s") + " & " + eVis + " exam strategy PDF" + (eVis === 1 ? "" : "s") + " for " + lbl + ".";
+      cntEl.textContent = "Showing " + fVis + " standalone full-tier textbook PDF" + (fVis === 1 ? "" : "s") + " & " + eVis + " exam strategy PDF" + (eVis === 1 ? "" : "s") + " for " + lbl + ".";
     }
   }
 
