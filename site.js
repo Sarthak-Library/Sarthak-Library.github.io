@@ -393,7 +393,7 @@
         rx: "Recommended desk block: 60 min deep reading + 10 min blank-page active recall.",
         mins: 60,
         links: [
-          ["UPSC Guide →", "/upsc-preparation-tips.html"],
+          ["UPSC Guide", "/upsc-preparation-tips.html"],
           ["Negative Marking Calc", "/negative-marking-calculator.html"],
           ["Daily Study Tracker", "/study-tracker.html"],
           ["Exam Age Check", "/exam-age-calculator.html"]
@@ -405,7 +405,7 @@
         rx: "Recommended desk block: 25 min timed quant drill + 10 min typing test.",
         mins: 25,
         links: [
-          ["SSC Speed Guide →", "/ssc-cgl-chsl-tips.html"],
+          ["SSC Speed Guide", "/ssc-cgl-chsl-tips.html"],
           ["Maths Speed Drill", "/maths-speed-drill.html"],
           ["Typing Speed Test", "/typing-speed-test.html"],
           ["Photo Resizer", "/photo-signature-resizer.html"]
@@ -417,7 +417,7 @@
         rx: "Recommended desk block: 45 min Maths/English practice + 25 min GK revision.",
         mins: 45,
         links: [
-          ["NDA & CDS Guide →", "/nda-cds-preparation-tips.html"],
+          ["NDA & CDS Guide", "/nda-cds-preparation-tips.html"],
           ["Defence & Police Guide", "/defence-police-exam-tips.html"],
           ["Digital OMR Sheet", "/omr-practice-sheet.html"],
           ["Exam Age Calc", "/exam-age-calculator.html"]
@@ -429,7 +429,7 @@
         rx: "Recommended desk block: 25 min timed puzzle sets + 25 min DI & arithmetic.",
         mins: 25,
         links: [
-          ["Banking Guide →", "/banking-ibps-sbi-tips.html"],
+          ["Banking Guide", "/banking-ibps-sbi-tips.html"],
           ["Maths Speed Drill", "/maths-speed-drill.html"],
           ["Mock Test Timer", "/exam-timer-mock-test.html"],
           ["Daily Study Tracker", "/study-tracker.html"]
@@ -441,7 +441,7 @@
         rx: "Recommended desk block: 45 min NCERT science + 25 min PYQ speed set.",
         mins: 45,
         links: [
-          ["Railways RRB Guide →", "/railways-rrb-tips.html"],
+          ["Railways RRB Guide", "/railways-rrb-tips.html"],
           ["Negative Marking Calc", "/negative-marking-calculator.html"],
           ["Maths Speed Drill", "/maths-speed-drill.html"],
           ["Photo Resizer", "/photo-signature-resizer.html"]
@@ -453,7 +453,7 @@
         rx: "Recommended desk block: 45 min Hindi & UP GK + 25 min timed OMR mock.",
         mins: 45,
         links: [
-          ["UPSSSC PET Guide →", "/upsssc-pet-up-exams-preparation-tips.html"],
+          ["UPSSSC PET Guide", "/upsssc-pet-up-exams-preparation-tips.html"],
           ["Digital OMR Sheet", "/omr-practice-sheet.html"],
           ["Exam Age Calc", "/exam-age-calculator.html"],
           ["Photo Resizer", "/photo-signature-resizer.html"]
@@ -465,7 +465,7 @@
         rx: "Recommended desk block: 60 min timed problem solving + 15 min error-log review.",
         mins: 60,
         links: [
-          ["JEE Guide →", "/jee-main-advanced-preparation-tips.html"],
+          ["JEE Guide", "/jee-main-advanced-preparation-tips.html"],
           ["NEET Guide →", "/neet-ug-preparation-tips.html"],
           ["Digital OMR Sheet", "/omr-practice-sheet.html"],
           ["Mock Test Timer", "/exam-timer-mock-test.html"]

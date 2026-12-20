@@ -253,7 +253,7 @@
         ? '<div class="sl-snd-head"><span>Focus audio &amp; clock tick</span><span class="sl-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span></div>'
         : '') +
       '<div class="' + (isTool ? 'sl-snd-btns' : 'focus-audio') + '" role="group" aria-label="Focus clock tick and ambient audio">' +
-      '<button type="button" data-act="tick" aria-pressed="' + (tickOn ? "true" : "false") + '" title="Toggle mechanical tic-tic sound (T)">' + (tickOn ? "Tick: On" : "Tick: Off") + '</button>' +
+      '<button type="button" data-act="tick" aria-pressed="' + (tickOn ? "true" : "false") + '" aria-label="Toggle clock tick sound" title="Toggle mechanical tic-tic sound (T)">Tick</button>' +
       '<button type="button" data-snd="off" aria-pressed="' + (ambMode === "off" ? "true" : "false") + '">Silent</button>' +
       '<button type="button" data-snd="rain" aria-pressed="' + (ambMode === "rain" ? "true" : "false") + '">Rain</button>' +
       '<button type="button" data-snd="brown" aria-pressed="' + (ambMode === "brown" ? "true" : "false") + '">Deep Hum</button>' +
@@ -274,7 +274,7 @@
 
     function sync() {
       tickB.setAttribute("aria-pressed", tickOn ? "true" : "false");
-      tickB.textContent = tickOn ? "Tick: On" : "Tick: Off";
+      tickB.textContent = "Tick";
       sndBs.forEach(function (b) {
         b.setAttribute("aria-pressed", b.getAttribute("data-snd") === ambMode ? "true" : "false");
       });
