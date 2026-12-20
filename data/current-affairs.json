@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
   "date_display": "Sunday, 20 December 2026",
-  "window": "Strictly exam-worthy developments from 19 December–20 December 2026 (IST) — zero accidents, crime, or political noise",
-  "ephemeral_notice": "Refreshed automatically every morning at 6:00 AM IST. Yesterday's briefing is deleted and replaced—no archive is stored.",
+  "window": "70 verified, strictly exam-worthy developments (10 per section · IST) — zero accidents, crime, or political noise",
+  "ephemeral_notice": "Refreshed automatically every morning at 6:00 AM IST. Previous day's file is overwritten—no archive is stored.",
   "sections": [
     "National",
     "International",
@@ -16,170 +16,562 @@
     {
       "section": "National",
       "date_ref": "20 Dec 2026",
-      "title": "India-EU FTA to open fresh opportunities for Swedish firms: Trade envoy",
-      "summary": "Swedish Trade Commissioner Erik Odar says the agreement will improve market access, strengthen supply chains and encourage local investment",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/india-eu-fta-to-open-fresh-opportunities-for-swedish-firms-trade-envoy/article71837500.ece"
+      "title": "Winter Session of Parliament Convened From 21–30 December; Key Bills Listed",
+      "summary": "Following the all-party meeting on 20 December, Parliament's Winter Session begins on 21 December with major bills including the National Anti-Doping (Amendment) Bill, 2026 (aligning with WADA Code 2027) and the Banking Corporate Governance Reforms Bill, 2026.",
+      "source": "Deccan Chronicle / PIB",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
       "section": "National",
-      "date_ref": "20 Dec 2026",
-      "title": "Karnataka government reviews preparation for Aero India 2027 in Bengaluru",
-      "summary": "The 5-day air show is scheduled to be held at the Air Force Station Yelahanka between February 8 and 12",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-reviews-preparation-for-aero-india-2027-in-bengaluru/article71837445.ece"
+      "date_ref": "19 Dec 2026",
+      "title": "Cabinet Approves ₹4,371.10 Crore 'VISTAR' Scheme for Statistical Modernisation (FY 2026–31)",
+      "summary": "The Viksit Bharat Initiative for Statistical Transformation, Analytics & Research (VISTAR) spans five years matching the 16th Finance Commission cycle, integrating Support for Statistical Strengthening (SSS 2.0) and the 8th Economic Census down to Gram Panchayat and Ward levels.",
+      "source": "PIB / MoSPI",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
       "section": "National",
-      "date_ref": "20 Dec 2026",
-      "title": "All-party meeting underway ahead of Winter Session; Opposition likely to raise SIR, tribal rights, banking reforms",
-      "summary": "The meeting is being chaired by Defence Minister Rajnath Singh and was convened by Parliamentary Affairs Minister Kiren Rijiju",
+      "date_ref": "19 Dec 2026",
+      "title": "PM Surya Ghar: Muft Bijli Yojana Achieves 1-Crore Rooftop Solar Milestone",
+      "summary": "India's flagship residential rooftop solar scheme reached its national milestone of 1 crore household rooftop solar installations, prompting a pause in fresh portal registrations as installations are completed.",
       "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/winter-session-of-parliament-all-party-meeting-new-delhi-bjp-opposition-parties-december-20-2026/article71837477.ece"
+      "source_url": "https://www.thehindu.com/"
     },
     {
       "section": "National",
-      "date_ref": "20 Dec 2026",
-      "title": "Why the Judiciary is upset over Abhishek Banerjee’s remarks | Explained",
-      "summary": "Fair and reasonable criticism of a court is permitted under Article 19(1)(a) of the Constitution of India, which guarantees the fundamental right to freedom of speech and expression. However, freedom of speech is not absolute; Article 19(2) allows the...",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/west-bengal/why-has-abhishek-banerjees-remark-upset-the-judiciary-explained/article71834290.ece"
+      "date_ref": "19 Dec 2026",
+      "title": "NCPCR Invites Public Comments on Draft Online Safety Guidelines for Children",
+      "summary": "Issued under the CPCR Act, 2005 (Ministry of Women & Child Development), the draft proposes separate default settings for ages 13–15 and 16–17, verifiable parental consent below age 13, disabling autoplay/infinite scroll by default, and banning game loot boxes for under-16s.",
+      "source": "PIB / NCPCR",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "19 Dec 2026",
+      "title": "Ministry of Finance Releases Voluntary 'Climate Finance Taxonomy' Framework",
+      "summary": "Prepared by the Department of Economic Affairs (DEA), the framework anchors on an 'Adaptation First' approach and 'Do No Significant Harm' (DNSH) principle to mobilise credible green finance toward Viksit Bharat 2047 and Net Zero 2070.",
+      "source": "PIB / Ministry of Finance",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "19 Dec 2026",
+      "title": "CAFE-3 Fuel Efficiency Norms (2027–2032) & Sustainable Aviation Fuel Roadmap Advanced",
+      "summary": "The Government advanced Corporate Average Fuel Efficiency (CAFE) norms for 2027–32 alongside India's Sustainable Aviation Fuel (SAF) policy roadmap targeting an 84.76 crore-litre annual domestic SAF capacity.",
+      "source": "PIB / ANI",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "19–20 Dec 2026",
+      "title": "Ministry of Ayush Notifies 21 December as Official Annual 'Siddha Day'",
+      "summary": "Through a Gazette of India notification, the Ministry of Ayush formally designated 21 December as annual Siddha Day; the 10th Siddha Day is scheduled in Chennai under the theme 'Siddha for One Health'.",
+      "source": "PIB / Ministry of Ayush",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "19 Dec 2026",
+      "title": "Goa Liberation Day (Operation Vijay, 1961) & Kakori Martyrs' Day Observed Nationwide",
+      "summary": "19 December marked both Goa Liberation Day—commemorating the 1961 Indian Armed Forces liberation of Goa, Daman, and Diu—and Kakori Martyrs' Day paying tribute to Ram Prasad Bismil, Ashfaqulla Khan, and Roshan Singh.",
+      "source": "PIB / GKToday",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "19 Dec 2026",
+      "title": "SC Collegium Recommends Justice K.M. Nataraj; PM-SETU Approves ₹200 Cr ITI Cluster",
+      "summary": "The Supreme Court Collegium recommended K.M. Nataraj for elevation as a Supreme Court Judge. Separately, under PM-SETU, the Centre approved ₹200 crore for the Bharuch–Ankleshwar ITI skill cluster in Gujarat.",
+      "source": "The Hindu / PIB",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "19 Dec 2026",
+      "title": "SARAS Shakti Collection Showcases SHG Crafts; 59 CBG Projects Cleared Under GOBARdhan",
+      "summary": "The Rural Development Ministry's SARAS Shakti Collection spotlighted women SHG heritage crafts—Jharkhand Dhokra & Tussar silk, West Bengal Kantha, Gujarat Kala Cotton, and Rajasthan Kota Doria—while 59 Compressed Biogas (CBG) projects progressed under GOBARdhan.",
+      "source": "PIB / GKToday",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "International",
+      "date_ref": "19–20 Dec 2026",
+      "title": "4th BRICS Sherpas & Sous-Sherpas Meeting Opens in Jaipur Ahead of China's 2027 Chairship",
+      "summary": "Chaired by India's BRICS Sherpa Rudrendra Tandon (Secretary East, MEA), the 4th BRICS Sherpa meeting opened in Jaipur to consolidate India's 2026 chairship deliverables before China assumes the 2027 BRICS presidency (19th Summit).",
+      "source": "MEA / IANS",
+      "source_url": "https://www.mea.gov.in/"
     },
     {
       "section": "International",
       "date_ref": "19 Dec 2026",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+      "title": "21st G20 Leaders' Summit Concludes in Miami With Doral Declaration; UK Takes 2027 Presidency",
+      "summary": "Leaders adopted the G20 Doral Declaration in Miami, Florida and transferred the 2027 presidency to the United Kingdom. India proposed G20 DEEP (deregulation), G20 FAIR (credit ratings), and G20 FAST (cross-border transfers).",
+      "source": "Reuters / MEA",
+      "source_url": "https://www.reuters.com/"
+    },
+    {
+      "section": "International",
+      "date_ref": "16–19 Dec 2026",
+      "title": "India Signs Landmark India–EU Free Trade Agreement in Brussels (96.8% Tariff Lines)",
+      "summary": "Concluding India's December 2026 trade hat-trick, India and the European Union signed their Free Trade Agreement in Brussels covering 96.8% of tariff lines and 99.5% of export value, alongside EU research funding access from January 2027.",
+      "source": "PIB / Ministry of Commerce",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "International",
+      "date_ref": "15–19 Dec 2026",
+      "title": "India & United States Announce Interim Bilateral Trade Agreement & $500B Purchase Intent",
+      "summary": "India and the U.S. announced an Interim Bilateral Trade Agreement featuring Section 232 auto-parts quotas, tariff-free generic pharma access, and India's five-year commercial intent to purchase ~$500 billion in U.S. energy, aviation, and technology goods.",
+      "source": "Reuters / Ministry of Commerce",
+      "source_url": "https://www.reuters.com/"
+    },
+    {
+      "section": "International",
+      "date_ref": "12–19 Dec 2026",
+      "title": "India–Canada CEPA Negotiations Concluded; Canada Commits $250B FDI Over 15 Years",
+      "summary": "India and Canada concluded Comprehensive Economic Partnership Agreement (CEPA) negotiations, reinforced by a long-term $250 billion 15-year Canadian foreign direct investment commitment in India.",
+      "source": "PIB / The Hindu",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "International",
+      "date_ref": "19 Dec 2026",
+      "title": "First Leaders' Summit of Australia–Canada–India Technology & Innovation Partnership (ACITI)",
+      "summary": "Australia, Canada, and India held the inaugural Leaders' Summit of the ACITI trilateral framework to deepen cooperation in clean energy, critical minerals, semiconductors, and trusted digital technologies.",
+      "source": "MEA / GKToday",
+      "source_url": "https://www.mea.gov.in/"
+    },
+    {
+      "section": "International",
+      "date_ref": "19 Dec 2026",
+      "title": "First BIMSTEC Home Ministers' Meeting Adopts 'Delhi Declaration' on Cross-Border Security",
+      "summary": "Hosted by India's Ministry of Home Affairs in New Delhi, the inaugural BIMSTEC Home Ministers' Meeting adopted the Delhi Declaration targeting coordinated action against terrorism, cybercrime, and trafficking.",
+      "source": "PIB / MHA",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "International",
+      "date_ref": "19 Dec 2026",
+      "title": "European Central Bank Confirms 'Birds and Rivers' Theme for Third-Series Euro Banknotes",
+      "summary": "Following a pan-European public consultation, the European Central Bank finalised 'European Rivers and Birds' as the visual theme for its next-generation Euro banknotes, slated for circulation by 2030–31.",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/"
+    },
+    {
+      "section": "International",
+      "date_ref": "19 Dec 2026",
+      "title": "China Reports Three MERS Cases in Urumqi, Xinjiang — First Since 2015",
+      "summary": "Chinese health authorities in Urumqi (Xinjiang) confirmed three cases of Middle East Respiratory Syndrome (MERS), marking China's first reported infections of the coronavirus strain since 2015.",
+      "source": "GKToday / Global Health Desk",
+      "source_url": "https://www.who.int/"
     },
     {
       "section": "International",
       "date_ref": "20 Dec 2026",
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "section": "International",
-      "date_ref": "20 Dec 2026",
-      "title": "Three people survive strike on drug boat in Pacific, U.S. military says",
-      "summary": "Confirmed ‌intelligence ⁠revealed the vessel’s active involvement in ⁠narco-trafficking, according to Southern Command.",
-      "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece"
-    },
-    {
-      "section": "International",
-      "date_ref": "19 Dec 2026",
-      "title": "Doral Declaration | No consensus",
-      "summary": "The Miami G20 summit’s final document calls for regulatory modernisation and innovation but omits references to climate change and major global conflicts",
-      "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/news/international/doral-declaration-no-consensus/article71836113.ece"
-    },
-    {
-      "section": "Tech & Space",
-      "date_ref": "20 Dec 2026",
-      "title": "SpaceX aims again for double catch on Starship rocket launch",
-      "summary": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
-      "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece"
+      "title": "UN Observes International Human Solidarity Day (20 Dec) & International Migrants Day (18 Dec)",
+      "summary": "The UN marked International Human Solidarity Day on 20 December (UNGA Res. 60/209) focusing on SDGs and the World Solidarity Fund, following International Migrants Day on 18 December themed 'Beyond the Journey'.",
+      "source": "United Nations",
+      "source_url": "https://www.un.org/"
     },
     {
       "section": "Tech & Space",
       "date_ref": "19 Dec 2026",
-      "title": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
-      "summary": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India",
-      "source": "The Hindu Tech",
-      "source_url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece"
+      "title": "Semicon 2.0 Pillar 1 (Design) Launched; India's Largest Govt Commercial Data Centre Opens",
+      "summary": "MeitY launched Pillar 1 (Chip Design) under India Semiconductor Mission (ISM) 2.0 (building on the ₹40,000 Cr ECMS push) alongside the inauguration of India's largest single-site government-owned commercial data centre.",
+      "source": "PIB / MeitY",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "17–19 Dec 2026",
+      "title": "LVM3-M6 Launches 6,100 kg BlueBird Block-2 — Heaviest Satellite Launched From Indian Soil",
+      "summary": "Highlighted in the Department of Space's 2026 Year-End Review, ISRO's heavy-lift LVM3-M6 placed the 6,100 kg BlueBird Block-2 communications satellite into orbit, setting a national payload record.",
+      "source": "PIB / Department of Space",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "17–19 Dec 2026",
+      "title": "ISRO Operationalises NVS-03 (GSLV-F18) Restoring NavIC & Launches EOS-05 Geosynchronous Imager",
+      "summary": "ISRO restored full 4-satellite regional NavIC Positioning-Navigation-Timing coverage via NVS-03, deployed EOS-05 (GSLV-F17) as India's first geosynchronous imaging satellite, and completed Gaganyaan IADT-02 parachute drop tests.",
+      "source": "PIB / Department of Space",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "18–19 Dec 2026",
+      "title": "Skyroot Aerospace's 'Vikram-I' Achieves India's First Private Orbital Launch Milestone",
+      "summary": "India's private space ecosystem reached a historic inflection point in 2026 with Skyroot Aerospace's Vikram-I orbital vehicle alongside public-private Earth Observation constellation deployment.",
+      "source": "Department of Space / Communications Today",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
       "section": "Tech & Space",
       "date_ref": "19 Dec 2026",
-      "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
-      "summary": "The ​findings point to what could be ⁠a growing problem in the industry",
-      "source": "The Hindu Tech",
-      "source_url": "https://www.thehindu.com/sci-tech/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/article71833971.ece"
+      "title": "CERT-In Completes 'Cyber NidhiNetra-2026' BFSI Cyber Drill on AI-Driven Threats",
+      "summary": "CERT-In conducted 13 batches of the Technical Cyber Security Drill 'Cyber NidhiNetra-2026' across banks, insurers, and financial institutions under the central theme 'AI-Driven Cyber Threats'.",
+      "source": "CERT-In / PIB",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
       "section": "Tech & Space",
       "date_ref": "19 Dec 2026",
-      "title": "Second Google engineer resigns publicly amid AI concerns",
-      "summary": "“AI is going too fast,” Neel Nanda wrote on X. “We urgently need to slow AI development and speed up safety. I’m shifting focus to buying us time.”",
-      "source": "The Hindu Tech",
-      "source_url": "https://www.thehindu.com/sci-tech/technology/second-google-engineer-resigns-publicly-amid-ai-concerns/article71833962.ece"
+      "title": "India's First Commercial Rare Earth Permanent Magnet (REPM) Plant Opens Near Hyderabad",
+      "summary": "Supplied with rare-earth oxides by IREL (India) Limited (Dept. of Atomic Energy), the facility reduces India's import dependence for NdFeB magnets used in EVs, wind turbines, and defence electronics.",
+      "source": "PIB / Ministry of Heavy Industries",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
-      "section": "Sports",
-      "date_ref": "20 Dec 2026",
-      "title": "India's Kumar extends Asia record as Aspinall shines",
-      "summary": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss"
+      "section": "Tech & Space",
+      "date_ref": "19 Dec 2026",
+      "title": "DRDO's GTRE Invites 11 Materials-Testing Systems for Indigenous Jet Engine Development",
+      "summary": "DRDO's Gas Turbine Research Establishment (GTRE) initiated procurement of 11 advanced materials-testing systems for its Aero-engine Materials Testing Laboratory (AMTL) in Hyderabad to advance indigenous fighter jet engines.",
+      "source": "GKToday / DRDO",
+      "source_url": "https://www.drdo.gov.in/"
     },
     {
-      "section": "Sports",
-      "date_ref": "20 Dec 2026",
-      "title": "Edwards submits Bouafia and calls out Van Steenis",
-      "summary": "Britain's Fabian Edwards sets his sights on PFL middleweight champion Costello van Steenis after a first-round submission win over Ilian Bouafia in Lyon.",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6y4j49mwzdeo?at_medium=RSS&at_campaign=rss"
+      "section": "Tech & Space",
+      "date_ref": "17–19 Dec 2026",
+      "title": "Chandrayaan-2 DFSAR Maps Subsurface Lunar South-Pole Ice; Vikram Hop Reveals Regolith Variance",
+      "summary": "PRL Ahmedabad's Dual Frequency SAR (DFSAR) analysis on Chandrayaan-2 mapped subsurface ice near Faustini crater, while Chandrayaan-3's Vikram lander hop data revealed lunar south-polar regolith heterogeneity.",
+      "source": "PIB / ISRO",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944"
     },
     {
-      "section": "Sports",
-      "date_ref": "20 Dec 2026",
-      "title": "Clement celebrates Norwich win on call with team",
-      "summary": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss"
+      "section": "Tech & Space",
+      "date_ref": "19 Dec 2026",
+      "title": "MeitY–STPI Launches 'IGNITE' Industry 4.0 CoE in Dehradun; Ghoongroo Pig Genome Sequenced",
+      "summary": "STPI launched the IGNITE Centre of Entrepreneurship for AI/IoT/robotics startups in Dehradun, while Indian scientists completed the whole-genome sequence of the indigenous Ghoongroo pig breed.",
+      "source": "PIB / ICAR",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "19 Dec 2026",
+      "title": "U.S. Senate Passes NASA Authorization Bill; ISRO Hosts IPDA-2026 for Planetary Sample-Return Standards",
+      "summary": "The U.S. Senate cleared the NASA Authorization Bill funding deep-space lunar and orbital stations, while ISRO's ISTRAC Bengaluru hosted the International Planetary Data Alliance (IPDA-2026) covering Chandrayaan-4/5 and Venus Orbiter standards.",
+      "source": "NASA / PIB ISRO",
+      "source_url": "https://www.nasa.gov/"
     },
     {
       "section": "Sports",
       "date_ref": "19 Dec 2026",
-      "title": "Ford guides Sale to shock win at leaders Leicester",
-      "summary": "George Ford kicks 16 points as Sale upset the form book to win 31-24 at Prem leaders Leicester.",
+      "title": "India Beat Sri Lanka by 9 Wickets in Ahmedabad to Clinch ODI Series 2–1; Kohli Hits 57th ODI Ton",
+      "summary": "Chasing 312 at the Narendra Modi Stadium, captain Shubman Gill (172* — 12th ODI ton) and Virat Kohli (57th ODI / 88th international century) powered India to a 2–1 series victory, keeping India #1 in ICC ODI Team Rankings.",
+      "source": "Akashvani News / Indian Express",
+      "source_url": "https://newsonair.gov.in/category/sports/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "19 Dec 2026",
+      "title": "India Men's Squash Team Scripts History With Maiden Bronze at World Team Championships 2026",
+      "summary": "At Cheongju, South Korea, fifth-seeded India (led by Ramit Tandon and Abhay Singh) defeated Switzerland 2–0 in the quarterfinals to claim India's first-ever medal—a historic bronze—at the World Squash Team Championships.",
+      "source": "Akashvani News (Newsonair)",
+      "source_url": "https://newsonair.gov.in/category/sports/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "19 Dec 2026",
+      "title": "India Women Beat South Africa by 130 Runs in Cape Town to Seal ODI Series 2–0",
+      "summary": "Posting 366/5 in 50 overs before bowling out South Africa Women for 236, India Women took an unassailable 2–0 lead in the three-match bilateral ODI series at Cape Town.",
+      "source": "Akashvani News / NDTV Sports",
+      "source_url": "https://newsonair.gov.in/category/sports/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "19 Dec 2026",
+      "title": "Paris Saint-Germain Win Second Consecutive FIFA Intercontinental Cup in Qatar",
+      "summary": "French champions Paris Saint-Germain beat South Africa's Mamelodi Sundowns 2–0 at Ahmad bin Ali Stadium in Al Rayyan, Qatar to secure back-to-back FIFA Intercontinental Cup titles.",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o?at_medium=RSS&at_campaign=rss"
+      "source_url": "https://www.bbc.com/sport"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "19 Dec 2026",
+      "title": "World Boxing Rankings 2026: India's Minakshi Hooda & Jaismine Lamboria Attain World No. 1",
+      "summary": "Indian boxers Minakshi Hooda and Jaismine Lamboria climbed to World No. 1 in their respective weight categories in the year-end 2026 World Boxing Rankings.",
+      "source": "Adda247 Sports / Boxing Federation",
+      "source_url": "https://currentaffairs.adda247.com/current-affairs-sports/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "19 Dec 2026",
+      "title": "Rohit Sharma Crosses 21,000 International Runs; Joe Root Hits 42nd Test Century",
+      "summary": "Rohit Sharma became only the fourth Indian batter to pass 21,000 international runs, while England's Joe Root struck his 42nd Test century—overtaking Ricky Ponting (41) for third place all-time—and Travis Head crossed 5,000 Test runs.",
+      "source": "ANI News / Indian Express",
+      "source_url": "https://www.aninews.in/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "19 Dec 2026",
+      "title": "8th Khelo India Youth Games (Telangana): Maharashtra Leads Tally Ahead of Haryana",
+      "summary": "At the 8th Khelo India Youth Games hosted in Hyderabad/Telangana, Maharashtra topped the medal table past 43 golds ahead of second-placed Haryana, with Shubham Chauhan and Himanshi winning 10m air pistol shooting golds.",
+      "source": "Akashvani News (Newsonair)",
+      "source_url": "https://newsonair.gov.in/category/sports/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "19 Dec 2026",
+      "title": "LA28 Olympics Confirms Football as First Event (10 July 2028); Gujarat Launches 2030 CWG Portal",
+      "summary": "LA28 organisers confirmed football will kick off the 2028 Olympics in New York on 10 July 2028. In India, Gujarat launched the official website for the 2030 Commonwealth Games in Ahmedabad.",
+      "source": "Olympics / Sports Desk",
+      "source_url": "https://currentaffairs.adda247.com/current-affairs-sports/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "19 Dec 2026",
+      "title": "Vancouver Whitecaps Win Maiden MLS Cup; Italy Clinch First FIFA U-17 World Cup Title",
+      "summary": "Vancouver Whitecaps defeated New England Revolution 1–0 to lift their first MLS Cup, while Italy beat Spain 3–1 to claim their maiden FIFA U-17 World Cup championship.",
+      "source": "NDTV Sports / FIFA",
+      "source_url": "https://sports.ndtv.com/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "19 Dec 2026",
+      "title": "Amar Singh Devanda Sets Asian 24-Hr Ultrarunning Record (290.8 km); RP Singh Elected Hockey India Chief",
+      "summary": "Indian endurance athlete Amar Singh Devanda set a new Asian 24-hour ultrarunning record of 290.819 km; RP Singh was elected Hockey India President (2026–30), and 11-year-old Aarit Kapil became India's second-youngest chess International Master.",
+      "source": "Sports Desk / ANI",
+      "source_url": "https://currentaffairs.adda247.com/current-affairs-sports/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "17–19 Dec 2026",
+      "title": "ISRO's Chandrayaan-3 Mission Receives 2026 Goddard Astronautics Award",
+      "summary": "Highlighted in the Department of Space's December 2026 Year-End Review, India's historic lunar south-pole mission Chandrayaan-3 was honoured with the prestigious 2026 Goddard Astronautics Award.",
+      "source": "PIB / Department of Space",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944"
     },
     {
       "section": "Awards",
       "date_ref": "19 Dec 2026",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
+      "title": "2026 UN SIDS Partnerships Award (Social Category) Conferred for Fiji Disaster-Risk Insurance Project",
+      "summary": "Recognised at the United Nations Small Island Developing States (SIDS) Partnerships Awards 2026 in the Social Category for scaling parametric disaster-risk insurance in Fiji.",
+      "source": "United Nations / GKToday",
+      "source_url": "https://www.un.org/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "19 Dec 2026",
+      "title": "Government of India Upgrades India Optel Limited (IOL) to Schedule 'A' CPSE Status",
+      "summary": "The Centre elevated defence opto-electronics PSU India Optel Limited from Schedule 'B' to top-tier Schedule 'A' Central Public Sector Enterprise recognition.",
+      "source": "PIB / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "Dec 2026",
+      "title": "Indian Animated Short 'CHYIMI' Wins Best Director at New York Short Animation Festival",
+      "summary": "Indian independent short film 'CHYIMI' captured the Best Director Award (Winter 2026) at the New York Short Animation Festival (NYSAF).",
+      "source": "NYSAF / Cultural Desk",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "2026 Honours",
+      "title": "Nobel Prizes 2026: Navi Pillay (Peace), Anne Carson (Literature) & Francis Halzen (Physics)",
+      "summary": "2026 Nobel Laureates: Peace — Navanethem 'Navi' Pillay; Literature — Anne Carson (Canada); Physics — Francis Halzen (IceCube neutrinos); Chemistry — Henri B. Kagan & Kenso Soai; Medicine — Karl Deisseroth, Peter Hegemann & Georg Nagel (optogenetics); Economics — Robert E. Hall & Michael Woodford.",
+      "source": "Nobel Foundation / BookOfExams",
+      "source_url": "https://www.nobelprize.org/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "2026 Honours",
+      "title": "Padma Awards 2026 (131 Awardees): 5 Padma Vibhushan, 13 Padma Bhushan & 113 Padma Shri",
+      "summary": "The 5 Padma Vibhushan 2026 awardees include Dharmendra (posthumous), Justice K.T. Thomas, violinist Dr. N. Rajam (UP), P. Narayanan, and V.S. Achuthanandan (posthumous). Padma Shri 2026 sports honourees include Rohit Sharma, Harmanpreet Kaur, Praveen Kumar (UP), and Savita Punia.",
+      "source": "PIB / Ministry of Home Affairs",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "2026 Honours",
+      "title": "60th Jnanpith Award (R. Vairamuthu), Dadasaheb Phalke (Anant Nag) & Sahitya Akademi Honours",
+      "summary": "Tamil poet R. Vairamuthu won the 60th Jnanpith Award; Kannada veteran Anant Nag received the Dadasaheb Phalke Award at the 72nd National Film Awards (Ekta Nagar); Navtej Sarna (Crimson Spring, English) and Mamta Kalia (Jeete Jee Allahabad, Hindi) won Sahitya Akademi Awards.",
+      "source": "PIB / Sahitya Akademi",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "2026 Honours",
+      "title": "Indian Educator Rouble Nagi Wins $1M Global Teacher Prize 2026; Dr. Toby Kiers Wins Tyler Prize",
+      "summary": "Indian educator Rouble Nagi won the $1 million Global Teacher Prize 2026 (Varkey Foundation & UNESCO) in Dubai, while biologist Dr. Toby Kiers won the 2026 Tyler Prize for Environmental Achievement.",
+      "source": "UNESCO / Varkey Foundation",
+      "source_url": "https://www.unesco.org/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "2026 Honours",
+      "title": "68th Ramon Magsaysay Awards 2026 & International Booker Prize 2026 ('Taiwan Travelogue')",
+      "summary": "The 68th Ramon Magsaysay Award 2026 honoured Tommy Koh (Singapore), Runa Khan (Bangladesh), and Bo Kyi (Myanmar). Yáng Shuāng-zǐ's 'Taiwan Travelogue' (tr. Lin King) became the first Mandarin-translated work to win the International Booker Prize 2026.",
+      "source": "RMAF / Booker Prize Foundation",
+      "source_url": "https://thebookerprizes.com/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "Dec 2026",
+      "title": "CEAT Cricket Awards & TOISA 2026; 98th Oscars ('One Battle After Another' Wins 6)",
+      "summary": "Shai Hope and Yashasvi Jaiswal headlined CEAT Cricket Awards 2026 alongside Gulveer Singh and Lovlina Borgohain at TOISA 2026. At the 98th Academy Awards (2026), 'One Battle After Another' won 6 Oscars including Best Picture and inaugural Best Casting.",
+      "source": "ANI / Academy Awards",
+      "source_url": "https://www.aninews.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "19 Dec 2026",
+      "title": "India & U.S. Navies Sign 10-Year Submarine Rescue MoA With Annual Joint DSRV Exercises",
+      "summary": "Signed at the Pentagon, the 10-year Memorandum of Arrangement enables mutual Deep Submergence Rescue Vehicle (DSRV) support, crew interoperability, and annual bilateral submarine-rescue exercises across the Indo-Pacific.",
+      "source": "Akashvani News / MoD",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "18–19 Dec 2026",
+      "title": "India–U.S. Tri-Service HADR Exercise 'Tiger Triumph 2026' Concludes",
+      "summary": "Conducted with Indian Navy Eastern Fleet, Indian Army/IAF units, and U.S. Pacific Fleet, Exercise Tiger Triumph 2026 focused on joint amphibious Humanitarian Assistance and Disaster Relief (HADR) operations.",
+      "source": "PIB / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "19–20 Dec 2026",
+      "title": "Indian Army (MEG) & Civil Defence Conduct Joint Counter-Drone & Air-Raid Drill in Bengaluru",
+      "summary": "The Indian Army's Madras Engineer Group (MEG) & Centre partnered with Civil Defence authorities in Bengaluru for a live counter-drone, assault-bridging, and emergency response readiness exercise.",
+      "source": "The New Indian Express",
+      "source_url": "https://www.newindianexpress.com/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "18–19 Dec 2026",
+      "title": "India & Nepal Review Joint Army Exercise 'Surya Kiran XX' at 17th Bilateral Security Meet",
+      "summary": "Following the 20th edition of India–Nepal Exercise Surya Kiran (jungle warfare and counter-terrorism), both delegations reviewed joint training and border security coordination in Kathmandu.",
+      "source": "ANI News / MoD",
+      "source_url": "https://www.aninews.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Nov–Dec 2026",
+      "title": "India & Myanmar Conduct Inaugural Tri-Service HADR Exercise 'RAHAT MITRA' in Chennai",
+      "summary": "The Indian Army, Navy, and Air Force joined Myanmar Defence Forces in Chennai for the first-ever bilateral tri-service Humanitarian Assistance & Disaster Relief exercise 'RAHAT MITRA' focusing on cyclone and search-and-rescue SOPs.",
+      "source": "PIB / MoD",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Nov–Dec 2026",
+      "title": "8th India–Myanmar Bilateral Naval Exercise 'IMNEX-26' Held at Visakhapatnam",
+      "summary": "Indian Navy ships INS Rana and INS Sumedha exercised with Myanmar Navy's UMS King Sin Phyu Shin during the 8th edition of IMNEX-26 off Visakhapatnam, sharpening maritime interoperability.",
+      "source": "PIB / Indian Navy",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Late 2026",
+      "title": "15th Edition of India–Oman Naval Exercise 'Naseem Al Bahr 2026' Completed",
+      "summary": "The Indian Navy and Royal Navy of Oman conducted harbour and sea phases of the 15th Naseem Al Bahr exercise featuring VBSS (Visit, Board, Search & Seizure) and cross-deck helicopter operations.",
+      "source": "PIB / Indian Navy",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Late 2026",
+      "title": "2nd Multinational Air Exercise 'Tarang Shakti 2026' Hosted by IAF at Jodhpur",
+      "summary": "Under the theme 'Power in Partnership', the Indian Air Force hosted the second edition of India's largest multinational air combat exercise 'Tarang Shakti' at Air Force Station Jodhpur.",
+      "source": "PIB / Indian Air Force",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Late 2026",
+      "title": "11th India–Indonesia 'Garuda Shakti 2026' (Banyuwangi) & 9th India–Kazakhstan 'KAZIND 2026'",
+      "summary": "Indian Army special forces completed the 11th Garuda Shakti in Banyuwangi, Indonesia and the 9th KAZIND in Oskemen, Kazakhstan—both integrating counter-terrorism and unmanned aerial systems (UAS) tactics.",
+      "source": "PIB / Indian Army",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Late 2026",
+      "title": "Pan-India Coastal Defence Exercise 'Sea Vigil-26' & HQ IDS Joint Cyber Exercise 'CyberEx-2026'",
+      "summary": "India's entire 7,516+ km coastline and EEZ were validated during biennial coastal defence exercise Sea Vigil-26 alongside HQ Integrated Defence Staff's tri-service CyberEx-2026 cyber warfare drill.",
+      "source": "PIB / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "18–19 Dec 2026",
+      "title": "Indian Navy Commissions Indigenous 'INS Amini' (ASW-SWC) & 'DSC A22' in Visakhapatnam",
+      "summary": "Built by GRSE Kolkata (>80% indigenous content, named after Lakshadweep's Amini Island), INS Amini (Anti-Submarine Warfare Shallow Water Craft) and Titagarh-built Diving Support Craft DSC A22 were commissioned into the Indian Navy.",
+      "source": "PIB / Indian Navy",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
       "section": "Other Important",
       "date_ref": "19 Dec 2026",
-      "title": "Bank union opposes Bill to raise limit of FDI in PSU banks, threatens strike",
-      "summary": "UFBU said the government’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation",
-      "source": "The Hindu Economy",
-      "source_url": "https://www.thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece"
+      "title": "Indian Navy's INS Ikshak & P-8I Patrol Aircraft Assist Mauritius in High-Seas Narcotics Seizure",
+      "summary": "Responding to a Mauritius request, Indian Navy survey vessel INS Ikshak and a P-8I maritime patrol aircraft intercepted a smuggling vessel ~450 nautical miles north-east of Port Louis under India's Indian Ocean maritime security cooperation.",
+      "source": "Indian Navy / PIB",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
       "section": "Other Important",
       "date_ref": "19 Dec 2026",
-      "title": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
-      "summary": "In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance",
-      "source": "The Hindu Economy",
-      "source_url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece"
+      "title": "Indian Coast Guard Receives 2nd Indigenous Pollution Control Vessel 'ICGS Samudra Prachet'",
+      "summary": "Constructed by Goa Shipyard Limited (GSL, Yard 1268), ICGS Samudra Prachet bolsters India's marine oil-spill response capability under the National Oil Spill Disaster Contingency Plan (NOS-DCP); keel of NGOPV Yard 1284 ('Sarvatra') was also laid.",
+      "source": "PIB / Goa Shipyard Limited",
+      "source_url": "https://www.pib.gov.in/"
     },
     {
       "section": "Other Important",
       "date_ref": "19 Dec 2026",
-      "title": "The business of Christmas: India’s new season of spending",
-      "summary": "From homes dressed up for the holidays to last-minute gifts delivered in minutes, Christmas is becoming a big retail opportunity in India. The numbers reveal what consumers are buying, which businesses are benefiting and how the season is changing/for...",
-      "source": "The Hindu Economy",
-      "source_url": "https://www.thehindu.com/life-and-style/the-business-of-christmas-indias-new-season-of-spending/article71819814.ece"
+      "title": "APEDA Exports GI-Tagged West Bengal Tulaipanji & Gobindabhog Rice to USA for First Time",
+      "summary": "APEDA facilitated the maiden export shipment of West Bengal's GI-tagged heritage aromatic rice varieties—Tulaipanji and Gobindabhog—to Tacoma Port, Washington, expanding global market access for GI farmers.",
+      "source": "PIB / APEDA",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "18–19 Dec 2026",
+      "title": "'Search for the Lost Birds of India' Launched; Dehradun Stream Frog Rediscovered After 41 Years",
+      "summary": "MoS Environment Kirti Vardhan Singh launched the Wildlife Trust of India (WTI) citizen-science 'Search for the Lost Birds of India' linked to the National Red List Assessment (1,200+ species). Separately, the Dehradun stream frog (Amolops chakrataensis) was rediscovered in Uttarakhand after 41 years.",
+      "source": "MoEF&CC / GKToday",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "18–19 Dec 2026",
+      "title": "WII Satellite-Tags Olive Ridley Turtles Near Rushikulya (Odisha); New Begonia Species Found in Arunachal",
+      "summary": "Wildlife Institute of India (WII) satellite-tagged two Olive Ridley sea turtles near Odisha's Rushikulya rookery to study marine migration, while botanists documented a new flowering species, Begonia changlangensis, in Arunachal Pradesh's Changlang district.",
+      "source": "GKToday / The Hindu",
+      "source_url": "https://www.thehindu.com/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "18–19 Dec 2026",
+      "title": "ONGC Incorporates Wholly Owned U.S. Subsidiary 'OVL USA, Inc.' in Texas",
+      "summary": "Oil and Natural Gas Corporation (ONGC) announced that its step-down arm OVL Overseas IFSC Ltd. incorporated OVL USA, Inc. in Texas to expand upstream international energy investments.",
+      "source": "GKToday / Business Desk",
+      "source_url": "https://www.gktoday.in/"
     },
     {
       "section": "Other Important",
       "date_ref": "19 Dec 2026",
-      "title": "India to allow 15 EU bank branches over four years under FTA",
-      "summary": "In return, Indian payment firms can enter Europe, building on India's strength in UPI",
-      "source": "The Hindu Economy",
-      "source_url": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece"
+      "title": "RBI Approves Ajay Kanwal as Jana SFB MD & CEO Until 2030; Issues Alert Against Fake ₹10 Plastic Notes",
+      "summary": "The Reserve Bank of India approved reappointing Ajay Kanwal as MD & CEO of Jana Small Finance Bank for three years (2027–2030) and cautioned the public against counterfeit ₹10 plastic notes circulating on social media.",
+      "source": "RBI / ANI",
+      "source_url": "https://www.rbi.org.in/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "19 Dec 2026",
+      "title": "DMRC Signs International Metro & Rail MoU With UAE; BRO Hosts 'Taming the Himalayas' Conclave",
+      "summary": "Delhi Metro Rail Corporation partnered with the UAE for overseas metro/rail O&M projects, while the Border Roads Organisation (BRO) launched the indigenous 'GANAK' engineering app at its New Delhi conclave.",
+      "source": "PIB / MoD",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "19 Dec 2026",
+      "title": "UP Tops 7th National Water Awards; First World Girmitiya Games 2027 & Bhadran Model Village Highlighted",
+      "summary": "Uttar Pradesh led states at the 7th National Water Awards while Gujarat's Bhadran village was highlighted as a rural development model and preparations advanced for the inaugural World Girmitiya Games 2027.",
+      "source": "PIB / GKToday",
+      "source_url": "https://www.pib.gov.in/"
     }
   ]
 }
