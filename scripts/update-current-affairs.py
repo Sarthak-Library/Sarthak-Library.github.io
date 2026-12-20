@@ -126,7 +126,7 @@ def fetch_all():
             with urllib.request.urlopen(req, timeout=15) as resp:
                 xml_data = resp.read()
             root = ET.fromstring(xml_data)
-            for it in root.findall(".//item")[:40]:
+            for it in root.findall(".//item")[:60]:
                 title = clean(it.findtext("title"))
                 desc = clean(it.findtext("description"))
                 link = (it.findtext("link") or "").strip()
@@ -144,7 +144,7 @@ def fetch_all():
                 if len(desc) > 260:
                     desc = desc[:257].rsplit(" ", 1)[0] + "..."
                 sec = classify_section(title, desc, default_sec)
-                if len(buckets[sec]) < 10:
+                if len(buckets[sec]) < 20:
                     buckets[sec].append({
                         "section": sec,
                         "date_ref": (pub or YESTERDAY).strftime("%d %b %Y"),

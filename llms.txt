@@ -77,5 +77,5 @@
 - [Sitemap](https://sarthak-library.github.io/sitemap.xml)
 
 ## Exam-Calibrated Study Notes, Strategy PDFs & Daily Current Affairs
-- [Exam Notes & Strategy PDFs Hub](https://sarthak-library.github.io/exam-notes.html): 15 exam-calibrated study note blueprints and downloadable A4 strategy PDFs split across Tier I (UPSC/PCS, NDA/CDS, GATE, JEE, NEET, CAT, UGC NET), Tier II (SSC, Banking, RRB NTPC/Group D, CLAT, CUET), and Tier III (UPSSSC PET/UP State, UP Police/Agniveer, CTET/UPTET).
+- [Exam Notes & Strategy PDFs Hub](https://sarthak-library.github.io/exam-notes.html): 30 printable revision handbooks across 10 core subjects, 15 past-paper strategy PDFs, and official NCERT links split across Tier I (UPSC/PCS, NDA/CDS, GATE, JEE, NEET, CAT, UGC NET), Tier II (SSC, Banking, RRB NTPC/Group D, CLAT, CUET), and Tier III (UPSSSC PET/UP State, UP Police/Agniveer, CTET/UPTET).
 - [Daily Current Affairs](https://sarthak-library.github.io/daily-current-affairs.html): Ephemeral daily World & India current affairs covering National, International, Tech & Space, Sports, Awards, Military Exercises and Other Important news with verified sources, auto-refreshed daily with zero archive.

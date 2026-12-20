@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
   "date_display": "Sunday, 20 December 2026",
-  "window": "70 verified national and international developments (10 per section · IST)",
-  "ephemeral_notice": "Updated daily at 6:00 AM IST with curated, exam-relevant news from verified official and news sources.",
+  "window": "140 verified, exam-relevant national and international developments (20 per section · IST)",
+  "ephemeral_notice": "Updated automatically every morning at 6:00 AM IST from verified official and primary news sources.",
   "sections": [
     "National",
     "International",
@@ -94,6 +94,86 @@
       "source_url": "https://www.pib.gov.in/"
     },
     {
+      "section": "National",
+      "date_ref": "Dec 2026",
+      "title": "Union Defence Budget Crosses ₹7.85 Lakh Crore; Indigenous Defence Production Hits ₹1.78 Lakh Crore",
+      "summary": "PIB's 2026 defence review highlighted a 3.1-fold decade surge in the Defence Budget to ₹7.85 lakh crore (Capex ₹2.19 lakh crore) and record FY25–26 domestic production of ₹1.78 lakh crore, targeting ₹3 lakh crore production and ₹50,000 crore exports by 2029.",
+      "source": "PIB / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "17–19 Dec 2026",
+      "title": "NAKSHA Urban Land-Mapping Programme Expanded to 1,000 Additional Urban Local Bodies",
+      "summary": "Under the Department of Land Resources' Year-End Review 2026, over 99.68% of rural land records are computerised with 41+ crore ULPINs generated, while the NAKSHA geospatial urban land-record survey expands to 1,000 more Urban Local Bodies linked to Bharat Land Stack.",
+      "source": "PIB / Dept. of Land Resources",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "17–19 Dec 2026",
+      "title": "Ministry of Defence Notifies Revised Financial Powers (DFPM-2026) Effective 21 December",
+      "summary": "Defence Minister Rajnath Singh released the revised Delegation of Financial Powers within the Ministry of Defence (DFPM-2026), streamlining over ₹1.25 lakh crore in annual revenue procurement and adding a dedicated schedule for ECHS ex-servicemen healthcare.",
+      "source": "PIB / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "Dec 2026",
+      "title": "Draft Defence Acquisition Procedure (DAP) 2026 Proposes Up to 60% Indigenous Content Mandate",
+      "summary": "Building on Defence Procurement Manual (DPM) 2025, the Draft DAP 2026 simplifies acquisition categories, strengthens domestic design-and-development pathways, and proposes raising indigenous content requirements up to 60%.",
+      "source": "PIB / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "Dec 2026",
+      "title": "NITI Aayog Unveils Logo of 'India AI Fest 2027' & Releases Quantum Risk Assessment Framework",
+      "summary": "NITI Aayog unveiled the India AI Fest 2027 branding alongside a national Quantum Risk Assessment Framework to guide critical ministries and financial institutions on post-quantum cryptography readiness.",
+      "source": "PIB / NITI Aayog",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "Dec 2026",
+      "title": "16th Finance Commission Retains 41% Vertical Devolution & Introduces 'Contribution to GDP' Criterion",
+      "summary": "Accepted for the 2026–31 award period, the 16th Finance Commission (chaired by Dr. Arvind Panagariya) kept States' share in the divisible tax pool at 41%, added GSDP contribution to horizontal devolution, and allocated ₹9.47 lakh crore in local body and disaster grants.",
+      "source": "PIB / Ministry of Finance",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "Dec 2026",
+      "title": "Union Budget 2026–27 Sets ₹12.2 Lakh Crore Public Capex & 4.3% Fiscal Deficit Glide Path",
+      "summary": "FY 2026–27 Union Budget commits ₹53.47 lakh crore total expenditure, ₹12.2 lakh crore Capex, a 4.3% Fiscal Deficit target, ₹40,000 crore Electronics Component Manufacturing Scheme (ECMS), and 4 Dedicated Rare Earth Corridors (Odisha, Kerala, AP, TN).",
+      "source": "PIB / Ministry of Finance",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "Dec 2026",
+      "title": "RBI 64th MPC Hikes Policy Repo Rate to 6.00% Under 'Calibrated Tightening' Stance",
+      "summary": "Chaired by RBI Governor Sanjay Malhotra, the Monetary Policy Committee raised the Repo Rate by 50 bps to 6.00% (SDF 5.75%, MSF 6.25%, SLR 18.0%), projecting FY 2026–27 Real GDP growth at 7.5% and CPI inflation at 5.3%.",
+      "source": "Reserve Bank of India (RBI)",
+      "source_url": "https://www.rbi.org.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "Dec 2026",
+      "title": "India Reaches 103 Ramsar Wetlands Nationwide; UP Reaches 14 Sites Including India's 100th (Surha Tal)",
+      "summary": "Following four 2026 wetland additions—including Surha Tal (Ballia, 100th), Glaw Lake (Arunachal, 101st), Sukhna Wetland (Chandigarh, 102nd), and Sauj Jheel (Mainpuri, 103rd)—India strengthened its #1 Asian rank in Ramsar wetlands.",
+      "source": "PIB / MoEF&CC",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "National",
+      "date_ref": "Dec 2026",
+      "title": "Ganga Expressway Phase 1 Operational Across 12 UP Districts; Jewar Airport Link Approved",
+      "summary": "Phase 1 of the 594 km Meerut–Prayagraj Ganga Expressway (featuring a 3.5 km IAF airstrip in Shahjahanpur) entered commercial operation in 2026, alongside approvals for Phase 2 spurs to Haridwar/Ballia and the 74.47 km Noida International Airport link.",
+      "source": "PIB / UPEIDA",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
       "section": "International",
       "date_ref": "19–20 Dec 2026",
       "title": "4th BRICS Sherpas & Sous-Sherpas Meeting Opens in Jaipur Ahead of China's 2027 Chairship",
@@ -171,6 +251,86 @@
       "title": "UN Observes International Human Solidarity Day (20 Dec) & International Migrants Day (18 Dec)",
       "summary": "The UN marked International Human Solidarity Day on 20 December (UNGA Res. 60/209) focusing on SDGs and the World Solidarity Fund, following International Migrants Day on 18 December themed 'Beyond the Journey'.",
       "source": "United Nations",
+      "source_url": "https://www.un.org/"
+    },
+    {
+      "section": "International",
+      "date_ref": "19 Nov – Dec 2026",
+      "title": "4th India–Japan 2+2 Ministerial Meeting in Tokyo Clears Japanese Live-Fire Training in India",
+      "summary": "Defence Minister Rajnath Singh and EAM S. Jaishankar met their Japanese counterparts in Tokyo, signing a Letter of Intent permitting Japanese ground troops to hold live-fire missile drills at Indian ranges and naming 2027 the 'India–Japan Year of Shared Horizons'.",
+      "source": "Ministry of External Affairs (MEA)",
+      "source_url": "https://www.mea.gov.in/"
+    },
+    {
+      "section": "International",
+      "date_ref": "Dec 2026",
+      "title": "India Re-Elected to ITU Council (2027–2030) With 151 Votes; To Host ITU PP-30 in 2030",
+      "summary": "At the International Telecommunication Union (ITU) Plenipotentiary Conference in Doha, India secured re-election to the ITU Council for 2027–2030 with 151 votes and won hosting rights for the next Plenipotentiary Conference (PP-30) in 2030.",
+      "source": "PIB / Dept. of Telecommunications",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "International",
+      "date_ref": "12 Dec 2026",
+      "title": "30-Year India–Bangladesh Ganga Waters Treaty (1996) Reaches Expiry Milestone for Renewal Talks",
+      "summary": "Signed on 12 December 1996 governing lean-season water sharing at West Bengal's Farakka Barrage, the 30-year Ganga Waters Treaty reached its December 2026 expiry window amid bilateral renewal negotiations.",
+      "source": "Ministry of External Affairs (MEA)",
+      "source_url": "https://www.mea.gov.in/"
+    },
+    {
+      "section": "International",
+      "date_ref": "Dec 2026",
+      "title": "India Selected to Host WTTC Global Summit 2027 After 22 Years",
+      "summary": "The World Travel & Tourism Council (WTTC) announced that India will host the WTTC Global Summit 2027—marking its return to India after a 22-year gap.",
+      "source": "PIB / Ministry of Tourism",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "International",
+      "date_ref": "Dec 2026",
+      "title": "India & New Zealand Seal Free Trade Deal With $20B 15-Year Investment Pledge",
+      "summary": "India and New Zealand concluded a bilateral trade agreement providing zero-duty access for Indian exports and a $20 billion 15-year FDI commitment while safeguarding India's sensitive dairy, sugar, and edible oil sectors.",
+      "source": "PIB / Ministry of Commerce",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "International",
+      "date_ref": "2026 Milestone",
+      "title": "Bangladesh's Khalilur Rahman Elected President of 81st UN General Assembly",
+      "summary": "Bangladesh Foreign Minister Khalilur Rahman won the presidency of the 81st session of the United Nations General Assembly, defeating Cyprus's Andreas Kakouris by 99 votes to 91.",
+      "source": "United Nations",
+      "source_url": "https://www.un.org/"
+    },
+    {
+      "section": "International",
+      "date_ref": "2026 Milestone",
+      "title": "Uzbekistan Joins BRICS New Development Bank (NDB) as 10th Member & First From Central Asia",
+      "summary": "Uzbekistan formally became the 10th member country—and the first Central Asian nation—of the Shanghai-headquartered New Development Bank (NDB).",
+      "source": "New Development Bank / MEA",
+      "source_url": "https://www.mea.gov.in/"
+    },
+    {
+      "section": "International",
+      "date_ref": "16–17 Dec 2026",
+      "title": "Indian Navy & EUNAVFOR Operation ATALANTA Sign Maritime Security Framework Alongside EU FTA",
+      "summary": "Alongside the India–EU FTA in Brussels (and a €500 million EU decarbonisation package for India), the Indian Navy and EUNAVFOR Operation ATALANTA signed a maritime security cooperation framework.",
+      "source": "PIB / Indian Navy",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "International",
+      "date_ref": "2026 Milestone",
+      "title": "UN Designates 2026 as International Year of Rangelands & Pastoralists; ASEAN–India Maritime Year",
+      "summary": "The United Nations observed 2026 globally as the International Year of Rangelands and Pastoralists (FAO-led), while India and ASEAN marked 2026 as the ASEAN–India Year of Maritime Cooperation.",
+      "source": "United Nations / MEA",
+      "source_url": "https://www.un.org/"
+    },
+    {
+      "section": "International",
+      "date_ref": "2026 Milestone",
+      "title": "India Pays Full 2026 UN Regular Budget Dues on Time to Enter UN 'Honour Roll'",
+      "summary": "India paid its full assessed contribution to the United Nations regular budget for 2026 within the 30-day deadline, earning placement on the UN's official Financial Honour Roll.",
+      "source": "United Nations / MEA",
       "source_url": "https://www.un.org/"
     },
     {
@@ -254,6 +414,86 @@
       "source_url": "https://www.nasa.gov/"
     },
     {
+      "section": "Tech & Space",
+      "date_ref": "15–18 Dec 2026",
+      "title": "ISRO, DRDO & IAF Test India's First Two-Stage Reefing Gaganyaan Recovery Parachute Over Sheopur",
+      "summary": "An IAF IL-76 dropped a 5.25-tonne instrumented platform from 2.5 km over Sheopur (MP), validating India's first two-stage reefing main parachute deceleration system for Gaganyaan crew recovery.",
+      "source": "ISRO / Press Trust of India",
+      "source_url": "https://www.isro.gov.in/"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "Nov–Dec 2026",
+      "title": "ISRO Completes 200-Second Hot Test of 1,100 kN LOX-Methane Gas Generator for NGLV",
+      "summary": "At IPRC Mahendragiri, ISRO conducted a 200-second long-duration hot test of the gas generator for its reusable Next Generation Launch Vehicle (NGLV) 1,100 kN liquid oxygen–methane engine.",
+      "source": "ISRO / Department of Space",
+      "source_url": "https://www.isro.gov.in/"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "Oct–Dec 2026",
+      "title": "ISRO's Historic SpaDeX Autonomous Docking Mission Completes Lifecycle With Controlled Re-Entry",
+      "summary": "Launched on PSLV-C60, the Space Docking Experiment (SpaDeX)—which made India the 4th country to master autonomous space docking, undocking, and orbital power transfer—completed its lifecycle with atmospheric re-entry.",
+      "source": "ISRO / PIB",
+      "source_url": "https://www.isro.gov.in/"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "2026 Milestone",
+      "title": "IndiaAI Mission Sanctions 93.18 Lakh GPU Hours & Backs 20 Indigenous AI Foundation Models",
+      "summary": "Under the IndiaAI Mission, 237 compute projects received subsidised GPU access alongside national funding for 20 indigenous foundation models—12 Large Multimodal Models and 8 Small Language Models.",
+      "source": "PIB / MeitY",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "2026 Milestone",
+      "title": "Indigenous Broadband Chip 'VIHAAN' Completes Silicon Validation; 5 Indian Fab Units Begin Output",
+      "summary": "India's domestic semiconductor ecosystem achieved a milestone with five facilities commencing commercial operations and indigenous broadband chip 'VIHAAN' completing silicon validation ahead of 2027 commercial rollout.",
+      "source": "PIB / MeitY",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "2026 Milestone",
+      "title": "1,000-km Indigenous Quantum Communication Network Demonstrated Under National Quantum Mission",
+      "summary": "Backed by the National Quantum Mission (NQM), Indian deep-tech startup QNu Labs demonstrated a 1,000-km indigenous quantum-secured communications network across India's four NQM hubs.",
+      "source": "PIB / Dept. of Science & Tech",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "2026 Milestone",
+      "title": "DRDO Achieves 12-Minute Actively Cooled Scramjet Combustor Ground Test for Hypersonic Missiles",
+      "summary": "DRDO successfully completed a 12-minute ground test of an actively cooled scramjet combustor, advancing indigenous Mach 5+ hypersonic cruise missile propulsion alongside Project Kusha and VSHORADS.",
+      "source": "DRDO / PIB",
+      "source_url": "https://www.drdo.gov.in/"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "2026 Milestone",
+      "title": "India Demonstrates Clean Hydrogen Production Directly Using Nuclear Reactor Thermal Heat",
+      "summary": "Alongside progress on the Prototype Fast Breeder Reactor (PFBR, Kalpakkam) for Stage-2 nuclear power, India demonstrated world-first direct thermal clean hydrogen production using nuclear reactor heat.",
+      "source": "PIB / Dept. of Atomic Energy",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "2026 Milestone",
+      "title": "ISRO & TIFR Sign Space Science MoU; AstroSat Completes 10 Years of Multi-Wavelength Discovery",
+      "summary": "ISRO commemorated a decade of AstroSat (India's first dedicated multi-wavelength space observatory), signed a collaborative hardware MoU with TIFR, and established the ISTRAC Advanced Radar Research Facility.",
+      "source": "ISRO / PIB",
+      "source_url": "https://www.isro.gov.in/"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "2026 Milestone",
+      "title": "ISRO Transfers 83 Indigenous Space Technologies to Private Industry Across 118 Agreements",
+      "summary": "Accelerating space commercialisation through IN-SPACe, ISRO completed 118 technology-transfer agreements covering 83 space technologies alongside SSLV technology-transfer implementation.",
+      "source": "ISRO / IN-SPACe",
+      "source_url": "https://www.isro.gov.in/"
+    },
+    {
       "section": "Sports",
       "date_ref": "19 Dec 2026",
       "title": "India Beat Sri Lanka by 9 Wickets in Ahmedabad to Clinch ODI Series 2–1; Kohli Hits 57th ODI Ton",
@@ -332,6 +572,86 @@
       "summary": "Indian endurance athlete Amar Singh Devanda set a new Asian 24-hour ultrarunning record of 290.819 km; RP Singh was elected Hockey India President (2026–30), and 11-year-old Aarit Kapil became India's second-youngest chess International Master.",
       "source": "ANI News / Sports Desk",
       "source_url": "https://www.aninews.in/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "12 Dec 2026",
+      "title": "India Sweeps BOTH Men's & Women's Titles at Inaugural FIH Youth Hockey5s World Cup in Cairo",
+      "summary": "India's youth men's and women's hockey squads captured both gold medals at the inaugural FIH Youth Hockey5s World Cup held at Zamalek Sporting Club in Cairo, Egypt.",
+      "source": "FIH / Akashvani Sports",
+      "source_url": "https://newsonair.gov.in/category/sports/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "10 Dec 2026",
+      "title": "Uzbekistan's Javokhir Sindarov Becomes 19th Undisputed World Chess Champion in Geneva",
+      "summary": "Grandmaster Javokhir Sindarov clinched the 19th World Chess Championship title in Geneva, Switzerland after drawing Game 13 against defending champion D. Gukesh.",
+      "source": "FIDE / BBC Sport",
+      "source_url": "https://www.bbc.com/sport"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "16–18 Dec 2026",
+      "title": "Ahmedabad 2030 Commonwealth Games Adds Archery, Badminton, Shooting, Squash & Wrestling",
+      "summary": "Commonwealth Sport confirmed five flagship Indian-strength disciplines—archery, badminton, shooting, squash, and wrestling—for the 2030 Commonwealth Games in Ahmedabad, overseen by a GoM chaired by Amit Shah.",
+      "source": "PIB / Ministry of Youth Affairs & Sports",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "14 Dec 2026",
+      "title": "Sai Sudharsan Sets List A Captaincy Record With 231 (153 Balls) in Vijay Hazare Trophy",
+      "summary": "Leading Tamil Nadu against Bihar in Rajkot, Sai Sudharsan smashed 231 off 153 deliveries to establish a new List A captaincy scoring benchmark.",
+      "source": "BCCI / ANI News",
+      "source_url": "https://www.aninews.in/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "9 Dec 2026",
+      "title": "Weightlifter Gyaneshwari Yadav Sets Three National Records at LA28 Olympic Qualifier in Doha",
+      "summary": "Competing in the women's 53 kg division at IWF Qualifier 1 in Doha, Qatar, Chhattisgarh's Gyaneshwari Yadav established three new Indian national weightlifting records.",
+      "source": "IWF / Akashvani Sports",
+      "source_url": "https://newsonair.gov.in/category/sports/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "12 Dec 2026",
+      "title": "Anthony Joshua Defeats Tyson Fury in Cardiff to Become Three-Time Heavyweight Champion",
+      "summary": "At Principality Stadium in Cardiff, Wales, Britain's Anthony Joshua defeated Tyson Fury by majority decision to claim his third world heavyweight boxing title.",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.com/sport"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "2026 Championship",
+      "title": "India Wins Historic 3rd ICC Men's T20 World Cup Title in Ahmedabad (Beating New Zealand)",
+      "summary": "Defeating New Zealand by 96 runs (255/5 vs 159) at Ahmedabad, India became the first nation to win three Men's T20 World Cups, defend the title, and lift the trophy on home soil (POTM: Jasprit Bumrah; POTT: Sanju Samson).",
+      "source": "ICC / BCCI",
+      "source_url": "https://www.icc-cricket.com/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "Oct 2026",
+      "title": "20th Asian Games (Aichi-Nagoya, Japan): India Finishes 4th With 85 Medals (21 Gold)",
+      "summary": "At the 20th Asian Games in Aichi-Nagoya, India secured 4th place overall with 85 medals (21 Gold, 27 Silver, 37 Bronze), highlighted by golds in Women's Cricket, Men's & Women's Kabaddi, and Shooting.",
+      "source": "Olympic Council of Asia / PIB",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "2026 Championship",
+      "title": "Spain Wins FIFA World Cup 2026; PSG Wins UEFA Champions League; Italy Retains Davis Cup",
+      "summary": "Key 2026 global titles: Spain won the FIFA World Cup 2026 (hosted by USA, Canada & Mexico); Paris Saint-Germain lifted the UEFA Champions League in Budapest; Italy won Davis Cup 2026 in Bologna.",
+      "source": "BBC Sport / FIFA",
+      "source_url": "https://www.bbc.com/sport"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "2026 Championship",
+      "title": "Kimi Antonelli & Mercedes Clinch 2026 Formula One Drivers' and Constructors' Titles",
+      "summary": "Italian driver Kimi Antonelli captured the 2026 Formula One World Drivers' Championship while Mercedes secured the 2026 Constructors' crown.",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.com/sport"
     },
     {
       "section": "Awards",
@@ -414,6 +734,86 @@
       "source_url": "https://www.aninews.in/"
     },
     {
+      "section": "Awards",
+      "date_ref": "Nov–Dec 2026",
+      "title": "Nigeria's Space Agency (NASRDA) Honours ISRO for Chandrayaan-3 at ASEICC 2026",
+      "summary": "During the African Space Economy International Conference (ASEICC 2026), Nigeria's NASRDA conferred a special international honour on ISRO for Chandrayaan-3's lunar south-pole achievements.",
+      "source": "ISRO / PIB",
+      "source_url": "https://www.isro.gov.in/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "Dec 2026",
+      "title": "ISRO Conferred AIMA Special Award for Public Service Excellence 2026",
+      "summary": "The All India Management Association (AIMA) honoured ISRO with its Special Award for Public Service Excellence recognising India's indigenous space applications for national development.",
+      "source": "PIB / ISRO",
+      "source_url": "https://www.isro.gov.in/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "2026 Honours",
+      "title": "Uttar Pradesh Tops Best State Category at 7th National Water Awards",
+      "summary": "Recognising major gains in river rejuvenation, groundwater conservation, and Jal Jeevan Mission coverage, Uttar Pradesh secured 1st place among states at the 7th National Water Awards.",
+      "source": "PIB / Ministry of Jal Shakti",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "2026 Honours",
+      "title": "Pulitzer Prize 2026 in Fiction Awarded to Daniel Kraus for 'Angel Down'",
+      "summary": "Columbia University's Pulitzer Prize Board awarded the 2026 Pulitzer Prize for Fiction to American novelist Daniel Kraus for his World War I novel 'Angel Down'.",
+      "source": "Pulitzer Prize Board",
+      "source_url": "https://www.pulitzer.org/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "2026 Honours",
+      "title": "59th Jnanpith Award Conferred on Acclaimed Hindi Author Vinod Kumar Shukla",
+      "summary": "Chhattisgarh's veteran litterateur Vinod Kumar Shukla ('Naukar Ki Kameez', 'Deewar Mein Ek Khidki Rehti Thi') became the 12th Hindi writer and 1st from Chhattisgarh to receive the Jnanpith Award.",
+      "source": "Bharatiya Jnanpith / PIB",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "2026 Honours",
+      "title": "Padma Vibhushan 2026 Honours Violin Maestro Dr. N. Rajam (UP) & Justice K.T. Thomas",
+      "summary": "Among the five 2026 Padma Vibhushan recipients, Banaras Gharana violinist Dr. N. Rajam (Uttar Pradesh) and former SC Judge Justice K.T. Thomas were honoured alongside P. Narayanan and posthumous awardees Dharmendra and V.S. Achuthanandan.",
+      "source": "PIB / Ministry of Home Affairs",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "2026 Honours",
+      "title": "Rohit Sharma, Harmanpreet Kaur, Praveen Kumar & Savita Punia Conferred Padma Shri 2026",
+      "summary": "Indian sporting icons Rohit Sharma, Women's captain Harmanpreet Kaur, Paralympic high-jumper Praveen Kumar (Uttar Pradesh), and hockey goalkeeper Savita Punia received the Padma Shri 2026.",
+      "source": "PIB / Ministry of Home Affairs",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "Nov 2026",
+      "title": "2026 Stop TB Partnership Kochon Prize Recognises Community Tuberculosis Champions",
+      "summary": "The global Kochon Prize 2026 honoured grassroots community health programmes driving early TB detection and patient-centred care toward global TB elimination.",
+      "source": "WHO / Stop TB Partnership",
+      "source_url": "https://www.who.int/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "2026 Honours",
+      "title": "72nd National Film Awards Held in Ekta Nagar; Anant Nag Receives Dadasaheb Phalke Honour",
+      "summary": "Hosted at Ekta Nagar (Gujarat), the 72nd National Film Awards celebrated Indian cinema and presented India's highest film honour, the Dadasaheb Phalke Award, to Kannada legend Anant Nag.",
+      "source": "PIB / Ministry of I&B",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Awards",
+      "date_ref": "2026 Honours",
+      "title": "Smithsonian Asian Art Museum Agrees to Return Three Ancient Chola Temple Bronzes to Tamil Nadu",
+      "summary": "Recognising India's cultural heritage restitution diplomacy, the Smithsonian's National Museum of Asian Art initiated the return of three priceless Tamil Nadu temple bronzes including a Chola Nataraja.",
+      "source": "MEA / Archaeological Survey of India",
+      "source_url": "https://www.mea.gov.in/"
+    },
+    {
       "section": "Military Exercises",
       "date_ref": "19 Dec 2026",
       "title": "India & U.S. Navies Sign 10-Year Submarine Rescue MoA With Annual Joint DSRV Exercises",
@@ -490,6 +890,86 @@
       "date_ref": "Late 2026",
       "title": "Pan-India Coastal Defence Exercise 'Sea Vigil-26' & HQ IDS Joint Cyber Exercise 'CyberEx-2026'",
       "summary": "India's entire 7,516+ km coastline and EEZ were validated during biennial coastal defence exercise Sea Vigil-26 alongside HQ Integrated Defence Staff's tri-service CyberEx-2026 cyber warfare drill.",
+      "source": "PIB / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Nov 2026",
+      "title": "QUAD Naval Exercise 'Malabar 2026' Conducted Off Yokosuka, Japan With INS Sahyadri",
+      "summary": "The Indian Navy (INS Sahyadri) joined the U.S. Navy, Japan Maritime Self-Defense Force, and Royal Australian Navy at Yokosuka, Japan for Malabar 2026 focusing on anti-submarine warfare and Indo-Pacific interoperability.",
+      "source": "PIB / Indian Navy",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Oct–Nov 2026",
+      "title": "Maiden 'BIMSTEC Maritime Security Exercise' Hosted by India at Sri Vijaya Puram (A&N Islands)",
+      "summary": "India hosted the inaugural BIMSTEC Maritime Security Exercise at Sri Vijaya Puram (Port Blair) with Bangladesh, Bhutan, Myanmar, Nepal, Sri Lanka, and Thailand to deepen Bay of Bengal security.",
+      "source": "PIB / Indian Navy",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Sep 2026",
+      "title": "22nd India–U.S. Army Exercise 'Yudh Abhyas 2026' Held Simultaneously at Auli & Mahajan",
+      "summary": "Around 600 Indian soldiers and U.S. 11th Airborne Division troops conducted the 22nd Yudh Abhyas simultaneously at Auli (Uttarakhand) and Mahajan (Rajasthan), validating Integrated Battle Groups in mountain and desert warfare.",
+      "source": "PIB / Indian Army",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Sep 2026",
+      "title": "24th India–France Naval Exercise 'Varuna 2026' Held Off Toulon, France",
+      "summary": "The Indian Navy and French Navy conducted the 24th edition of Exercise Varuna off Toulon, France, advancing carrier-strike, air-defence, and maritime domain coordination.",
+      "source": "PIB / Indian Navy",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Oct 2026",
+      "title": "India–UK 'Konkan-26' (Off Plymouth) & India–Russia 'INDRA-2026' (Vladivostok) Naval Drills",
+      "summary": "In October 2026, the Indian Navy executed bilateral maritime Exercise Konkan-26 with the Royal Navy off Plymouth, UK, and Exercise INDRA-2026 with the Russian Navy at Vladivostok.",
+      "source": "PIB / Indian Navy",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Oct–Nov 2026",
+      "title": "33rd India–Singapore 'SIMBEX-2026' (Visakhapatnam) & 5th India–Australia 'AUSTRAHIND' (Kerala)",
+      "summary": "India hosted the 33rd SIMBEX naval exercise with Singapore in the Bay of Bengal and the 5th AUSTRAHIND Army exercise with Australia in Thiruvananthapuram, Kerala.",
+      "source": "PIB / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Sep–Oct 2026",
+      "title": "2nd 'Veer Guardian' (India–Japan IAF, Jodhpur) & 18th 'Nomadic Elephant' (Mongolia, Pithoragarh)",
+      "summary": "IAF hosted Japan's JASDF at Jodhpur for Veer Guardian 2026, while the Indian Army conducted the 18th Nomadic Elephant with Mongolia at Pithoragarh (Uttarakhand) and Mountain Guardian with UAE at Chaubattia.",
+      "source": "PIB / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Oct 2026",
+      "title": "9th Trilateral 'IBSAMAR IX' (India–Brazil–South Africa) Held at Simon's Town & 2nd 'AIME-2026'",
+      "summary": "India, Brazil, and South Africa conducted the 9th IBSAMAR naval exercise in South Africa, following the 2nd ASEAN–India Maritime Exercise (AIME-2026) at Subic Bay, Philippines.",
+      "source": "PIB / Indian Navy",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Feb–May 2026",
+      "title": "13th 'MILAN 2026' & 3rd International Fleet Review (74 Nations, Visakhapatnam); Maiden 'PRAGATI 2026'",
+      "summary": "The Indian Navy hosted the 3rd IFR (74 countries) and 13th MILAN off Visakhapatnam, while the Indian Army hosted the maiden multinational 'PRAGATI 2026' at Umroi, Meghalaya with 12 friendly armies.",
+      "source": "PIB / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Military Exercises",
+      "date_ref": "Feb–Sep 2026",
+      "title": "2026 Special Forces & Bilateral Calendar: Dharma Guardian (7th), Vajra Prahar (16th), Khanjar (13th) & SLINEX-26",
+      "summary": "Key 2026 bilateral editions included Dharma Guardian (Japan, Chaubattia), Vajra Prahar (USA SF, Bakloh HP), Khanjar (Kyrgyzstan SF, Missamari Assam), Cyclone-IV (Egypt), Dustlik (Uzbekistan), Maitree-XV (Thailand), and 13th SLINEX-26 (Sri Lanka, Visakhapatnam).",
       "source": "PIB / Ministry of Defence",
       "source_url": "https://www.pib.gov.in/"
     },
@@ -571,6 +1051,86 @@
       "title": "UP Tops 7th National Water Awards; First World Girmitiya Games 2027 & Bhadran Model Village Highlighted",
       "summary": "Uttar Pradesh led states at the 7th National Water Awards while Gujarat's Bhadran village was highlighted as a rural development model and preparations advanced for the inaugural World Girmitiya Games 2027.",
       "source": "PIB India",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "2026 Report",
+      "title": "WEF Energy Transition Index 2026: India Climbs Two Places to 70th Out of 120 Nations",
+      "summary": "In the World Economic Forum's Energy Transition Index 2026, India advanced two spots to rank 70th globally on clean-energy investment and grid resilience, with Sweden, Finland, and Denmark holding the top three positions.",
+      "source": "World Economic Forum / PIB",
+      "source_url": "https://www.weforum.org/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "2026 Report",
+      "title": "UNCTAD Data Confirms India Leads World in Ship Recycling With 35.4% Global Share",
+      "summary": "UNCTAD maritime figures confirmed India as the world's #1 ship-recycling nation with a 35.4% market share, anchored by Gujarat's Alang–Sosiya ship-recycling cluster complying with Hong Kong Convention standards.",
+      "source": "UNCTAD / Ministry of Ports",
+      "source_url": "https://unctad.org/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "2026 Index",
+      "title": "World Justice Project Rule of Law Index 2026 Ranks India 88th of 143; Denmark Leads",
+      "summary": "The 2026 World Justice Project Rule of Law Index ranked India 88th globally among 143 jurisdictions, with Denmark retaining 1st place.",
+      "source": "World Justice Project",
+      "source_url": "https://worldjusticeproject.org/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "Oct 2026",
+      "title": "Henley Passport Index (Oct 2026): India Ranked 84th With Visa-Free Access to 55 Destinations",
+      "summary": "In the October 2026 Henley Passport Index, Singapore retained the #1 global passport while India placed 84th with visa-free or visa-on-arrival access to 55 countries/territories.",
+      "source": "Henley & Partners",
+      "source_url": "https://www.henleyglobal.com/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "2026 Report",
+      "title": "WWF & ZSL Living Planet Report 2026 Flags 73% Decline in Tracked Global Wildlife Populations",
+      "summary": "Published by WWF and the Zoological Society of London, the Living Planet Report 2026 highlighted a 73% average decline in monitored vertebrate wildlife populations since 1970, urging faster Kunming-Montreal '30×30' conservation.",
+      "source": "WWF International",
+      "source_url": "https://www.worldwildlife.org/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "2026 Milestone",
+      "title": "Akasa Air Joins IATA as Fifth Indian Airline Member",
+      "summary": "Following completion of the IOSA safety audit, Akasa Air became the fifth Indian carrier admitted as a member of the International Air Transport Association (IATA).",
+      "source": "IATA / Ministry of Civil Aviation",
+      "source_url": "https://www.iata.org/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "2026 Milestone",
+      "title": "India Hosts World Circular Economy Forum 2026 (Gandhinagar) & 7th Agrivoltaics World Conference",
+      "summary": "India expanded its green-diplomacy footprint in 2026 by hosting the World Circular Economy Forum in Gandhinagar, the 7th Agrivoltaics World Conference, and 'Sagarmanthan 2026' maritime dialogue (75 nations) in New Delhi.",
+      "source": "PIB / MoEF&CC",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "2026 Milestone",
+      "title": "BrahMos Integration & Testing Facility Begins Missile Production in Lucknow (UP Defence Corridor)",
+      "summary": "Under the Uttar Pradesh Defence Industrial Corridor, the BrahMos Aerospace Integration & Testing Facility in Lucknow commenced indigenous missile manufacturing, strengthening domestic defence self-reliance.",
+      "source": "PIB / Ministry of Defence",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "2026 Milestone",
+      "title": "10th India Mobile Congress 2026 Held at Yashobhoomi, New Delhi Spotlighting 6G & BharatNet",
+      "summary": "Asia's largest digital technology forum, the 10th India Mobile Congress (IMC 2026) at Yashobhoomi, showcased indigenous 5G/6G standards, satellite-telecom convergence, and AI-enabled cybersecurity.",
+      "source": "PIB / Dept. of Telecommunications",
+      "source_url": "https://www.pib.gov.in/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "2026 Milestone",
+      "title": "Indian Parliamentary Delegation Attends 153rd Inter-Parliamentary Union (IPU) Assembly in Tanzania",
+      "summary": "An Indian parliamentary delegation participated in the 153rd Inter-Parliamentary Union (IPU) Assembly in Tanzania, advancing Global South consensus on democratic governance and climate resilience.",
+      "source": "Lok Sabha Secretariat / PIB",
       "source_url": "https://www.pib.gov.in/"
     }
   ]

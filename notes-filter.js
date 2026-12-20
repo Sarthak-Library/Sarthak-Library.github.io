@@ -27,7 +27,7 @@
     });
     if (cntEl) {
       var lbl = t === "all" ? "all tiers" : (t === "1" ? "Tier I · High-Grade" : t === "2" ? "Tier II · Medium Speed" : "Tier III · State & Foundation");
-      cntEl.textContent = "Showing " + fVis + " standalone full-tier textbook PDF" + (fVis === 1 ? "" : "s") + " & " + eVis + " exam strategy PDF" + (eVis === 1 ? "" : "s") + " for " + lbl + ".";
+      cntEl.textContent = "Showing " + fVis + " revision handbook PDF" + (fVis === 1 ? "" : "s") + " & " + eVis + " past-paper strategy PDF" + (eVis === 1 ? "" : "s") + " for " + lbl + ".";
     }
   }
 
