@@ -3823,3 +3823,148 @@ html[data-theme=dark] .note-card[data-tier="1"] { border-top-color: #E8BA54; }
   .ca-controls, .ca-quiz-box, .wa, .fab, nav, footer { display: none !important; }
   .ca-list, .ca-ev-grid { grid-template-columns: 1fr !important; }
 }
+/* ==========================================================================
+   Sarthak Library — v22 Fix [hidden] Specificity + Subject Books + Newsroom
+   ========================================================================== */
+
+[hidden],
+.note-card[hidden],
+.subj-card[hidden],
+.exam-card[hidden],
+.tier-box[hidden],
+.post-card[hidden],
+.ca-card[hidden] {
+  display: none !important;
+}
+
+.depth-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 18px;
+  border-radius: var(--r-card);
+  background: var(--card);
+  border: 1px solid var(--line);
+  margin: 0 0 8px;
+  box-shadow: var(--shadow-card);
+}
+.depth-bar small {
+  font: 700 10.5px var(--ui);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--mut2);
+  margin-right: 4px;
+}
+.depth-bar button {
+  min-height: 34px;
+  padding: 0 13px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--line2);
+  background: var(--bg);
+  color: var(--mut);
+  font: 500 12.5px var(--ui);
+  cursor: pointer;
+  transition: all 0.16s;
+}
+.depth-bar button:hover { border-color: var(--acc); color: var(--fg); }
+.depth-bar button[aria-pressed=true] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--on-ink);
+  font-weight: 600;
+}
+.subj-ch {
+  padding: 0 0 28px;
+  margin: 0 0 28px;
+  border-bottom: 1px solid var(--hair);
+}
+.subj-ch:last-child { border-bottom: 0; margin-bottom: 0; }
+.ch-pill {
+  display: inline-block;
+  padding: 3px 11px;
+  border-radius: var(--r-pill);
+  background: var(--ink);
+  color: var(--on-ink);
+  font: 700 11px var(--ui);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.subj-ch h2 {
+  margin: 0 0 10px !important;
+  font-size: clamp(1.4rem, 1.1rem + 0.9vw, 1.85rem);
+}
+.ch-intro {
+  color: var(--mut);
+  font-style: italic;
+  margin: 0 0 16px;
+}
+.ch-list {
+  margin: 14px 0 16px;
+  padding-left: 20px;
+}
+.ch-list li {
+  margin-bottom: 10px;
+  line-height: 1.72;
+}
+.tb-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+.tier-box {
+  padding: 13px 16px;
+  border-radius: 0 12px 12px 0;
+  border: 1px solid var(--line);
+  border-left-width: 4px;
+}
+.tier-box p { margin: 4px 0 0; font-size: var(--fs-sm); line-height: 1.62; }
+.tb-badge {
+  display: inline-block;
+  font: 700 10.5px var(--ui);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.tier-box.tb-1 {
+  background: linear-gradient(150deg, #0D2240, #071426 70%);
+  border-color: rgba(232, 186, 84, 0.36);
+  border-left-color: #E8BA54;
+  color: #F8F5EC;
+}
+.tier-box.tb-1 .tb-badge { color: #E8BA54; }
+.tier-box.tb-1 p { color: rgba(242, 236, 222, 0.88); }
+.tier-box.tb-2 {
+  background: color-mix(in srgb, var(--acc) 8%, var(--card));
+  border-left-color: var(--acc);
+}
+.tier-box.tb-2 .tb-badge { color: var(--acc); }
+.tier-box.tb-3 {
+  background: var(--bg-alt);
+  border-left-color: var(--mut);
+}
+.tier-box.tb-3 .tb-badge { color: var(--fg); }
+
+.ca-sec-blk { padding: 16px 0 10px; }
+.ca-sec-hd h2 {
+  font-size: clamp(1.35rem, 1.1rem + 0.7vw, 1.75rem);
+  margin: 0 0 14px;
+}
+.ca-sec-hd h2 small { font: 500 0.62em var(--ui); color: var(--mut2); }
+.ca-src-row {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--hair);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.ca-src-link {
+  font: 600 12px var(--ui);
+  color: var(--acc);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--acc) 45%, transparent);
+  text-underline-offset: 3px;
+}
+.ca-src-link:hover { color: var(--fg); text-decoration-color: var(--fg); }

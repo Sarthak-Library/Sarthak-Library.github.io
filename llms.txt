@@ -78,4 +78,15 @@
 
 ## Exam-Calibrated Study Notes, Strategy PDFs & Daily Current Affairs
 - [Exam Notes & Strategy PDFs Hub](https://sarthak-library.github.io/exam-notes.html): 15 exam-calibrated study note blueprints and downloadable A4 strategy PDFs split across Tier I (UPSC/PCS, NDA/CDS, GATE, JEE, NEET, CAT, UGC NET), Tier II (SSC, Banking, RRB NTPC/Group D, CLAT, CUET), and Tier III (UPSSSC PET/UP State, UP Police/Agniveer, CTET/UPTET).
-- [Daily Current Affairs](https://sarthak-library.github.io/daily-current-affairs.html): Ephemeral daily exam-tagged current affairs briefing covering yesterday and today (IST) with a 5-question quiz, auto-refreshed daily with no stored archive.
+- [Daily Current Affairs](https://sarthak-library.github.io/daily-current-affairs.html): Ephemeral daily World & India current affairs covering National, International, Tech & Space, Sports, Awards, Military Exercises and Other Important news with verified sources, auto-refreshed daily with zero archive.
+
+## Complete Multi-Chapter Subject Note Books (Web + Printable A4 PDF)
+- [Complete NCERT Science (Classes 6–10)](https://sarthak-library.github.io/subject-ncert-science.html) — Physics, Chemistry & Biology — 6 Complete Chapters (PDF: https://sarthak-library.github.io/pdfs/subject-ncert-science.pdf)
+- [Complete Indian Polity & Constitution](https://sarthak-library.github.io/subject-polity.html) — Constitution, Governance & Judiciary — 6 Complete Chapters (PDF: https://sarthak-library.github.io/pdfs/subject-polity.pdf)
+- [Complete Modern Indian History (1707–1947)](https://sarthak-library.github.io/subject-modern-history.html) — From European Advent to Independence — 6 Complete Chapters (PDF: https://sarthak-library.github.io/pdfs/subject-modern-history.pdf)
+- [Complete Indian & Physical Geography](https://sarthak-library.github.io/subject-geography.html) — NCERT XI Physical + Indian Geography — 6 Complete Chapters (PDF: https://sarthak-library.github.io/pdfs/subject-geography.pdf)
+- [Complete Indian Economy & Banking](https://sarthak-library.github.io/subject-economy.html) — Macroeconomics, RBI, Budget, GST & BoP — 6 Complete Chapters (PDF: https://sarthak-library.github.io/pdfs/subject-economy.pdf)
+- [Complete Quantitative Aptitude & Maths](https://sarthak-library.github.io/subject-quant.html) — Arithmetic, Algebra, Geometry, Trig & Mensuration — 6 Chapters (PDF: https://sarthak-library.github.io/pdfs/subject-quant.pdf)
+- [Complete English Grammar & Comprehension](https://sarthak-library.github.io/subject-english-grammar.html) — Grammar Rules, Voice, Narration, Vocab & RC — 6 Chapters (PDF: https://sarthak-library.github.io/pdfs/subject-english-grammar.pdf)
+- [Complete General Hindi (सामान्य हिंदी)](https://sarthak-library.github.io/subject-general-hindi.html) — व्याकरण, संधि, समास, शब्दावली एवं साहित्य — 6 Complete Chapters (PDF: https://sarthak-library.github.io/pdfs/subject-general-hindi.pdf)
+- [Complete Uttar Pradesh Special GK (UP विशेष)](https://sarthak-library.github.io/subject-up-special-gk.html) — Geography, History, Culture, ODOP, Census & Wildlife — 6 Chapters (PDF: https://sarthak-library.github.io/pdfs/subject-up-special-gk.pdf)
