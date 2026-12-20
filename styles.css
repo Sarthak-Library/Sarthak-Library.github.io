@@ -4131,3 +4131,162 @@ html[data-theme=dark] .note-card[data-tier="1"] { border-top-color: #E8BA54; }
 footer {
   padding-bottom: 72px;
 }
+/* ==========================================================================
+   Sarthak Library — v30 Breathing Room, Airy Navbar & Mobile Table Fix
+   ========================================================================== */
+
+/* 1. Airy, De-Congested Top Navigation Bar */
+nav .w {
+  height: 70px;
+  gap: 20px;
+  max-width: 1240px;
+}
+nav .logo {
+  flex: none;
+  gap: 10px;
+}
+nav ul {
+  gap: 4px;
+  align-items: center;
+}
+nav ul a {
+  padding: 8px 12px;
+  font-size: 13.75px;
+  white-space: nowrap;
+}
+nav .tools {
+  gap: 8px;
+  flex: none;
+}
+nav .tools .btn.sm {
+  padding: 0 16px;
+  min-height: 38px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+/* Switch gracefully to mobile drawer before 7 links ever feel crowded */
+@media (max-width: 1040px) {
+  nav ul { display: none !important; }
+  nav .hamb { display: inline-flex !important; }
+}
+
+/* 2. Generous Vertical Section Rhythm & Editorial Breathing Room */
+section {
+  padding: clamp(56px, 6vw, 80px) 0;
+}
+.hero {
+  padding: clamp(56px, 6.5vw, 88px) 0 clamp(52px, 5.5vw, 76px);
+}
+.hero-g {
+  gap: clamp(32px, 4.5vw, 60px);
+}
+.lede {
+  max-width: 62ch;
+  line-height: 1.72;
+}
+.stats {
+  gap: 24px 36px;
+  margin-top: 28px;
+}
+
+/* 3. Un-Cramp Card Grids & Internal Card Padding */
+.xg {
+  gap: 20px;
+  margin-top: 26px;
+}
+.xc {
+  padding: 24px;
+}
+.xc p {
+  line-height: 1.64;
+}
+.gal {
+  gap: 22px;
+  margin-top: 26px;
+}
+.gal figcaption {
+  padding: 14px 16px;
+  line-height: 1.5;
+}
+.flagship-grid {
+  gap: 24px;
+  margin-top: 22px;
+}
+.flagship-card {
+  padding: 26px;
+  gap: 14px;
+}
+.flagship-card p {
+  line-height: 1.65;
+  margin: 0 0 6px;
+}
+.tier-dl-stack {
+  gap: 11px;
+  margin-top: 8px;
+}
+.tier-dl-row {
+  padding: 13px 16px;
+}
+.notes-grid {
+  gap: 22px;
+  margin-top: 24px;
+}
+.note-card {
+  padding: 24px;
+}
+.ca-list {
+  gap: 20px;
+}
+.ca-card {
+  padding: 22px 24px;
+  gap: 10px;
+}
+.ca-card p {
+  line-height: 1.64;
+}
+.ca-sec-blk {
+  padding: 26px 0 16px;
+}
+.ca-sec-blk + .ca-sec-blk {
+  border-top: 1px solid var(--hair);
+}
+.tips-filter,
+.ca-filter-row {
+  gap: 10px;
+}
+.tips-filter button,
+.ca-filter-row button {
+  padding: 0 15px;
+  min-height: 38px;
+}
+.qg-acc {
+  gap: 16px;
+  margin-top: 26px;
+}
+.cn {
+  padding: clamp(28px, 4vw, 44px);
+}
+
+/* 4. CRITICAL FIX: Never hide the 5th 'Book this plan' column in .pt2 on mobile! */
+.tw {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.pt2 thead th:nth-child(5),
+.pt2 tbody td:nth-child(5) {
+  display: table-cell !important;
+}
+.pt2 td:last-child,
+.pt2 th:last-child {
+  white-space: nowrap;
+}
+
+/* 5. Clean Student-Friendly Note Callout on Plans Page */
+.note {
+  padding: 16px 20px;
+  border-radius: 12px;
+  border-left: 4px solid var(--acc);
+  background: var(--bg-alt);
+  line-height: 1.62;
+  max-width: 64ch;
+}

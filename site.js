@@ -144,7 +144,10 @@
     cBtn.id = "cmdBtn";
     cBtn.className = "cmd-trig";
     cBtn.setAttribute("aria-label", "Quick search tools, guides and pages");
-    cBtn.innerHTML = '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span><kbd>' + (isMac ? "⌘K" : "Ctrl K") + '</kbd>';
+    cBtn.className = "icon-btn";
+    cBtn.setAttribute("aria-label", "Search library (" + (isMac ? "⌘K" : "Ctrl+K") + ")");
+    cBtn.setAttribute("title", "Search (" + (isMac ? "⌘K" : "Ctrl+K") + ")");
+    cBtn.innerHTML = '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>';
     toolsEl.insertBefore(cBtn, tg || toolsEl.firstChild);
 
     var ITEMS = [
@@ -155,7 +158,7 @@
       { g: "Quick Actions", t: "Copy Phone (+91 94508 60232)", k: "call phone number mobile contact", act: function () { copyText("+91 94508 60232", "Phone number copied"); } },
       { g: "Quick Actions", t: "Copy Library Address", k: "location map gangapuram loharon chauraha", act: function () { copyText("355, Moh. Gangapuram Colony, Tilhar Zai, Near Malik Montessori School, Loharon Wala Chauraha, Shahjahanpur, UP 242001", "Library address copied"); } },
       { g: "Study Hub", t: "Today’s Daily Current Affairs (70 Verified Items)", k: "news national international tech space sports awards military exercises", u: "/daily-current-affairs.html" },
-      { g: "Study Hub", t: "Tiered Textbook PDF Vault (Tier I, II, III)", k: "notes pdf textbooks static gk polity science history geography quant", u: "/exam-notes.html" },
+      { g: "Study Hub", t: "Subject Textbooks & Strategy PDFs (45 PDFs)", k: "notes pdf textbooks static gk polity science history geography quant", u: "/exam-notes.html" },
       { g: "Tiered Textbook PDFs", t: "Static GK Textbook — Tier I (UPSC/CDS PDF)", k: "static gk awards unesco parks exercises tier 1 pdf", u: "/pdfs/static-gk-tier1.pdf" },
       { g: "Tiered Textbook PDFs", t: "Static GK Textbook — Tier II (SSC/Bank/RRB PDF)", k: "static gk awards orgs railways ports tier 2 pdf", u: "/pdfs/static-gk-tier2.pdf" },
       { g: "Tiered Textbook PDFs", t: "Static GK Textbook — Tier III (State/Police PDF)", k: "static gk awards dances parks days tier 3 pdf", u: "/pdfs/static-gk-tier3.pdf" },
@@ -503,7 +506,7 @@
         var b = c.querySelector(".btn");
         if (b) {
           b.classList.toggle("ghost", !on);
-          b.textContent = on ? "Selected · Book below ↓" : "Choose " + c.getAttribute("data-dur") + " mo";
+          var dNum = c.getAttribute("data-dur"); b.textContent = on ? "Selected" : "Select " + dNum + (dNum === "1" ? " month" : " months");
         }
       });
     }

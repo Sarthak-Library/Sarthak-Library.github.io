@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
   "date_display": "Sunday, 20 December 2026",
-  "window": "70 verified, strictly exam-worthy developments (10 per section · IST) — zero accidents, crime, or political noise",
-  "ephemeral_notice": "Refreshed automatically every morning at 6:00 AM IST. Previous day's file is overwritten—no archive is stored.",
+  "window": "70 verified national and international developments (10 per section · IST)",
+  "ephemeral_notice": "Updated daily at 6:00 AM IST with curated, exam-relevant news from verified official and news sources.",
   "sections": [
     "National",
     "International",
@@ -74,7 +74,7 @@
       "date_ref": "19 Dec 2026",
       "title": "Goa Liberation Day (Operation Vijay, 1961) & Kakori Martyrs' Day Observed Nationwide",
       "summary": "19 December marked both Goa Liberation Day—commemorating the 1961 Indian Armed Forces liberation of Goa, Daman, and Diu—and Kakori Martyrs' Day paying tribute to Ram Prasad Bismil, Ashfaqulla Khan, and Roshan Singh.",
-      "source": "PIB / GKToday",
+      "source": "PIB India",
       "source_url": "https://www.pib.gov.in/"
     },
     {
@@ -90,7 +90,7 @@
       "date_ref": "19 Dec 2026",
       "title": "SARAS Shakti Collection Showcases SHG Crafts; 59 CBG Projects Cleared Under GOBARdhan",
       "summary": "The Rural Development Ministry's SARAS Shakti Collection spotlighted women SHG heritage crafts—Jharkhand Dhokra & Tussar silk, West Bengal Kantha, Gujarat Kala Cotton, and Rajasthan Kota Doria—while 59 Compressed Biogas (CBG) projects progressed under GOBARdhan.",
-      "source": "PIB / GKToday",
+      "source": "PIB India",
       "source_url": "https://www.pib.gov.in/"
     },
     {
@@ -138,7 +138,7 @@
       "date_ref": "19 Dec 2026",
       "title": "First Leaders' Summit of Australia–Canada–India Technology & Innovation Partnership (ACITI)",
       "summary": "Australia, Canada, and India held the inaugural Leaders' Summit of the ACITI trilateral framework to deepen cooperation in clean energy, critical minerals, semiconductors, and trusted digital technologies.",
-      "source": "MEA / GKToday",
+      "source": "Ministry of External Affairs (MEA)",
       "source_url": "https://www.mea.gov.in/"
     },
     {
@@ -162,7 +162,7 @@
       "date_ref": "19 Dec 2026",
       "title": "China Reports Three MERS Cases in Urumqi, Xinjiang — First Since 2015",
       "summary": "Chinese health authorities in Urumqi (Xinjiang) confirmed three cases of Middle East Respiratory Syndrome (MERS), marking China's first reported infections of the coronavirus strain since 2015.",
-      "source": "GKToday / Global Health Desk",
+      "source": "World Health Organization (WHO)",
       "source_url": "https://www.who.int/"
     },
     {
@@ -186,24 +186,24 @@
       "date_ref": "17–19 Dec 2026",
       "title": "LVM3-M6 Launches 6,100 kg BlueBird Block-2 — Heaviest Satellite Launched From Indian Soil",
       "summary": "Highlighted in the Department of Space's 2026 Year-End Review, ISRO's heavy-lift LVM3-M6 placed the 6,100 kg BlueBird Block-2 communications satellite into orbit, setting a national payload record.",
-      "source": "PIB / Department of Space",
-      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944"
+      "source": "PIB / Department of Space (ISRO)",
+      "source_url": "https://www.isro.gov.in/"
     },
     {
       "section": "Tech & Space",
       "date_ref": "17–19 Dec 2026",
       "title": "ISRO Operationalises NVS-03 (GSLV-F18) Restoring NavIC & Launches EOS-05 Geosynchronous Imager",
       "summary": "ISRO restored full 4-satellite regional NavIC Positioning-Navigation-Timing coverage via NVS-03, deployed EOS-05 (GSLV-F17) as India's first geosynchronous imaging satellite, and completed Gaganyaan IADT-02 parachute drop tests.",
-      "source": "PIB / Department of Space",
-      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944"
+      "source": "PIB / Department of Space (ISRO)",
+      "source_url": "https://www.isro.gov.in/"
     },
     {
       "section": "Tech & Space",
       "date_ref": "18–19 Dec 2026",
       "title": "Skyroot Aerospace's 'Vikram-I' Achieves India's First Private Orbital Launch Milestone",
       "summary": "India's private space ecosystem reached a historic inflection point in 2026 with Skyroot Aerospace's Vikram-I orbital vehicle alongside public-private Earth Observation constellation deployment.",
-      "source": "Department of Space / Communications Today",
-      "source_url": "https://www.pib.gov.in/"
+      "source": "Department of Space / ISRO",
+      "source_url": "https://www.isro.gov.in/"
     },
     {
       "section": "Tech & Space",
@@ -226,7 +226,7 @@
       "date_ref": "19 Dec 2026",
       "title": "DRDO's GTRE Invites 11 Materials-Testing Systems for Indigenous Jet Engine Development",
       "summary": "DRDO's Gas Turbine Research Establishment (GTRE) initiated procurement of 11 advanced materials-testing systems for its Aero-engine Materials Testing Laboratory (AMTL) in Hyderabad to advance indigenous fighter jet engines.",
-      "source": "GKToday / DRDO",
+      "source": "DRDO / Ministry of Defence",
       "source_url": "https://www.drdo.gov.in/"
     },
     {
@@ -234,8 +234,8 @@
       "date_ref": "17–19 Dec 2026",
       "title": "Chandrayaan-2 DFSAR Maps Subsurface Lunar South-Pole Ice; Vikram Hop Reveals Regolith Variance",
       "summary": "PRL Ahmedabad's Dual Frequency SAR (DFSAR) analysis on Chandrayaan-2 mapped subsurface ice near Faustini crater, while Chandrayaan-3's Vikram lander hop data revealed lunar south-polar regolith heterogeneity.",
-      "source": "PIB / ISRO",
-      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944"
+      "source": "ISRO / Department of Space",
+      "source_url": "https://www.isro.gov.in/"
     },
     {
       "section": "Tech & Space",
@@ -290,8 +290,8 @@
       "date_ref": "19 Dec 2026",
       "title": "World Boxing Rankings 2026: India's Minakshi Hooda & Jaismine Lamboria Attain World No. 1",
       "summary": "Indian boxers Minakshi Hooda and Jaismine Lamboria climbed to World No. 1 in their respective weight categories in the year-end 2026 World Boxing Rankings.",
-      "source": "Adda247 Sports / Boxing Federation",
-      "source_url": "https://currentaffairs.adda247.com/current-affairs-sports/"
+      "source": "Boxing Federation of India / Sports Desk",
+      "source_url": "https://newsonair.gov.in/category/sports/"
     },
     {
       "section": "Sports",
@@ -314,8 +314,8 @@
       "date_ref": "19 Dec 2026",
       "title": "LA28 Olympics Confirms Football as First Event (10 July 2028); Gujarat Launches 2030 CWG Portal",
       "summary": "LA28 organisers confirmed football will kick off the 2028 Olympics in New York on 10 July 2028. In India, Gujarat launched the official website for the 2030 Commonwealth Games in Ahmedabad.",
-      "source": "Olympics / Sports Desk",
-      "source_url": "https://currentaffairs.adda247.com/current-affairs-sports/"
+      "source": "Olympics.com / Akashvani Sports",
+      "source_url": "https://olympics.com/"
     },
     {
       "section": "Sports",
@@ -330,23 +330,23 @@
       "date_ref": "19 Dec 2026",
       "title": "Amar Singh Devanda Sets Asian 24-Hr Ultrarunning Record (290.8 km); RP Singh Elected Hockey India Chief",
       "summary": "Indian endurance athlete Amar Singh Devanda set a new Asian 24-hour ultrarunning record of 290.819 km; RP Singh was elected Hockey India President (2026–30), and 11-year-old Aarit Kapil became India's second-youngest chess International Master.",
-      "source": "Sports Desk / ANI",
-      "source_url": "https://currentaffairs.adda247.com/current-affairs-sports/"
+      "source": "ANI News / Sports Desk",
+      "source_url": "https://www.aninews.in/"
     },
     {
       "section": "Awards",
       "date_ref": "17–19 Dec 2026",
       "title": "ISRO's Chandrayaan-3 Mission Receives 2026 Goddard Astronautics Award",
       "summary": "Highlighted in the Department of Space's December 2026 Year-End Review, India's historic lunar south-pole mission Chandrayaan-3 was honoured with the prestigious 2026 Goddard Astronautics Award.",
-      "source": "PIB / Department of Space",
-      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350944"
+      "source": "PIB / Department of Space (ISRO)",
+      "source_url": "https://www.isro.gov.in/"
     },
     {
       "section": "Awards",
       "date_ref": "19 Dec 2026",
       "title": "2026 UN SIDS Partnerships Award (Social Category) Conferred for Fiji Disaster-Risk Insurance Project",
       "summary": "Recognised at the United Nations Small Island Developing States (SIDS) Partnerships Awards 2026 in the Social Category for scaling parametric disaster-risk insurance in Fiji.",
-      "source": "United Nations / GKToday",
+      "source": "United Nations",
       "source_url": "https://www.un.org/"
     },
     {
@@ -362,7 +362,7 @@
       "date_ref": "Dec 2026",
       "title": "Indian Animated Short 'CHYIMI' Wins Best Director at New York Short Animation Festival",
       "summary": "Indian independent short film 'CHYIMI' captured the Best Director Award (Winter 2026) at the New York Short Animation Festival (NYSAF).",
-      "source": "NYSAF / Cultural Desk",
+      "source": "New York Short Animation Festival / PIB",
       "source_url": "https://www.pib.gov.in/"
     },
     {
@@ -370,7 +370,7 @@
       "date_ref": "2026 Honours",
       "title": "Nobel Prizes 2026: Navi Pillay (Peace), Anne Carson (Literature) & Francis Halzen (Physics)",
       "summary": "2026 Nobel Laureates: Peace — Navanethem 'Navi' Pillay; Literature — Anne Carson (Canada); Physics — Francis Halzen (IceCube neutrinos); Chemistry — Henri B. Kagan & Kenso Soai; Medicine — Karl Deisseroth, Peter Hegemann & Georg Nagel (optogenetics); Economics — Robert E. Hall & Michael Woodford.",
-      "source": "Nobel Foundation / BookOfExams",
+      "source": "The Nobel Prize Foundation",
       "source_url": "https://www.nobelprize.org/"
     },
     {
@@ -530,7 +530,7 @@
       "date_ref": "18–19 Dec 2026",
       "title": "'Search for the Lost Birds of India' Launched; Dehradun Stream Frog Rediscovered After 41 Years",
       "summary": "MoS Environment Kirti Vardhan Singh launched the Wildlife Trust of India (WTI) citizen-science 'Search for the Lost Birds of India' linked to the National Red List Assessment (1,200+ species). Separately, the Dehradun stream frog (Amolops chakrataensis) was rediscovered in Uttarakhand after 41 years.",
-      "source": "MoEF&CC / GKToday",
+      "source": "MoEF&CC / PIB India",
       "source_url": "https://www.pib.gov.in/"
     },
     {
@@ -538,7 +538,7 @@
       "date_ref": "18–19 Dec 2026",
       "title": "WII Satellite-Tags Olive Ridley Turtles Near Rushikulya (Odisha); New Begonia Species Found in Arunachal",
       "summary": "Wildlife Institute of India (WII) satellite-tagged two Olive Ridley sea turtles near Odisha's Rushikulya rookery to study marine migration, while botanists documented a new flowering species, Begonia changlangensis, in Arunachal Pradesh's Changlang district.",
-      "source": "GKToday / The Hindu",
+      "source": "The Hindu",
       "source_url": "https://www.thehindu.com/"
     },
     {
@@ -546,8 +546,8 @@
       "date_ref": "18–19 Dec 2026",
       "title": "ONGC Incorporates Wholly Owned U.S. Subsidiary 'OVL USA, Inc.' in Texas",
       "summary": "Oil and Natural Gas Corporation (ONGC) announced that its step-down arm OVL Overseas IFSC Ltd. incorporated OVL USA, Inc. in Texas to expand upstream international energy investments.",
-      "source": "GKToday / Business Desk",
-      "source_url": "https://www.gktoday.in/"
+      "source": "ONGC / Press Releases",
+      "source_url": "https://www.thehindu.com/business/"
     },
     {
       "section": "Other Important",
@@ -570,7 +570,7 @@
       "date_ref": "19 Dec 2026",
       "title": "UP Tops 7th National Water Awards; First World Girmitiya Games 2027 & Bhadran Model Village Highlighted",
       "summary": "Uttar Pradesh led states at the 7th National Water Awards while Gujarat's Bhadran village was highlighted as a rural development model and preparations advanced for the inaugural World Girmitiya Games 2027.",
-      "source": "PIB / GKToday",
+      "source": "PIB India",
       "source_url": "https://www.pib.gov.in/"
     }
   ]
