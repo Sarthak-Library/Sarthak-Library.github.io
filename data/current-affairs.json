@@ -1,7 +1,7 @@
 {
-  "date": "2027-01-01",
-  "date_display": "Friday, 01 January 2027",
-  "window": "Strictly exam-worthy developments from 31 December–01 January 2027 (IST) — zero accidents, crime, or political noise",
+  "date": "2027-01-02",
+  "date_display": "Saturday, 02 January 2027",
+  "window": "Strictly exam-worthy developments from 01 January–02 January 2027 (IST) — zero accidents, crime, or political noise",
   "ephemeral_notice": "Refreshed automatically every morning at 6:00 AM IST. Yesterday's briefing is deleted and replaced—no archive is stored.",
   "sections": [
     "National",
@@ -15,123 +15,235 @@
   "items": [
     {
       "section": "National",
-      "date_ref": "01 Jan 2027",
-      "title": "Why is the government seeking citizens’ inputs on online safety? | Explained",
-      "summary": "The paper seeks wider deliberation on whether to have a dedicated statutory framework given the rapid evolution of online harms arising from both the conduct of individual offenders and the design of digital services",
+      "date_ref": "02 Jan 2027",
+      "title": "Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K",
+      "summary": "Search and rescue operations are being scaled up at three locations where 10 people remain missing: GG Sheikh (8), Abdullun (1) and Kuthrinthal (1). Inducting the NDRF team into GG Sheikh remains a key priority, the release noted",
       "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/sci-tech/technology/why-is-the-government-seeking-citizens-inputs-on-online-safety-explained/article71879375.ece"
+      "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/army-intensifies-rescue-operations-in-avalanche-hit-gurez-valley-in-jk/article71882716.ece"
+    },
+    {
+      "section": "National",
+      "date_ref": "02 Jan 2027",
+      "title": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+      "summary": "Air India Express, which has significant operations to Gulf countries, said in a post on X that some of its flights to and from the region may be delayed, rerouted or cancelled",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece"
+    },
+    {
+      "section": "National",
+      "date_ref": "02 Jan 2027",
+      "title": "Arunachal Pradesh: ED attaches nearly ₹37-crore assets in fisheries department fund scam",
+      "summary": "The attachment has been made by the ED’s Itanagar sub-zonal office under the Prevention of Money Laundering Act (PMLA), 2002",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-pradesh-ed-attaches-nearly-37-crore-assets-in-fisheries-department-fund-scam/article71882727.ece"
+    },
+    {
+      "section": "National",
+      "date_ref": "02 Jan 2027",
+      "title": "What are the mitigation plans for drought-hit States? | Explained",
+      "summary": "According to the National Crisis Management Plan for Drought, prepared by the Ministry in 2026, the primary responsibility of managing drought is that of the State Governments",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/national/what-are-the-mitigation-plans-for-drought-hit-states-explained/article71882667.ece"
+    },
+    {
+      "section": "National",
+      "date_ref": "02 Jan 2027",
+      "title": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
+      "summary": "What does a Geographical Indication protect? What are the major changes proposed to the 1999 Act? Why does the Bill matter to the India–EU GI negotiations? How will India recognise and protect European GIs? How can Indian GIs get protection in European...",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece"
+    },
+    {
+      "section": "National",
+      "date_ref": "02 Jan 2027",
+      "title": "Rural employment guarantee raised from 125 to 175 days amid drought in Kodagu district of Karnataka",
+      "summary": "Under the VB-G RAM G scheme, 375 types of work could be undertaken. Demand boxes had been placed at gram panchayat offices through which rural workers could submit requests for employment",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/rural-employment-guarantee-raised-from-125-to-175-days-amid-drought-in-kodagu-district-of-karnataka/article71881142.ece"
+    },
+    {
+      "section": "National",
+      "date_ref": "02 Jan 2027",
+      "title": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
+      "summary": "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases, says Atul Singh",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece"
+    },
+    {
+      "section": "National",
+      "date_ref": "02 Jan 2027",
+      "title": "Karnataka gets new Chief Justice",
+      "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece"
+    },
+    {
+      "section": "National",
+      "date_ref": "02 Jan 2027",
+      "title": "Telangana High Court sets norms for AI usage in administration",
+      "summary": "Justice N.V. Shravan Kumar makes it clear that permitting AI to digitally sign or issue official proceedings on behalf of a competent authority and without independent verification and application of mind cannot be permitted; lays down protocols to be...",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece"
     },
     {
       "section": "National",
       "date_ref": "01 Jan 2027",
-      "title": "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
-      "summary": "At least 26 others are reported missing; avalanche warnings have been issued for 12 J&K districts",
+      "title": "Gurez avalanche toll touches 72; rescue operations stepped up",
+      "summary": "Call from a villager who hiked past hamlets to access mobile network alerted government; network connectivity in Tulail restored as IAF sets up helipads to shift survivors; 120 civilians evacuated",
       "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
+      "source_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/avalanche-in-gurez-rescue-operations-gund-gul-sheikh-village-january-1-2027/article71879022.ece"
     },
     {
       "section": "National",
       "date_ref": "01 Jan 2027",
-      "title": "Tamil Nadu govt. model schools in 10 districts to be upgraded as Perunthalaivar Kamarajar School of Excellence",
-      "summary": "This is to be done in the first phase of the scheme; government has given administrative sanction for ₹555 crore",
+      "title": "Row over Trinamool Congress’ foundation day, rival factions observe celebration at different venues",
+      "summary": "The police administration did not allow Mamata loyalist and Beleghata MLA Kunal Ghosh to hold an event on the foundation day at Rammohan Hall in the city. The MLA approached the Calcutta High Court, which allowed the MLA to hold the event the next day",
       "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-model-schools-in-10-districts-to-be-upgraded-as-perunthalaivar-kamarajar-school-of-excellence/article71879285.ece"
+      "source_url": "https://www.thehindu.com/news/national/west-bengal/row-over-trinamool-congress-foundation-day-rival-factions-observe-celebration-at-different-venues/article71881085.ece"
+    },
+    {
+      "section": "National",
+      "date_ref": "02 Jan 2027",
+      "title": "Govt notifies simplified regulatory framework to enhance ‘ease of doing business’ in TV, radio-broadcasting sector",
+      "summary": "Verified national development reported by Indian Express India.",
+      "source": "Indian Express India",
+      "source_url": "https://indianexpress.com/article/india/govt-notifies-simplified-regulatory-framework-to-enhance-ease-of-doing-business-in-tv-radio-broadcasting-sector-11030059/"
     },
     {
       "section": "National",
       "date_ref": "01 Jan 2027",
-      "title": "Nishant Kumar doing well as Bihar Health Minister, will lead party in future: JDU chief Sanjay Jha",
-      "summary": "The newly appointed JD(U) chief, however, added that the party will hold discussions and subsequently “things will move forward accordingly” in regard to the timing of his elevation and role",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/bihar/nishant-kumar-doing-well-as-bihar-health-minister-will-lead-party-in-future-jdu-chief-sanjay-jha/article71879297.ece"
+      "title": "RBI to upgrade Rs 10, Rs 20 and Rs 100 notes with new security, durability features",
+      "summary": "Verified national development reported by Indian Express India.",
+      "source": "Indian Express India",
+      "source_url": "https://indianexpress.com/article/india/rbi-new-features-rs-10-rs-20-rs-100-notes-11029921/"
     },
     {
       "section": "National",
       "date_ref": "01 Jan 2027",
-      "title": "Indian Presidential election to Assembly polls: Major upcoming events in 2027",
-      "summary": "Major national and global events in 2027: While India will witness Presidential election and Assembly polls in seven States, United Nations will see a new Secretary-General at its helm next year",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/major-upcoming-events-in-2027-indian-presidential-election-state-assembly-census/article71803819.ece"
+      "title": "Railways to launch 24 Amrit Bharat Express trains this year, approves Delhi-Howrah service",
+      "summary": "Verified national development reported by Indian Express India.",
+      "source": "Indian Express India",
+      "source_url": "https://indianexpress.com/article/india/railways-24-amrit-bharat-express-trains-2027-delhi-howrah-11029561/"
     },
     {
       "section": "National",
       "date_ref": "01 Jan 2027",
-      "title": "Review | ‘The Lost Snow Leopard’ will make you fall in love with the Himalayan landscape",
-      "summary": "This mixed-media picture book tells a story of conservation in Jammu and Kashmir",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/books/books-reviews/the-lost-snow-leopard-picture-book-kashmir-munib-khanyari/article71864796.ece"
+      "title": "2026 hottest year for India since 1901, breaks 2024 record: IMD",
+      "summary": "Verified national development reported by Indian Express India.",
+      "source": "Indian Express India",
+      "source_url": "https://indianexpress.com/article/india/india-hottest-year-2026-imd-report-11028959/"
     },
     {
       "section": "National",
       "date_ref": "01 Jan 2027",
-      "title": "How a Keralam priest’s grassroots housing mission is expanding to Chhattisgarh",
-      "summary": "Fr. Jijo Kurian, an Idukki-based Capuchin priest, and his team founded the housing movement in the wake of August 2018 floods in Keralam",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/kerala/how-a-keralam-priests-grassroots-housing-mission-is-expanding-to-chhattisgarh/article71879197.ece"
-    },
-    {
-      "section": "National",
-      "date_ref": "01 Jan 2027",
-      "title": "Smothered by crushing traffic, Lucknow residents call for adaptive traffic signals and AI sensors",
-      "summary": "Lucknow is no longer a slow, nawabi city; it is a fast-growing capital with metro, expressways, IT hubs, and lakhs of new vehicles every year; the traffic system though, still runs on a 20-year-old model",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/uttar-pradesh/lucknow-is-no-longer-a-slow-nawabi-city-it-is-a-fast-growing-capital-with-metro-expressways-it-hubs-and-lakhs-of-new-vehicles-every-year-the-traffic-system-though-still-runs-on-a-20-year-old-model/article71873734.ece"
-    },
-    {
-      "section": "National",
-      "date_ref": "01 Jan 2027",
-      "title": "Supriya Sule seeks Centre’s intervention over Maharashtra man ‘recruited’ into Russian military",
-      "summary": "In a post on X, Ms. Sule said she had received a representation from the family of Rohit Dnyaneshwar Somvanshi, a resident of Niphad in Nashik district, who was reportedly taken to Russia for employment.",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/maharashtra/supriya-sule-seeks-centres-intervention-over-maharashtra-man-recruited-into-russian-military/article71879077.ece"
-    },
-    {
-      "section": "National",
-      "date_ref": "01 Jan 2027",
-      "title": "AAP's Chamkaur Sahib candidate quits party, calls it 'anti-Dalit'",
-      "summary": "The former Punjab Bahujan Samaj Party president had replaced AAP's sitting MLA Charanjit Singh, who afterwards joined the Shiromani Akali Dal",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/punjab/aaps-chamkaur-sahib-candidate-quits-party-calls-it-anti-dalit/article71879062.ece"
-    },
-    {
-      "section": "National",
-      "date_ref": "01 Jan 2027",
-      "title": "RBI imposes fine on Belagavi DCC Bank, cites director-related loans, real estate project",
-      "summary": "The penalty underscores the regulator’s continuing scrutiny of co-operative banks’ compliance with statutory lending norms, particularly those relating to loans to directors and exposure to the commercial real estate sector",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/karnataka/rbi-imposes-fine-on-belagavi-dcc-bank-cites-director-related-loans-real-estate-project/article71876951.ece"
-    },
-    {
-      "section": "National",
-      "date_ref": "01 Jan 2027",
-      "title": "Railways (Amendment) Act gets presidential assent",
-      "summary": "The law provides a legal framework for construction, operation, maintenance, financing, safety and dispute resolution of high-speed railway systems and punishment for damaging railway property",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/railways-amendment-act-gets-presidential-assent/article71877824.ece"
-    },
-    {
-      "section": "National",
-      "date_ref": "01 Jan 2027",
-      "title": "President gives assent to National Anti-Doping (Amendment) Bill; supply of PEDs criminalised",
-      "summary": "The Presidential assent came on Thursday (December 31, 2026), stated a Gazette notification by the central government",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/president-gives-assent-to-national-anti-doping-amendment-bill-supply-of-peds-criminalised/article71878956.ece"
-    },
-    {
-      "section": "National",
-      "date_ref": "01 Jan 2027",
-      "title": "USTR Greer lists trade deal with India among concrete wins in 2026",
-      "summary": "Prime Minister Narendra Modi and Mr. Trump announced the substantial conclusion of the interim bilateral trade agreement negotiations on the sidelines of the G20 summit in Miami on December 14",
-      "source": "The Hindu",
-      "source_url": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece"
+      "title": "No website, no bank account: NGO was a front for US couple who groomed children, cops say",
+      "summary": "Verified national development reported by Indian Express India.",
+      "source": "Indian Express India",
+      "source_url": "https://indianexpress.com/article/india/jaipur-police-us-couple-arrest-child-abuse-case-ngo-probe-11028854/"
     },
     {
       "section": "International",
-      "date_ref": "31 Dec 2026",
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+      "date_ref": "01 Jan 2027",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
       "source": "BBC World",
-      "source_url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
+      "source_url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "section": "International",
+      "date_ref": "01 Jan 2027",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "section": "International",
+      "date_ref": "02 Jan 2027",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "source": "BBC World",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "section": "International",
+      "date_ref": "02 Jan 2027",
+      "title": "Trump cites threat of chemical weapons and aerosolised fentanyl in justifying new Iran strikes",
+      "summary": "Later, the White House released a heavily redacted U.S. intelligence report that suggested Iran had enough of an unnamed chemical substance to arm a weapon within weeks",
+      "source": "The Hindu International",
+      "source_url": "https://www.thehindu.com/news/international/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes/article71882729.ece"
+    },
+    {
+      "section": "International",
+      "date_ref": "02 Jan 2027",
+      "title": "Iran missile fire forces Tel Aviv residents underground",
+      "summary": "In the centre of the city, incoming missiles forced partygoers who had been hoping to attend a rave to head below ground into a car park",
+      "source": "The Hindu International",
+      "source_url": "https://www.thehindu.com/news/international/iran-missile-fire-forces-tel-aviv-residents-underground/article71882545.ece"
+    },
+    {
+      "section": "International",
+      "date_ref": "02 Jan 2027",
+      "title": "Cuba says drones built at bombed military site were strictly for defense",
+      "summary": "U.S. President Donald Trump ‌said the strikes were meant to eliminate ‌Cuba’s “offensive ⁠drone and missile program” and ⁠that the site was building and testing attack drones",
+      "source": "The Hindu International",
+      "source_url": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece"
+    },
+    {
+      "section": "International",
+      "date_ref": "01 Jan 2027",
+      "title": "UN force begins ‘orderly’ withdrawal from Lebanon",
+      "summary": "Its withdrawal was sought by Israel and the United States, but France campaigned for an extension of some of its missions until 2027, which was approved in December by the UN Security Council",
+      "source": "The Hindu International",
+      "source_url": "https://www.thehindu.com/news/international/un-force-begins-orderly-withdrawal-from-lebanon/article71881411.ece"
+    },
+    {
+      "section": "International",
+      "date_ref": "01 Jan 2027",
+      "title": "New Year celebrations Highlights: World welcomes 2027 with hopes and reflection",
+      "summary": "The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price shocks and AI threats, as well as climate-linked disasters that brought misery for millions",
+      "source": "The Hindu International",
+      "source_url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+    },
+    {
+      "section": "International",
+      "date_ref": "01 Jan 2027",
+      "title": "Maldives has important place in India’s Neighbourhood First policy: MEA",
+      "summary": "New Delhi’s response comes a day after Maldivian President Muizzu referred to ‘a neighbour’ that ‘wants to cause us harm of every kind’",
+      "source": "The Hindu International",
+      "source_url": "https://www.thehindu.com/news/national/maldives-has-important-place-in-indias-neighbourhood-first-policy-mea/article71881170.ece"
+    },
+    {
+      "section": "International",
+      "date_ref": "01 Jan 2027",
+      "title": "EU ban on Russian LNG imports comes into effect",
+      "summary": "The EU has taken significant steps to reduce its longstanding dependence on Russian pipeline gas and sap Moscow's war chest since it invaded Ukraine in February 2022",
+      "source": "The Hindu International",
+      "source_url": "https://www.thehindu.com/news/international/eu-ban-on-russian-lng-imports-comes-into-effect/article71880752.ece"
+    },
+    {
+      "section": "International",
+      "date_ref": "01 Jan 2027",
+      "title": "Nigeria recalls UN envoy over Cuba remarks",
+      "summary": "The statement did not reference the remarks by Ambassador Jimoh Ibrahim, but Nigerian media reported he had condemned the strikes on Havana as a violation of international law",
+      "source": "The Hindu International",
+      "source_url": "https://www.thehindu.com/news/international/nigeria-recalls-un-envoy-over-cuba-remarks/article71880257.ece"
+    },
+    {
+      "section": "International",
+      "date_ref": "01 Jan 2027",
+      "title": "Iran to host regional summit as U.S. weighs new attacks",
+      "summary": "Mediators Qatar and Pakistan are expected to take part, as well as other countries involved in diplomatic efforts during the war, Iran's Foreign Ministry spokesman said;the exact date of the meeting was not specified",
+      "source": "The Hindu International",
+      "source_url": "https://www.thehindu.com/news/international/iran-to-host-regional-summit-as-us-weighs-new-attacks/article71879716.ece"
+    },
+    {
+      "section": "International",
+      "date_ref": "01 Jan 2027",
+      "title": "Did U.S. strikes on Cuba cross the line under International Law | Explained",
+      "summary": "Did the strikes violate the UN Charter? What does customary law say about force and weapons? Do regional pacts limit Washington? Did Trump need congressional approval? Can anyone hold Washington accountable?",
+      "source": "The Hindu International",
+      "source_url": "https://www.thehindu.com/news/international/did-us-strikes-on-cuba-cross-the-line-under-international-law-explained/article71879514.ece"
     },
     {
       "section": "International",
@@ -160,6 +272,14 @@
     {
       "section": "International",
       "date_ref": "01 Jan 2027",
+      "title": "USTR Greer lists trade deal with India among concrete wins in 2026",
+      "summary": "Prime Minister Narendra Modi and Mr. Trump announced the substantial conclusion of the interim bilateral trade agreement negotiations on the sidelines of the G20 summit in Miami on December 14",
+      "source": "The Hindu International",
+      "source_url": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece"
+    },
+    {
+      "section": "International",
+      "date_ref": "01 Jan 2027",
       "title": "Turkey expects U.S. to start lifting sanctions, restrictions as Russian-made S-400s removed",
       "summary": "Washington ⁠had said the Russian-made defence systems received by Ankara in 2019 ⁠posed a security risk to its F-35 jets and U.S. law still bars Turkey from rejoining Lockheed Martin’s joint jet programme or buying them as long as it possesses the system",
       "source": "The Hindu International",
@@ -167,99 +287,51 @@
     },
     {
       "section": "International",
-      "date_ref": "01 Jan 2027",
-      "title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
-      "summary": "Mr. Zeldin replaces ‌Michael ⁠Waltz, whom Mr. Trump earlier ⁠this month chose as the third White House Press Secretary of his second term",
-      "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece"
+      "date_ref": "02 Jan 2027",
+      "title": "Iran Supreme Leader Mojtaba Khamenei was target of fresh US-Israel attack in Iran: Report",
+      "summary": "Verified international development reported by Indian Express World.",
+      "source": "Indian Express World",
+      "source_url": "https://indianexpress.com/article/world/us-israel-iran-strike-supreme-leader-mojtaba-khamenei-assssination-attack-latest-11030129/"
     },
     {
       "section": "International",
       "date_ref": "01 Jan 2027",
-      "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-      "summary": "Mr. Trump urges “investigation ‌and ⁠enforcement of the Communist Control Act ⁠against persons and organizations involved with the Communist Cuban Regime”",
-      "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/news/international/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/article71878018.ece"
-    },
-    {
-      "section": "International",
-      "date_ref": "31 Dec 2026",
-      "title": "António Guterres wraps up his 10-year tenure as UN Secretary-General",
-      "summary": "After months of deadlock over the UN Secretary-General, the Security Council recommended Catherine Pollard as caretaker head, the first interim UN leader in 65 years",
-      "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/news/international/antonio-guterres-wraps-up-his-10-year-tenure-as-un-secretary-general/article71875457.ece"
-    },
-    {
-      "section": "International",
-      "date_ref": "31 Dec 2026",
-      "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
-      "summary": "The U.S. Military said ‌on Monday it ​had destroyed an Iranian sea drone",
-      "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/news/international/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/article71875716.ece"
-    },
-    {
-      "section": "International",
-      "date_ref": "31 Dec 2026",
-      "title": "Former Maldivian President expresses concern over Maldivian Human Rights Commission’s statement on official denied entry into India",
-      "summary": "Former Maldivian President Mohamed Nasheed said that the statement was “deeply concerning” and that the MHRC was not “created to serve as an instrument of geopolitical strategy”",
-      "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/news/international/former-maldivian-president-expresses-concern-over-maldivian-human-rights-commissions-statement-on-official-denied-entry-into-india/article71875630.ece"
-    },
-    {
-      "section": "International",
-      "date_ref": "31 Dec 2026",
-      "title": "U.S. intelligence has not found Cuba developing missiles cited by Trump: report",
-      "summary": "Democrats, who will take control of Congress in January, have promised to ‌examine the administration’s reasons for attacking a Latin American neighbour just one year after the U.S. raid on Venezuela that seized that country’s president",
-      "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/news/international/us-intelligence-has-not-found-cuba-developing-missiles-cited-by-trump-report/article71875622.ece"
-    },
-    {
-      "section": "International",
-      "date_ref": "31 Dec 2026",
-      "title": "Antonio Guterres leaves behind weaker, more divided UN after decade at helm",
-      "summary": "Since January 2017, the Portuguese former Prime Minister has had to contend with the upheaval of wars, pandemics and climate catastrophes",
-      "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/news/international/antonio-guterres-leaves-behind-weaker-more-divided-un-after-decade-at-helm/article71863805.ece"
-    },
-    {
-      "section": "International",
-      "date_ref": "31 Dec 2026",
-      "title": "Kering CEO apologises for saying Gucci's biggest spenders were milked 'like cows'",
-      "summary": "Gucci and its French parent company, Kering, have been facing a backlash after a leaked video showed de Meo describing high-end luxury consumers who spend as much as 100,000 euros a year (more than $106,000) as “crazy people.”",
-      "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/news/international/kering-ceo-apologises-for-saying-guccis-biggest-spenders-were-milked-like-cows/article71875380.ece"
-    },
-    {
-      "section": "International",
-      "date_ref": "31 Dec 2026",
-      "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
-      "summary": "The commerce ‌ministry said it would ​continue exempting certain Canadian imports from tariffs imposed under anti-discrimination ⁠measures over the same two-year period",
-      "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/news/international/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028/article71875330.ece"
-    },
-    {
-      "section": "International",
-      "date_ref": "31 Dec 2026",
-      "title": "Drone attack on Sudan near Ethiopia border kills cameraman",
-      "summary": "The RSF and Sudan's army have been at war since April 2023",
-      "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/news/international/drone-attack-on-sudan-near-ethiopia-border-kills-cameraman/article71875127.ece"
-    },
-    {
-      "section": "International",
-      "date_ref": "31 Dec 2026",
-      "title": "Ex-Panama President hit with 10 year jail term for money laundering",
-      "summary": "Martinelli, 74, who governed from 2009 to 2014 and lives in Colombia, where he was granted asylum, had already been hit with a nearly 11-year sentence in a separate money laundering case",
-      "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/news/international/ex-panama-president-hit-with-10-year-jail-term-for-money-laundering/article71875121.ece"
+      "title": "Who is Tingting Liu? Sex allegations, US diplomats and China spy probe",
+      "summary": "Verified international development reported by Indian Express World.",
+      "source": "Indian Express World",
+      "source_url": "https://indianexpress.com/article/world/us-news/chinese-lawyer-tingting-liu-wilmerhale-us-justice-department-probe-beijing-diplomats-espionage-11029483/"
     },
     {
       "section": "Tech & Space",
-      "date_ref": "31 Dec 2026",
-      "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
-      "summary": "The legislation is Washington's latest move to restrict Chinese technology and products on national security grounds, following the scandal involving chipmaker Nvidia and the diversion of semiconductor chips to China",
+      "date_ref": "02 Jan 2027",
+      "title": "U.S. restricts China's access to AI chips following Nvidia scandal",
+      "summary": "A review by Reuters of corporate records showed Chinese chipmakers were relying heavily on foreign machinery and technical expertise, exposing a vulnerability in Beijing’s semiconductor self-sufficiency drive",
       "source": "The Hindu International",
-      "source_url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece"
+      "source_url": "https://www.thehindu.com/news/international/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882798.ece"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "02 Jan 2027",
+      "title": "Plaud informs users about hack, confirms some files were affected",
+      "summary": "Plaud is a subscription-based AI voice recorder and AI note taker device, designed to help users document and summarise calls, meetings, and other spoken interactions",
+      "source": "The Hindu Tech",
+      "source_url": "https://www.thehindu.com/sci-tech/technology/plaud-informs-users-about-hack-confirms-some-files-were-affected/article71882810.ece"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "02 Jan 2027",
+      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "summary": "The requirements took effect as the ⁠state’s Responsible AI Safety and Education Act went into force",
+      "source": "The Hindu Tech",
+      "source_url": "https://www.thehindu.com/sci-tech/technology/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/article71882555.ece"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "01 Jan 2027",
+      "title": "Why is the government seeking citizens’ inputs on online safety? | Explained",
+      "summary": "The paper seeks wider deliberation on whether to have a dedicated statutory framework given the rapid evolution of online harms arising from both the conduct of individual offenders and the design of digital services",
+      "source": "The Hindu Tech",
+      "source_url": "https://www.thehindu.com/sci-tech/technology/why-is-the-government-seeking-citizens-inputs-on-online-safety-explained/article71879375.ece"
     },
     {
       "section": "Tech & Space",
@@ -295,62 +367,6 @@
     },
     {
       "section": "Tech & Space",
-      "date_ref": "31 Dec 2026",
-      "title": "Zoho reports data breach, says customer passwords not exposed",
-      "summary": "The notification added that “Data stored in applications remain unaffected”",
-      "source": "The Hindu Tech",
-      "source_url": "https://www.thehindu.com/business/Industry/zoho-reports-data-breach-says-customer-passwords-not-exposed/article71875439.ece"
-    },
-    {
-      "section": "Tech & Space",
-      "date_ref": "31 Dec 2026",
-      "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
-      "summary": "\"Some microscopic number of Anthropic coding examples is irrelevant,\" compared with the roughly 130 trillion tokens that are used to train Grok, the SpaceX and Tesla CEO wrote on X",
-      "source": "The Hindu Tech",
-      "source_url": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece"
-    },
-    {
-      "section": "Tech & Space",
-      "date_ref": "31 Dec 2026",
-      "title": "Anthropic CEO says hack prevented, days after Google code stolen",
-      "summary": "Dario Amodei said that his company Anthropic had blocked an attempted hack of its systems",
-      "source": "The Hindu Tech",
-      "source_url": "https://www.thehindu.com/sci-tech/technology/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen/article71875152.ece"
-    },
-    {
-      "section": "Tech & Space",
-      "date_ref": "31 Dec 2026",
-      "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
-      "summary": "Mustafa Suleyman also predicted a cyberattack on critical infrastructure and said a disaster would push world leaders to agree to a pause on AI development",
-      "source": "The Hindu Tech",
-      "source_url": "https://www.thehindu.com/sci-tech/technology/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/article71875171.ece"
-    },
-    {
-      "section": "Tech & Space",
-      "date_ref": "31 Dec 2026",
-      "title": "Crypto in 2026: From a $6.3 billion Binance hack to Bitcoin’s fall",
-      "summary": "From the largest crypto heist on record to AI advances affecting current cryptographic standards, 2026 was an eventful year in the crypto sector",
-      "source": "The Hindu Tech",
-      "source_url": "https://www.thehindu.com/sci-tech/technology/crypto-in-2026-from-a-63-billion-binance-hack-to-bitcoins-fall/article71830017.ece"
-    },
-    {
-      "section": "Tech & Space",
-      "date_ref": "31 Dec 2026",
-      "title": "How nations were hacked in 2026",
-      "summary": "Nations across the world experienced online outages as well as on-the-ground impacts of cyber-attacks this year, with regulators warning of AI cyber-attacks potentially exacerbating existing risks",
-      "source": "The Hindu Tech",
-      "source_url": "https://www.thehindu.com/sci-tech/technology/how-nations-were-hacked-in-2026/article71863880.ece"
-    },
-    {
-      "section": "Tech & Space",
-      "date_ref": "31 Dec 2026",
-      "title": "AI in 2026: When agents went off script",
-      "summary": "2026 was supposed to be the year AI got useful. It was also the year the world learned what “autonomous” costs",
-      "source": "The Hindu Tech",
-      "source_url": "https://www.thehindu.com/sci-tech/technology/ai-in-2026-when-agents-went-off-script/article71830288.ece"
-    },
-    {
-      "section": "Tech & Space",
       "date_ref": "01 Jan 2027",
       "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
       "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space...",
@@ -359,51 +375,83 @@
     },
     {
       "section": "Tech & Space",
-      "date_ref": "31 Dec 2026",
-      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
-      "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the...",
-      "source": "NASA Breaking News",
-      "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
-    },
-    {
-      "section": "Tech & Space",
-      "date_ref": "31 Dec 2026",
-      "title": "Artemis III SLS Short Stack Rolls Out",
-      "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack,...",
-      "source": "NASA Breaking News",
-      "source_url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
-    },
-    {
-      "section": "Tech & Space",
-      "date_ref": "31 Dec 2026",
-      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of...",
-      "source": "NASA Breaking News",
-      "source_url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
-    },
-    {
-      "section": "Tech & Space",
-      "date_ref": "31 Dec 2026",
-      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated...",
-      "source": "NASA Breaking News",
-      "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
-    },
-    {
-      "section": "Tech & Space",
-      "date_ref": "31 Dec 2026",
-      "title": "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
-      "summary": "Sending space probes to the outer planets and moons presents great challenges to space engineers, who must reckon with the consequences of years of travel rather than the months it usually takes to access, say, Mars. The long communication delays further...",
+      "date_ref": "01 Jan 2027",
+      "title": "ISRO invites proposals to study data from XPoSat mission",
+      "summary": "60% of total observing time is open to Indian scientists and researchers residing and working at institutes, universities and colleges in India",
       "source": "The Hindu Science",
-      "source_url": "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece"
+      "source_url": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece"
     },
     {
       "section": "Tech & Space",
-      "date_ref": "31 Dec 2026",
-      "title": "What can hospitals teach artificial intelligence?",
-      "summary": "A new, U.S.-based study demonstrated the capability of an AI model in identifying diseased individuals from CT and MRI scans, while preserving patient privacy. In India, where there is a wealth of information in government hospitals, with the right...",
-      "source": "The Hindu Science",
-      "source_url": "https://www.thehindu.com/sci-tech/health/what-can-hospitals-teach-artificial-intelligence/article71864030.ece"
+      "date_ref": "01 Jan 2027",
+      "title": "Kerala’s Reporter TV loses Centre’s permission to operate satellite news channel",
+      "summary": "Verified tech & space development reported by Indian Express India.",
+      "source": "Indian Express India",
+      "source_url": "https://indianexpress.com/article/india/centre-cancels-keralam-reporter-tv-permission-security-clearance-messi-probe-11029482/"
+    },
+    {
+      "section": "Tech & Space",
+      "date_ref": "01 Jan 2027",
+      "title": "Which cryptographic algorithms could advanced AI crack first? US agency flags key risks",
+      "summary": "Verified tech & space development reported by Indian Express Tech.",
+      "source": "Indian Express Tech",
+      "source_url": "https://indianexpress.com/article/technology/tech-news-technology/us-nsa-cryptographic-algorithms-at-risk-future-ai-11028606/"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "02 Jan 2027",
+      "title": "Littler to face Humphries in titanic semi-final tie",
+      "summary": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "02 Jan 2027",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "02 Jan 2027",
+      "title": "I'm happy to have Calvert-Lewin - Farke",
+      "summary": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "01 Jan 2027",
+      "title": "Davis joins Warriors as Green moves to Wizards in blockbuster deal",
+      "summary": "Ten-time NBA All-Star Anthony Davis moves to the Golden State Warriors from the Washington Wizards as part of a trade that includes four-time NBA champion Draymond Green.",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "01 Jan 2027",
+      "title": "Will 2027 finally see a new name on the Rugby World Cup?",
+      "summary": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "01 Jan 2027",
+      "title": "The rising cost of running a marathon",
+      "summary": "The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "section": "Sports",
+      "date_ref": "01 Jan 2027",
+      "title": "England face Ireland, France and Italy in World Cup warm-ups",
+      "summary": "England will face Ireland, France and Italy as they prepare for the 2027 Rugby World Cup in Australia.",
+      "source": "BBC Sport",
+      "source_url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss"
     },
     {
       "section": "Sports",
@@ -416,66 +464,58 @@
     {
       "section": "Sports",
       "date_ref": "01 Jan 2027",
-      "title": "'Ronnie O'Sullivan of racing' Loughnane caps record year with five-timer",
-      "summary": "Jockey Billy Loughnane caps off a remarkable 2026 with a stunning five-timer at Lingfield, extending his tally to 312 winners for the calendar year.",
+      "title": "BBC Thrive - your new home for fitness, nutrition and wellbeing content",
+      "summary": "The BBC is kicking off 2027 with the launch of BBC Thrive, helping audiences across the UK to get moving, eat well and feel good.",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo?at_medium=RSS&at_campaign=rss"
+      "source_url": "https://www.bbc.co.uk/sport/articles/cmd77vznd8eeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "section": "Sports",
-      "date_ref": "31 Dec 2026",
-      "title": "Who makes our pundits' Lions women XV?",
-      "summary": "With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test.",
+      "date_ref": "02 Jan 2027",
+      "title": "Meet the 14-year-old, trailblazing tennis player",
+      "summary": "BBC Sport NI meets teenager Aryia Pringle-Quinn, who made history at the Irish Indoor Tennis Championships on New Year's Eve.",
       "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss"
+      "source_url": "https://www.bbc.co.uk/sport/tennis/articles/cr7887eggqwqo?at_medium=RSS&at_campaign=rss"
     },
     {
       "section": "Sports",
-      "date_ref": "31 Dec 2026",
-      "title": "Championship transfer window - your club-by-club guide",
-      "summary": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss"
+      "date_ref": "02 Jan 2027",
+      "title": "Sports Ministry invites IPL stakeholders for brainstorming session on Jan 13",
+      "summary": "The meeting, to be held at the Sports Authority of India headquarters in New Delhi, will be chaired by Sports Minister Mansukh Mandaviya",
+      "source": "The Hindu Sport",
+      "source_url": "https://www.thehindu.com/sport/cricket/sports-ministry-invites-ipl-stakeholders-for-brainstorming-session-on-jan-13/article71881456.ece"
     },
     {
       "section": "Sports",
-      "date_ref": "31 Dec 2026",
-      "title": "Who has made Troy's Premier League team of the week?",
-      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss"
+      "date_ref": "01 Jan 2027",
+      "title": "Hazare Trophy: Powerhouses run into giant-killers in last eight",
+      "summary": "Verified sports development reported by The Hindu Sport.",
+      "source": "The Hindu Sport",
+      "source_url": "https://www.thehindu.com/sport/powerhouses-run-into-giant-killers-in-last-eight/article71881320.ece"
     },
     {
       "section": "Sports",
-      "date_ref": "31 Dec 2026",
-      "title": "Swimmer Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
-      "summary": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss"
+      "date_ref": "01 Jan 2027",
+      "title": "Can Audrey Werro chase down athletics’ longest-standing mark?",
+      "summary": "The 22-year-old Swiss athlete in 2026 became the first woman since Jarmila Kratochvilova to run the 800m in under 1:54.00 — and she did it thrice. She faces stiff competition from Femke Broeders-Bol and Keely Hodgkinson as she pursues a world record set in...",
+      "source": "The Hindu Sport",
+      "source_url": "https://www.thehindu.com/sport/athletics/can-audrey-werro-chase-down-athletics-longest-standing-mark/article71880987.ece"
     },
     {
       "section": "Sports",
-      "date_ref": "31 Dec 2026",
-      "title": "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
-      "summary": "Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss"
+      "date_ref": "01 Jan 2027",
+      "title": "Cricket’s greatest theatre must not fail its leading ladies",
+      "summary": "The sport’s governing body should seriously consider Smriti Mandhana’s idea of a separate window for a women’s World Test championship. Female cricketers should not be denied the opportunity to compete in a tournament showcasing the classical format on the...",
+      "source": "The Hindu Sport",
+      "source_url": "https://www.thehindu.com/sport/cricket/crickets-greatest-theatre-must-not-fail-its-leading-ladies/article71880911.ece"
     },
     {
       "section": "Sports",
-      "date_ref": "31 Dec 2026",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "section": "Sports",
-      "date_ref": "31 Dec 2026",
-      "title": "WRU optimistic but expects more financial losses",
-      "summary": "Chairman Lyndon Faulkner promises to \"energise\" the WRU in 2027 despite warning of further financial losses over the next 12 months.",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/rugby-union/articles/cjvggp1k74zyo?at_medium=RSS&at_campaign=rss"
+      "date_ref": "01 Jan 2027",
+      "title": "Hazare Trophy: Vidarbha eyeing an encore, says coach Ghani",
+      "summary": "He is glad the law of averages caught up with the team in the league stage itself, in a narrow one-run loss to Andhra",
+      "source": "The Hindu Sport",
+      "source_url": "https://www.thehindu.com/sport/cricket/hazare-trophy-vidarbha-eyeing-an-encore-says-coach-ghani/article71880880.ece"
     },
     {
       "section": "Sports",
@@ -511,83 +551,27 @@
     },
     {
       "section": "Sports",
-      "date_ref": "31 Dec 2026",
-      "title": "16 world championship medallists to feature in PWL",
-      "summary": "The PWL's sixth season will be held from January 4 to 19 at the KD Jadhav Wrestling Arena in Delhi",
-      "source": "The Hindu Sport",
-      "source_url": "https://www.thehindu.com/sport/16-world-championship-medallists-to-feature-in-pwl/article71877753.ece"
-    },
-    {
-      "section": "Sports",
-      "date_ref": "31 Dec 2026",
-      "title": "Gordon backs India's Olympic bid, says country can produce many more Neeraj Chopras",
-      "summary": "Gordon, who won his world championship gold in 2013, said hosting the Olympics in India would generate tremendous excitement",
-      "source": "The Hindu Sport",
-      "source_url": "https://www.thehindu.com/sport/gordon-backs-indias-olympic-bid-says-country-can-produce-many-more-neeraj-chopras/article71877749.ece"
-    },
-    {
-      "section": "Sports",
-      "date_ref": "31 Dec 2026",
-      "title": "India, hosts USA among 5 teams to secure direct qualification in men’s cricket event at LA Olympics",
-      "summary": "Cricket, which will be played in the T20 format at the LA Games, will return to the Olympic programme after a gap of 128 years.",
-      "source": "The Hindu Sport",
-      "source_url": "https://www.thehindu.com/sport/cricket/india-hosts-usa-among-5-teams-to-secure-direct-qualification-in-mens-cricket-event-at-la-olympics/article71877741.ece"
-    },
-    {
-      "section": "Sports",
-      "date_ref": "31 Dec 2026",
-      "title": "New Zealand great Kane Williamson knighted for services to cricket",
-      "summary": "He becomes “Sir” Kane Williamson in recognition of a career in which he became New Zealand's leading test run-scorer with 9,515 runs, including 33 centuries and 38 half-centuries",
-      "source": "The Hindu Sport",
-      "source_url": "https://www.thehindu.com/sport/cricket/new-zealand-great-kane-williamson-knighted-for-services-to-cricket/article71875258.ece"
-    },
-    {
-      "section": "Sports",
-      "date_ref": "31 Dec 2026",
-      "title": "When federations comply with the Act, most of the problems will be resolved: NSB chairman Chaturvedi",
-      "summary": "Verified sports development reported by The Hindu Sport.",
-      "source": "The Hindu Sport",
-      "source_url": "https://www.thehindu.com/sport/when-federations-comply-with-the-act-most-of-the-problems-will-be-resolved-nsb-chairman-chaturvedi/article71874152.ece"
-    },
-    {
-      "section": "Sports",
-      "date_ref": "31 Dec 2026",
-      "title": "India vs. Zimbabwe ODIs: Final hurrah at home for RoKo?",
-      "summary": "The matches against Zimbabwe could be the last few outings on Indian soil for the champion batters; the three-game series will present an opportunity for stand-in skipper Shreyas to nail down a spot in the playing XI",
-      "source": "The Hindu Sport",
-      "source_url": "https://www.thehindu.com/sport/cricket/final-hurrah-at-home-for-roko/article71874109.ece"
+      "date_ref": "01 Jan 2027",
+      "title": "Sports Ministry invites IPL stakeholders for meeting",
+      "summary": "Verified sports development reported by Indian Express Sports.",
+      "source": "Indian Express Sports",
+      "source_url": "https://indianexpress.com/article/sports/sports-ministry-ipl-stakeholders-meeting-sustainability-mandaviya-11029951/"
     },
     {
       "section": "Awards",
-      "date_ref": "31 Dec 2026",
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
-      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary...",
-      "source": "NASA Breaking News",
-      "source_url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+      "date_ref": "01 Jan 2027",
+      "title": "IPI Award for Express series on disabled cadets that led to SC, Government action",
+      "summary": "Verified awards development reported by Indian Express India.",
+      "source": "Indian Express India",
+      "source_url": "https://indianexpress.com/article/india/amrita-nayak-dutta-ipi-india-journalism-award-2026-11029609/"
     },
     {
-      "section": "Awards",
-      "date_ref": "31 Dec 2026",
-      "title": "Maguire penalty award at Arsenal was incorrect - panel",
-      "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "section": "Awards",
-      "date_ref": "31 Dec 2026",
-      "title": "'I was furious' - Jaissle criticises fourth official over throw-in decision",
-      "summary": "Newcastle United head coach Matthias Jaissle believes the fourth official made the \"wrong\" decision not to award his side a throw-in, with play continuing before Dan Burn was sent off for a high challenge on Nottingham Forest's Ryan Yates in the third...",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "section": "Awards",
-      "date_ref": "31 Dec 2026",
-      "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
-      "summary": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
-      "source": "BBC Sport",
-      "source_url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss"
+      "section": "Other Important",
+      "date_ref": "01 Jan 2027",
+      "title": "RBI to issue ₹10 and ₹20 denomination notes with enhanced security features",
+      "summary": "In addition to the improved security features, the new ₹10 and ₹20 banknotes will be slightly thicker for improved durability",
+      "source": "The Hindu Economy",
+      "source_url": "https://www.thehindu.com/business/Economy/rbi-to-issue-10-and-20-denomination-notes-with-enhanced-security-features/article71879918.ece"
     },
     {
       "section": "Other Important",
@@ -599,11 +583,27 @@
     },
     {
       "section": "Other Important",
-      "date_ref": "31 Dec 2026",
-      "title": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
-      "summary": "This is unlike the investment commitments made by Canada, the EFTA nations, and New Zealand in their respective trade deals with India, under which India can suspend tariff concessions if the commitments are not met",
-      "source": "The Hindu Economy",
-      "source_url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece"
+      "date_ref": "01 Jan 2027",
+      "title": "RBI swap scheme draws $166.88 bn in forex inflows, FCNR(B) deposits contribute 80%",
+      "summary": "Verified other important development reported by Indian Express Business.",
+      "source": "Indian Express Business",
+      "source_url": "https://indianexpress.com/article/business/rbi-swap-scheme-draws-billion-in-forex-inflows-fcnrb-deposits-contribute-80-11029733/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "01 Jan 2027",
+      "title": "YES Bank deal: SMBC seeks control over all non-independent directors, RBI rule relaxation",
+      "summary": "Verified other important development reported by Indian Express Business.",
+      "source": "Indian Express Business",
+      "source_url": "https://indianexpress.com/article/business/yes-bank-open-offer-smbc-push-for-board-majority-rs-22-10-price-spark-governance-concerns-11029723/"
+    },
+    {
+      "section": "Other Important",
+      "date_ref": "01 Jan 2027",
+      "title": "India’s export incentives could see overhaul to give small firms a bigger share",
+      "summary": "Verified other important development reported by Indian Express Business.",
+      "source": "Indian Express Business",
+      "source_url": "https://indianexpress.com/article/business/government-export-incentive-schemes-fiscal-compliance-flaws-11029046/"
     }
   ]
 }
